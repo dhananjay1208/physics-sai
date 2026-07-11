@@ -20,10 +20,22 @@ const topics = [
     blurb: "Three-charge problems on a line — where to place a charge so the forces cancel, and when the equilibrium is stable.",
   },
   {
+    id: 'electro.shm',
+    to: '/electrostatics/shm',
+    title: 'Charges Performing SHM',
+    blurb: "Nudge a charge off its equilibrium and it oscillates — the F = −kx recipe, ring-axis SHM, and the charged pendulum.",
+  },
+  {
     id: 'electro.field',
     to: '/electrostatics/field',
     title: 'Electric Field',
     blurb: "E = F/q₀, field of a point charge, superposition, field lines, and the standard results for line / sheet / ring / dipole.",
+  },
+  {
+    id: 'electro.dipole',
+    to: '/electrostatics/dipole',
+    title: 'Electric Dipole',
+    blurb: "p = q·2a, axial & equatorial fields, torque τ = pE sinθ, energy U = −pE cosθ, and angular SHM in a uniform field.",
   },
   {
     id: 'electro.work-energy',
@@ -32,10 +44,28 @@ const topics = [
     blurb: "Work done by/against the electric field, KE gained by an accelerated charge, and the path-independence of electrostatic work.",
   },
   {
+    id: 'electro.potential',
+    to: '/electrostatics/potential',
+    title: 'Electric Potential',
+    blurb: "V = kq/r, scalar superposition, PE of charge systems, equipotentials, E = −dV/dr, and the shell/sphere potential graphs.",
+  },
+  {
     id: 'electro.flux',
     to: '/electrostatics/flux',
     title: 'Electric Flux',
     blurb: "Φ = E·A·cos θ, the area-vector convention, flux through closed surfaces, and a one-line peek at Gauss's law.",
+  },
+  {
+    id: 'electro.gauss',
+    to: '/electrostatics/gauss',
+    title: "Gauss's Law",
+    blurb: "Φ = q_enc/ε₀ — flux ignores shape and position, cubes and hemispheres, and when Gauss's law is actually useful.",
+  },
+  {
+    id: 'electro.gaussian-surfaces',
+    to: '/electrostatics/gaussian-surfaces',
+    title: 'Choosing the Gaussian Surface',
+    blurb: "The problem-solving playbook: symmetry → surface, the six standard derivations, and the E–r graphs NEET loves.",
   },
   {
     id: 'electro.pyq',

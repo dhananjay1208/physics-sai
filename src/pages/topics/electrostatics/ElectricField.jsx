@@ -1,4 +1,5 @@
 import TopicPage, { Section } from '../../../components/layout/TopicPage.jsx'
+import { Link } from 'react-router-dom'
 import Callout from '../../../components/ui/Callout.jsx'
 import { F, FBlock } from '../../../components/ui/Formula.jsx'
 import ElectricFieldSim from '../../../components/sims/ElectricFieldSim.jsx'
@@ -86,7 +87,7 @@ export default function ElectricField() {
         <div className="card p-4 bg-slate-50 border-slate-200 mt-3">
           <p className="font-semibold text-sm mb-1">Electric dipole (moment <F>p = q\cdot 2a</F>, short dipole)</p>
           <FBlock>{`E_{\\text{axial}} = \\frac{2kp}{r^3}, \\quad E_{\\text{equatorial}} = \\frac{kp}{r^3}`}</FBlock>
-          <p className="text-sm">Both fall as <F>{`1/r^3`}</F>; axial field is twice the equatorial, oppositely directed.</p>
+          <p className="text-sm">Both fall as <F>{`1/r^3`}</F>; axial field is twice the equatorial, oppositely directed. Torque, energy and angular SHM get their own page → <Link to="/electrostatics/dipole" className="text-fuchsia-700 font-semibold underline">Electric Dipole</Link>.</p>
         </div>
         <div className="card p-4 bg-slate-50 border-slate-200 mt-3">
           <p className="font-semibold text-sm mb-1">Uniformly charged spherical shell</p>

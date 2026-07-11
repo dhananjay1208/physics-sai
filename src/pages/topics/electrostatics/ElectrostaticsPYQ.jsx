@@ -10,7 +10,7 @@ export default function ElectrostaticsPYQ() {
       chapterTo="/electrostatics"
       chapterTitle="Electrostatics"
       title="NEET PYQs — Electrostatics"
-      subtitle="A mixed quiz covering properties of charge, Coulomb's law, equilibrium, electric field, work-energy and flux."
+      subtitle="A mixed quiz covering charge, Coulomb's law, equilibrium, electric field, dipoles, potential, flux and Gauss's law."
     >
       <Callout kind="tip">
         Three NEET signatures to watch for: (1) "identical conducting spheres are touched" ⇒ charges average — sum, halve. (2) "Charge accelerated through V" ⇒ jump straight to KE = qV in joules or eV. (3) Anything with closed surfaces / cubes / flux ⇒ Gauss's law Φ = q_enc/ε₀ and exploit symmetry to split it across faces.

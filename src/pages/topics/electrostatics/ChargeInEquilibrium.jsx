@@ -1,4 +1,5 @@
 import TopicPage, { Section } from '../../../components/layout/TopicPage.jsx'
+import { Link } from 'react-router-dom'
 import Callout from '../../../components/ui/Callout.jsx'
 import { F, FBlock } from '../../../components/ui/Formula.jsx'
 import MCQQuiz from '../../../components/practice/MCQQuiz.jsx'
@@ -60,6 +61,7 @@ export default function ChargeInEquilibrium() {
           <ul className="list-disc pl-5 mt-1 space-y-1">
             <li>Between two like charges: equilibrium of a third charge is <b>unstable along the line</b>.</li>
             <li>The 3-charge collinear-equilibrium (e.g. <F>+Q, -Q/4, +Q</F>) is unstable overall.</li>
+            <li>And when the push IS restoring? The charge oscillates — that's the next topic: <Link to="/electrostatics/shm" className="text-fuchsia-700 font-semibold underline">Charges Performing SHM</Link>.</li>
           </ul>
         </Callout>
       </Section>

@@ -1,4 +1,5 @@
 import TopicPage, { Section } from '../../../components/layout/TopicPage.jsx'
+import { Link } from 'react-router-dom'
 import Callout from '../../../components/ui/Callout.jsx'
 import { F, FBlock } from '../../../components/ui/Formula.jsx'
 import ElectricFluxSim from '../../../components/sims/ElectricFluxSim.jsx'
@@ -54,7 +55,7 @@ export default function ElectricFlux() {
         </p>
         <FBlock>{`\\oint \\vec{E}\\cdot d\\vec{A} = \\frac{q_{\\text{enc}}}{\\varepsilon_0}`}</FBlock>
         <Callout kind="tip">
-          Charge outside the surface contributes zero net flux — every field line that enters the closed surface also leaves it. Only enclosed charges build up flux. (Gauss's law and its applications — sphere, cylinder, infinite sheet — belong to the next chapter; here it's a preview.)
+          Charge outside the surface contributes zero net flux — every field line that enters the closed surface also leaves it. Only enclosed charges build up flux. The full story is two topics ahead: <Link to="/electrostatics/gauss" className="text-fuchsia-700 font-semibold underline">Gauss's Law</Link>, and how to actually use it in <Link to="/electrostatics/gaussian-surfaces" className="text-fuchsia-700 font-semibold underline">Choosing the Gaussian Surface</Link>.
         </Callout>
       </Section>
 

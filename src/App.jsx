@@ -59,6 +59,11 @@ import ChargeInEquilibrium from './pages/topics/electrostatics/ChargeInEquilibri
 import ElectricField from './pages/topics/electrostatics/ElectricField.jsx'
 import WorkAndKineticEnergy from './pages/topics/electrostatics/WorkAndKineticEnergy.jsx'
 import ElectricFlux from './pages/topics/electrostatics/ElectricFlux.jsx'
+import ChargesSHM from './pages/topics/electrostatics/ChargesSHM.jsx'
+import ElectricDipole from './pages/topics/electrostatics/ElectricDipole.jsx'
+import ElectricPotential from './pages/topics/electrostatics/ElectricPotential.jsx'
+import GaussLaw from './pages/topics/electrostatics/GaussLaw.jsx'
+import GaussianSurfaces from './pages/topics/electrostatics/GaussianSurfaces.jsx'
 import ElectrostaticsPYQ from './pages/topics/electrostatics/ElectrostaticsPYQ.jsx'
 
 export default function App() {
@@ -121,9 +126,14 @@ export default function App() {
           <Route path="/electrostatics/properties" element={<PropertiesOfCharge />} />
           <Route path="/electrostatics/coulomb" element={<CoulombsLaw />} />
           <Route path="/electrostatics/equilibrium" element={<ChargeInEquilibrium />} />
+          <Route path="/electrostatics/shm" element={<ChargesSHM />} />
           <Route path="/electrostatics/field" element={<ElectricField />} />
+          <Route path="/electrostatics/dipole" element={<ElectricDipole />} />
           <Route path="/electrostatics/work-energy" element={<WorkAndKineticEnergy />} />
+          <Route path="/electrostatics/potential" element={<ElectricPotential />} />
           <Route path="/electrostatics/flux" element={<ElectricFlux />} />
+          <Route path="/electrostatics/gauss" element={<GaussLaw />} />
+          <Route path="/electrostatics/gaussian-surfaces" element={<GaussianSurfaces />} />
           <Route path="/electrostatics/pyq" element={<ElectrostaticsPYQ />} />
 
           <Route path="*" element={<NotFound />} />

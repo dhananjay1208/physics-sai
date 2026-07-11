@@ -55,10 +55,10 @@ const chapters = [
   {
     to: '/electrostatics',
     title: 'Electrostatics',
-    blurb: "Properties of charge, Coulomb's law, equilibrium, electric field, work & KE, flux & NEET PYQs.",
+    blurb: "Charge, Coulomb's law, SHM of charges, field, dipole, potential, flux, Gauss's law & NEET PYQs.",
     icon: Atom,
     color: 'from-fuchsia-500 to-pink-600',
-    topics: 7,
+    topics: 12,
   },
 ]
 
