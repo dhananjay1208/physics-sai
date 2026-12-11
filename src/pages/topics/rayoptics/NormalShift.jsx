@@ -67,7 +67,7 @@ export default function NormalShift() {
       <Section title="6️⃣ Common Mistakes">
         <Callout kind="warning">
           <ul className="list-disc pl-5 space-y-1">
-            <li>Using <F>\text{shift} = t/n</F> — the shift is <F>t(1 - 1/n)</F>; <F>t/n</F> is the apparent <i>thickness</i>.</li>
+            <li>The apparent thickness is <F>t/n</F>. Subtract it from the real thickness to get the shift, <F>t(1 - 1/n)</F>.</li>
             <li>Thinking the object appears deeper — it always appears <b>shallower</b> (raised).</li>
             <li>Believing the shift depends on the object's distance from the slab — it does not.</li>
             <li>Multiplying instead of dividing: apparent depth is real depth <i>÷</i> <F>n</F>.</li>

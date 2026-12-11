@@ -1,4 +1,6 @@
-import { Link } from 'react-router-dom'
+import { Link, useSearchParams } from 'react-router-dom'
+import { useEffect, useRef } from 'react'
+import { revision } from '../lib/practice-revision.js'
 import { motion } from 'framer-motion'
 import { Rocket, Zap, ArrowRight, Sparkles, Target, Thermometer, Hand, Glasses, Atom } from 'lucide-react'
 import { useLocalProgress } from '../hooks/useLocalProgress.js'
@@ -64,6 +66,15 @@ const chapters = [
 
 export default function Home() {
   const { stats, resetAll } = useLocalProgress()
+  const revisionPanel = useRef(null)
+  const [params] = useSearchParams()
+  useEffect(() => {
+    revision.mount(revisionPanel.current)
+    if (params.get('practice') === 'clues') {
+      revisionPanel.current.scrollIntoView({ block: 'start' })
+      revisionPanel.current.querySelector('[data-cr="start"]:not(:disabled)')?.focus({ preventScroll: true })
+    }
+  }, [params])
   const totalAttempted = stats.totalAttempted || 0
   const totalCorrect = stats.totalCorrect || 0
   const accuracy = totalAttempted ? Math.round((totalCorrect / totalAttempted) * 100) : 0
@@ -91,12 +102,13 @@ export default function Home() {
             <p className="text-3xl font-extrabold mt-1">{accuracy}%</p>
             <p className="text-xs text-brand-100">{totalCorrect} / {totalAttempted} correct</p>
             {totalAttempted > 0 && (
-              <button onClick={resetAll} className="text-[11px] underline text-brand-100 mt-2">Reset progress</button>
+              <button onClick={() => { resetAll(); revision.reset() }} className="text-[11px] underline text-brand-100 mt-2">Reset progress</button>
             )}
           </div>
         </div>
       </motion.section>
 
+      <div ref={revisionPanel} className="scroll-mt-20" />
       <h2 className="text-xl font-bold mb-3">Chapters</h2>
       <div className="grid sm:grid-cols-2 gap-4">
         {chapters.map((c, i) => {

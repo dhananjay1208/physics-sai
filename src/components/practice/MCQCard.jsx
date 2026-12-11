@@ -1,6 +1,8 @@
 import { useState } from 'react'
+import { Link } from 'react-router-dom'
 import { Check, X } from 'lucide-react'
 import { F } from '../ui/Formula.jsx'
+import { recordPhysicsChoice } from '../../lib/practice-revision.js'
 
 function renderText(text) {
   // Allow inline LaTeX with $...$ markers
@@ -17,9 +19,11 @@ function renderText(text) {
 export default function MCQCard({ question, onAnswered }) {
   const [picked, setPicked] = useState(null)
   const [showSol, setShowSol] = useState(false)
+  const [hasClue, setHasClue] = useState(false)
 
   const submit = (idx) => {
     if (picked !== null) return
+    setHasClue(recordPhysicsChoice(question, idx))
     setPicked(idx)
     setShowSol(true)
     onAnswered && onAnswered(idx === question.answer)
@@ -58,6 +62,11 @@ export default function MCQCard({ question, onAnswered }) {
         <div className="mt-4 p-3 rounded-xl bg-sky-50 border border-sky-200 text-sm text-sky-900">
           <p className="font-bold mb-1">Solution</p>
           <div>{renderText(question.explanation)}</div>
+          {hasClue && (
+            <Link to="/?practice=clues" className="mt-2 inline-block font-semibold underline">
+              Open clue revision
+            </Link>
+          )}
         </div>
       )}
     </div>
