@@ -61,10 +61,12 @@
       const tags = q?.missClues
       if (!Array.isArray(tags) || !tags.some(id=>labels.has(id)) || !validPick(pick,q.options.length)) return
       read()
-      if (memory.practice.some(e=>e.item === item)) return
       const clue = pick !== q.answer && labels.has(tags[pick]) ? tags[pick] : null
+      const first = memory.practice.find(e=>e.item === item)
+      if (first) return first.clue === clue ? clue : null
       memory.practice.push(clue ? {item, clue, stem:q.stem, selected:q.options[pick], feedback:q.miss[pick], at:Date.now()} : {item, clue:null})
       save(); panel()
+      return clue
     }
     const pending = () => memory.round.find(id=>!memory.checks.some(e=>e.id === id))
     function history() {

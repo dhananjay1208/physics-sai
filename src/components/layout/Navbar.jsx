@@ -13,13 +13,16 @@ export default function Navbar() {
           <span className="font-extrabold text-slate-900 tracking-tight">Sai Physics</span>
           <span className="chip ml-2 hidden sm:inline-flex">NEET Prep</span>
         </Link>
-        <nav className="flex items-center gap-1">
+        <nav aria-label="Main navigation" className="flex items-center gap-1">
           <NavLink to="/" end className={({isActive}) => `${linkBase} ${isActive ? 'bg-brand-50 text-brand-700' : 'text-slate-600 hover:bg-slate-100'}`}>
             <span className="inline-flex items-center gap-1"><HomeIcon size={16}/> Home</span>
           </NavLink>
-          <NavLink to="/laws" className={({isActive}) => `${linkBase} ${isActive ? 'bg-brand-50 text-brand-700' : 'text-slate-600 hover:bg-slate-100'}`}>Laws of Motion</NavLink>
-          <NavLink to="/wpe" className={({isActive}) => `${linkBase} ${isActive ? 'bg-brand-50 text-brand-700' : 'text-slate-600 hover:bg-slate-100'}`}>Work • Energy</NavLink>
-          <NavLink to="/motion-plane" className={({isActive}) => `${linkBase} ${isActive ? 'bg-brand-50 text-brand-700' : 'text-slate-600 hover:bg-slate-100'}`}>Motion in a Plane</NavLink>
+          <Link to="/?browse=chapters" className={linkBase + ' text-slate-600 hover:bg-slate-100'}>Chapters</Link>
+          <div className="hidden lg:flex gap-1">
+            <NavLink to="/laws" className={({isActive}) => `${linkBase} ${isActive ? 'bg-brand-50 text-brand-700' : 'text-slate-600 hover:bg-slate-100'}`}>Laws of Motion</NavLink>
+            <NavLink to="/wpe" className={({isActive}) => `${linkBase} ${isActive ? 'bg-brand-50 text-brand-700' : 'text-slate-600 hover:bg-slate-100'}`}>Work • Energy</NavLink>
+            <NavLink to="/motion-plane" className={({isActive}) => `${linkBase} ${isActive ? 'bg-brand-50 text-brand-700' : 'text-slate-600 hover:bg-slate-100'}`}>Motion in a Plane</NavLink>
+          </div>
         </nav>
       </div>
     </header>

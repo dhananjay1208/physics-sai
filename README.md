@@ -2,7 +2,7 @@
 
 An interactive web app to help **Sai** prepare for the NEET physics exam. Each topic begins with an everyday analogy, then the formula, then a live simulation you can play with, and finally MCQs / NEET PYQs / numericals — with progress tracked across sessions.
 
-## Chapters covered (v0.1)
+## Chapters
 
 1. **Laws of Motion**
    - Newton's three laws (with three live simulations)
@@ -17,6 +17,18 @@ An interactive web app to help **Sai** prepare for the NEET physics exam. Each t
    - Power
    - Collisions (elastic, inelastic, coefficient of restitution — with live 1D collision sim)
    - Mixed NEET PYQs
+
+3. **Motion in a Plane**
+4. **Thermal Properties of Matter**
+5. **Friction in Solids**
+6. **Ray Optics**
+7. **Electrostatics**
+8. **AC Circuits**
+9. **Atoms**
+10. **Nuclei**
+11. **Semiconductors**
+
+The last four chapters include 60 NEET and JEE Main questions. Each of the 14 interactive diagrams lets Sai change one condition, test a prediction and answer a follow-up question. A diagnostic miss links to the shared Physics clue revision panel for a round of up to three fresh NEET questions. Open [Sai Physics](https://neetphysicsprep.netlify.app/) to practise.
 
 ## Tech stack
 

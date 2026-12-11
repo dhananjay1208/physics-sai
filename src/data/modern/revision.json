@@ -1,0 +1,1672 @@
+{
+  "clues": [
+    {
+      "id": "physics.rms-heating",
+      "title": "Use mean-square current for resistor heating"
+    },
+    {
+      "id": "physics.series-phasors",
+      "title": "Combine the resistive and reactive components at right angles"
+    },
+    {
+      "id": "physics.phase-timing",
+      "title": "Read a lead or lag from matching points in the cycle"
+    },
+    {
+      "id": "physics.reactance-resonance",
+      "title": "Check how frequency changes the two reactances and their cancellation"
+    },
+    {
+      "id": "physics.real-power",
+      "title": "Follow the real power at the specified component"
+    },
+    {
+      "id": "physics.transformer-ratios",
+      "title": "Use the connected turns and conserve power in an ideal transformer"
+    },
+    {
+      "id": "physics.time-weighting",
+      "title": "Keep the sign and duration when adding contributions over a cycle"
+    },
+    {
+      "id": "physics.transition-gap",
+      "title": "Find the gap between the actual levels before using photon energy"
+    },
+    {
+      "id": "physics.bohr-orbit",
+      "title": "Trace radius, speed and energy for the specified Bohr orbit"
+    },
+    {
+      "id": "physics.scattering-energy",
+      "title": "Separate the path's sideways offset from its energy budget"
+    },
+    {
+      "id": "physics.nucleon-count",
+      "title": "Separate proton, neutron and total nucleon counts"
+    },
+    {
+      "id": "physics.nuclear-volume",
+      "title": "Cube the radius to recover nuclear volume and density"
+    },
+    {
+      "id": "physics.binding-total",
+      "title": "Convert binding per nucleon to total binding before comparing states"
+    },
+    {
+      "id": "physics.mass-difference",
+      "title": "Compare the correct initial and final masses or energies"
+    },
+    {
+      "id": "physics.carriers",
+      "title": "Distinguish mobile carriers, ionised dopants and their contributions"
+    },
+    {
+      "id": "physics.diode-path",
+      "title": "Trace the conducting path and its available voltage"
+    },
+    {
+      "id": "physics.light-current",
+      "title": "Count incident photons and collected charges separately"
+    },
+    {
+      "id": "physics.branch-current",
+      "title": "Split source current between the regulator and load branches"
+    },
+    {
+      "id": "physics.gate-output",
+      "title": "Trace each input through every gate and inversion"
+    },
+    {
+      "id": "physics.conductivity-geometry",
+      "title": "Separate a material’s conductivity from the geometry of the sample"
+    }
+  ],
+  "questions": [
+    {
+      "id": "physics.rev.heater-swap",
+      "clue": "physics.rms-heating",
+      "stem": "Two identical heaters run for the same time. One carries a steady 3 A. The other carries a sinusoidal current with peak 3 A through complete cycles. How much heat does the second heater release compared with the first?",
+      "options": [
+        "The same heat",
+        "Half as much",
+        "One quarter as much",
+        "No heat"
+      ],
+      "answer": 1,
+      "miss": [
+        "Equal peak and DC readings do not mean equal mean-square currents.",
+        "",
+        "For a sine wave the mean of the square is half the peak squared. Apply this factor once.",
+        "The signed current averages to zero, but its square stays positive."
+      ],
+      "steps": [
+        "A steady current keeps I² at 9 A².",
+        "The sinusoidal current has mean square 3²/2 = 4.5 A². Both heaters have the same resistance and duration, so heat is halved."
+      ],
+      "transfer": "For heat or mean power in a resistor, compare mean-square currents.",
+      "reference": "NCERT Class XII Physics, Alternating Current, §7.2, AC voltage applied to a resistor",
+      "url": "https://ncert.nic.in/textbook/pdf/leph107.pdf#page=3"
+    },
+    {
+      "id": "physics.rev.square-current",
+      "clue": "physics.rms-heating",
+      "stem": "A current alternates between +2 A and −2 A for equal intervals in a 5 Ω resistor. What is the energy released in 4 s of this square wave?",
+      "options": [
+        "0 J",
+        "40 J",
+        "80 J",
+        "160 J"
+      ],
+      "answer": 2,
+      "miss": [
+        "Reversing the current reverses charge flow, but the resistor heats during both halves.",
+        "A square wave keeps its full current magnitude throughout both halves.",
+        "",
+        "The 4 s already includes both signs of the waveform."
+      ],
+      "steps": [
+        "The magnitude of current remains 2 A throughout.",
+        "The heating rate is 2² × 5 = 20 W at every instant. In 4 s the resistor releases 80 J."
+      ],
+      "transfer": "Check the waveform before using a sine-wave peak-to-rms conversion.",
+      "reference": "NCERT Class XII Physics, Alternating Current, §7.2, AC voltage applied to a resistor",
+      "url": "https://ncert.nic.in/textbook/pdf/leph107.pdf#page=3"
+    },
+    {
+      "id": "physics.rev.series-cancellation",
+      "clue": "physics.series-phasors",
+      "stem": "A series circuit has rms drops 8 V across R, 15 V across L and 9 V across C. What is the rms reading between the two ends of the complete circuit?",
+      "options": [
+        "32 V",
+        "14 V",
+        "17 V",
+        "10 V"
+      ],
+      "answer": 3,
+      "miss": [
+        "The three drops do not all reach their peaks together.",
+        "Six volts reactive and eight volts resistive are perpendicular components.",
+        "The capacitor cancels part of the 15 V inductive drop.",
+        ""
+      ],
+      "steps": [
+        "The reactive drops oppose one another and leave 15 − 9 = 6 V.",
+        "The resistive 8 V is at right angles to that 6 V. Their resultant is √(8² + 6²) = 10 V."
+      ],
+      "transfer": "Subtract opposing reactive voltages before combining the remainder with the resistive drop.",
+      "reference": "NCERT Class XII Physics, Alternating Current, §7.6.1, series LCR impedance and phasors",
+      "url": "https://ncert.nic.in/textbook/pdf/leph107.pdf#page=11"
+    },
+    {
+      "id": "physics.rev.infer-reactance",
+      "clue": "physics.series-phasors",
+      "stem": "The rms current through a series combination of a 6 Ω resistor and an ideal capacitor is 2 A on a 20 V rms supply. What is the capacitive reactance?",
+      "options": [
+        "8 Ω",
+        "4 Ω",
+        "16 Ω",
+        "10 Ω"
+      ],
+      "answer": 0,
+      "miss": [
+        "",
+        "Ten ohms is the magnitude of the impedance. Its components combine by squares.",
+        "Sixteen is the capacitor voltage in volts. Divide by the 2 A current for reactance.",
+        "The supply voltage divided by the current includes the resistor as well."
+      ],
+      "steps": [
+        "The impedance magnitude is 20/2 = 10 Ω.",
+        "R and X꜀ are the two perpendicular components, so X꜀ = √(10² − 6²) = 8 Ω."
+      ],
+      "transfer": "Supply voltage divided by current gives the magnitude of the whole circuit impedance.",
+      "reference": "NCERT Class XII Physics, Alternating Current, §7.6.1, series LCR impedance and phasors",
+      "url": "https://ncert.nic.in/textbook/pdf/leph107.pdf#page=11"
+    },
+    {
+      "id": "physics.rev.quarter-cross",
+      "clue": "physics.phase-timing",
+      "stem": "A sinusoidal source voltage is at its positive peak when the current crosses zero going upwards. Both have period 20 ms. Which description fits?",
+      "options": [
+        "Current leads by 5 ms",
+        "Current lags by 5 ms",
+        "Current lags by 10 ms",
+        "Current and voltage are in phase"
+      ],
+      "answer": 1,
+      "miss": [
+        "The next positive current peak lies ahead in time, after the voltage peak.",
+        "",
+        "Upward zero to a positive peak spans a quarter cycle.",
+        "At the same phase both would reach their positive peaks together."
+      ],
+      "steps": [
+        "From a rising zero the current needs a quarter period to reach its positive peak.",
+        "Its peak arrives 20/4 = 5 ms after the voltage peak, so current lags."
+      ],
+      "transfer": "Compare two peaks or two upward zero crossings before naming a lead.",
+      "reference": "NCERT Class XII Physics, Alternating Current, §§7.3–7.5, phase relations",
+      "url": "https://ncert.nic.in/textbook/pdf/leph107.pdf#page=5"
+    },
+    {
+      "id": "physics.rev.negative-crest",
+      "clue": "physics.phase-timing",
+      "stem": "The voltage across an AC load reaches its negative peak 4 ms after the current reaches its negative peak. Their common period is 24 ms and the separation is the smaller phase difference. What does this tell you?",
+      "options": [
+        "Current lags by 60°",
+        "Current leads by 30°",
+        "Current leads by 60°",
+        "Current lags by 120°"
+      ],
+      "answer": 2,
+      "miss": [
+        "Follow the order of the two matching negative peaks. Current reaches its peak first.",
+        "The time shift is one sixth of a full 360° cycle.",
+        "",
+        "Both marks refer to negative peaks, so no half-cycle correction is needed."
+      ],
+      "steps": [
+        "The current reaches the same stage earlier than the voltage.",
+        "The angular lead is (4/24) × 360° = 60°."
+      ],
+      "transfer": "Two negative peaks provide matching phase markers just as two positive peaks do.",
+      "reference": "NCERT Class XII Physics, Alternating Current, §§7.3–7.5, phase relations",
+      "url": "https://ncert.nic.in/textbook/pdf/leph107.pdf#page=5"
+    },
+    {
+      "id": "physics.rev.resonance-ratio",
+      "clue": "physics.reactance-resonance",
+      "stem": "At 100 Hz a series RLC circuit has Xₗ = 20 Ω and X꜀ = 80 Ω. At which frequency will the current be in phase with the supply?",
+      "options": [
+        "50 Hz",
+        "400 Hz",
+        "200 Hz",
+        "100 Hz"
+      ],
+      "answer": 2,
+      "miss": [
+        "Lower frequency makes the already larger capacitive reactance grow.",
+        "Increasing frequency both raises Xₗ and lowers X꜀.",
+        "",
+        "In-phase current requires equal reactances."
+      ],
+      "steps": [
+        "Doubling the frequency doubles Xₗ to 40 Ω.",
+        "The same change halves X꜀ to 40 Ω. Equal reactances cancel."
+      ],
+      "transfer": "Track both reactances when adjusting frequency.",
+      "reference": "NCERT Class XII Physics, Alternating Current, §7.6.2, resonance",
+      "url": "https://ncert.nic.in/textbook/pdf/leph107.pdf#page=12"
+    },
+    {
+      "id": "physics.rev.new-inductance",
+      "clue": "physics.reactance-resonance",
+      "stem": "A series circuit resonates at 300 Hz. Its inductance is multiplied by 9 and its capacitance stays fixed. The new supply frequency is 150 Hz. What is the circuit's net behaviour?",
+      "options": [
+        "Capacitive",
+        "Purely resistive",
+        "Inductive",
+        "It depends on the value of R"
+      ],
+      "answer": 2,
+      "miss": [
+        "Compare the drive with the new resonance frequency of 100 Hz.",
+        "Halving the frequency does not compensate a ninefold inductance increase.",
+        "",
+        "The sign of the net reactance follows Xₗ − X꜀."
+      ],
+      "steps": [
+        "Resonance frequency varies as 1/√L, so it moves from 300 to 100 Hz.",
+        "At 150 Hz the drive lies above resonance, where Xₗ exceeds X꜀."
+      ],
+      "transfer": "Recalculate resonance before deciding which side of it the drive occupies.",
+      "reference": "NCERT Class XII Physics, Alternating Current, §7.6.2, resonance",
+      "url": "https://ncert.nic.in/textbook/pdf/leph107.pdf#page=12"
+    },
+    {
+      "id": "physics.rev.real-power-meter",
+      "clue": "physics.real-power",
+      "stem": "A coil draws 2 A rms from a 40 V rms supply. A wattmeter reads 48 W. What is the average power lost in the coil’s winding resistance and what is that resistance?",
+      "options": [
+        "80 W and 20 Ω",
+        "48 W and 24 Ω",
+        "32 W and 8 Ω",
+        "48 W and 12 Ω"
+      ],
+      "answer": 3,
+      "miss": [
+        "Multiplying the meter readings gives volt-amperes. The wattmeter already measures the mean power.",
+        "Divide the power by I² to find resistance.",
+        "Apparent power minus real power does not give the winding loss.",
+        ""
+      ],
+      "steps": [
+        "The ideal inductive part stores and returns energy. The 48 W of mean power heats the winding.",
+        "R = P/I² = 48/4 = 12 Ω."
+      ],
+      "transfer": "Identify whether a reading is from a wattmeter or from separate voltage and current meters.",
+      "reference": "NCERT Class XII Physics, Alternating Current, §7.7, power in an AC circuit",
+      "url": "https://ncert.nic.in/textbook/pdf/leph107.pdf#page=14"
+    },
+    {
+      "id": "physics.rev.source-share",
+      "clue": "physics.real-power",
+      "stem": "A 20 Ω heater and a 5 Ω lead carry the same 2 A rms current in series. For every 100 J supplied, how much reaches the heater? Assume there are no other losses.",
+      "options": [
+        "80 J",
+        "20 J",
+        "100 J",
+        "64 J"
+      ],
+      "answer": 0,
+      "miss": [
+        "",
+        "One fifth heats the lead, while the rest heats the heater.",
+        "The lead dissipates power too.",
+        "At the common current, the power ratio follows the resistance ratio to its first power."
+      ],
+      "steps": [
+        "Both components carry the same current, so their powers are I² times their resistances.",
+        "The heater receives 20/(20+5) = 4/5 of the energy, or 80 J."
+      ],
+      "transfer": "Mark the component named in the question before calculating its share of power.",
+      "reference": "NCERT Class XII Physics, Alternating Current, §7.7, power in an AC circuit",
+      "url": "https://ncert.nic.in/textbook/pdf/leph107.pdf#page=14"
+    },
+    {
+      "id": "physics.rev.inverse-turns",
+      "clue": "physics.transformer-ratios",
+      "stem": "An ideal transformer gives 5 V rms from a 100 V rms primary. A device on the secondary draws 300 mA rms at unity power factor. What is the primary current?",
+      "options": [
+        "6 A",
+        "300 mA",
+        "15 mA",
+        "60 mA"
+      ],
+      "answer": 2,
+      "miss": [
+        "This increases current on the higher-voltage side.",
+        "Equal power can pass through the two windings at different currents.",
+        "",
+        "Find the voltage ratio using both windings, 5/100."
+      ],
+      "steps": [
+        "The device receives 5 × 0.300 = 1.50 W.",
+        "An ideal transformer draws that same 1.50 W from the primary, so I = 1.50/100 = 0.015 A."
+      ],
+      "transfer": "In an ideal transformer, raising voltage lowers current for the same output power.",
+      "reference": "NCERT Class XII Physics, Alternating Current, §7.8, transformers",
+      "url": "https://ncert.nic.in/textbook/pdf/leph107.pdf#page=18"
+    },
+    {
+      "id": "physics.rev.tapped-primary",
+      "clue": "physics.transformer-ratios",
+      "stem": "A transformer has 900 turns on its primary winding and 90 turns on its secondary. An ideal 60 V rms source is connected across a 300-turn portion of the primary. What is the open-circuit rms voltage across the whole secondary?",
+      "options": [
+        "6 V",
+        "18 V",
+        "180 V",
+        "60 V"
+      ],
+      "answer": 1,
+      "miss": [
+        "The applied 60 V spans only 300 primary turns.",
+        "",
+        "Use the number of secondary turns divided by the energised primary turns.",
+        "Each turn sees the same voltage, but the windings use different numbers of turns."
+      ],
+      "steps": [
+        "The voltage per active primary turn is 60/300 = 0.20 V.",
+        "All 90 secondary turns link the same changing flux, giving 90 × 0.20 = 18 V."
+      ],
+      "transfer": "Count turns between the two actual terminals of each winding.",
+      "reference": "NCERT Class XII Physics, Alternating Current, §7.8, transformers",
+      "url": "https://ncert.nic.in/textbook/pdf/leph107.pdf#page=18"
+    },
+    {
+      "id": "physics.rev.capacitor-charge-cycle",
+      "clue": "physics.time-weighting",
+      "stem": "A device draws +3 mA for the first 2 ms of every 6 ms cycle. Its current is constant during the remaining 4 ms. Which value makes the net charge per cycle zero?",
+      "options": [
+        "−3 mA",
+        "+1.5 mA",
+        "−6 mA",
+        "−1.5 mA"
+      ],
+      "answer": 3,
+      "miss": [
+        "Equal current magnitudes would balance only for equal times.",
+        "The second interval must undo the positive charge transfer.",
+        "The reverse interval is longer, so a smaller current magnitude suffices.",
+        ""
+      ],
+      "steps": [
+        "The first interval transfers +3 mA × 2 ms = +6 µC.",
+        "To transfer −6 µC in 4 ms the current must be −1.5 mA."
+      ],
+      "transfer": "Draw signed areas on a current–time plot before dividing by the period.",
+      "reference": "NCERT Class XII Physics, Alternating Current, §7.7, instantaneous and average power",
+      "url": "https://ncert.nic.in/textbook/pdf/leph107.pdf#page=14"
+    },
+    {
+      "id": "physics.rev.return-energy",
+      "clue": "physics.time-weighting",
+      "stem": "Over one repeating 5 ms cycle, a load absorbs a constant 4 W for 3 ms, then returns a constant 1 W to the source for 2 ms. What mean power is delivered to the load?",
+      "options": [
+        "2.0 W",
+        "2.8 W",
+        "1.5 W",
+        "3.0 W"
+      ],
+      "answer": 0,
+      "miss": [
+        "",
+        "Adding the returned energy as positive gives this value.",
+        "The two power levels last for different times.",
+        "Subtracting the two power readings leaves out their durations."
+      ],
+      "steps": [
+        "The source gives the load 12 mJ and receives 2 mJ back.",
+        "Divide the 10 mJ net energy by 5 ms to get 2.0 W."
+      ],
+      "transfer": "Treat an interval of energy return as negative when averaging delivered power.",
+      "reference": "NCERT Class XII Physics, Alternating Current, §7.7, instantaneous and average power",
+      "url": "https://ncert.nic.in/textbook/pdf/leph107.pdf#page=14"
+    },
+    {
+      "id": "physics.rev.balmer-limit",
+      "clue": "physics.transition-gap",
+      "stem": "An H atom in n = 2 absorbs exactly enough energy to reach the ionisation limit. Another H atom reaches the same limit from n = 1. For Eₙ = −13.6/n² eV, how does the first photon’s wavelength compare with the second?",
+      "options": [
+        "One quarter as long",
+        "Four times as long",
+        "Twice as long",
+        "The same length"
+      ],
+      "answer": 1,
+      "miss": [
+        "This is the first-to-second energy ratio. Wavelength varies inversely with that energy.",
+        "",
+        "Binding energy varies with 1/n².",
+        "The final energy level is shared, but the starting levels differ."
+      ],
+      "steps": [
+        "The continuum is assigned zero energy. The two gaps are 3.4 eV and 13.6 eV.",
+        "A photon with one quarter of the energy has four times the wavelength."
+      ],
+      "transfer": "Mark both endpoints even when one is the continuum.",
+      "reference": "NCERT Class XII Physics, Atoms, §§12.4–12.5, hydrogen energy levels and line spectra",
+      "url": "https://ncert.nic.in/textbook/pdf/leph204.pdf#page=11"
+    },
+    {
+      "id": "physics.rev.adjacent-transitions",
+      "clue": "physics.transition-gap",
+      "stem": "An atom has bound levels at −8 eV, −5 eV and −2 eV. A collection of atoms in the top level can decay by any allowed direct or two-step route. Assume every downward transition shown by these levels is allowed. How many distinct photon wavelengths can be emitted?",
+      "options": [
+        "One",
+        "Three",
+        "Two",
+        "Four"
+      ],
+      "answer": 2,
+      "miss": [
+        "A direct jump spans twice the energy of either short jump.",
+        "Two different transitions share the same energy gap here.",
+        "",
+        "Count distinct positive gaps between pairs of levels."
+      ],
+      "steps": [
+        "The two adjacent drops each release 3 eV. The direct drop releases 6 eV.",
+        "Equal photon energies give equal wavelengths, so the spectrum contains two distinct wavelengths."
+      ],
+      "transfer": "Count distinct energy differences when a diagram has equally spaced levels.",
+      "reference": "NCERT Class XII Physics, Atoms, §§12.4–12.5, hydrogen energy levels and line spectra",
+      "url": "https://ncert.nic.in/textbook/pdf/leph204.pdf#page=11"
+    },
+    {
+      "id": "physics.rev.orbit-speed",
+      "clue": "physics.bohr-orbit",
+      "stem": "In hydrogen’s Bohr model an electron moves from a circular orbit of radius r to one of radius 9r. What happens to its speed and its kinetic energy?",
+      "options": [
+        "Speed becomes v/9 and kinetic energy K/81",
+        "Speed becomes 3v and kinetic energy 9K",
+        "Speed becomes v/3 and kinetic energy K/3",
+        "Speed becomes v/3 and kinetic energy K/9"
+      ],
+      "answer": 3,
+      "miss": [
+        "The Coulomb force gives v² proportional to 1/r.",
+        "The weaker attraction in a larger circular orbit accompanies a lower speed.",
+        "Kinetic energy depends on the square of speed.",
+        ""
+      ],
+      "steps": [
+        "Coulomb force supplies centripetal force, so v² is proportional to 1/r for the same nucleus.",
+        "At nine times the radius, v² falls to one ninth, hence v falls to one third and K to one ninth."
+      ],
+      "transfer": "Write the quantity that scales as 1/r before taking a square root.",
+      "reference": "NCERT Class XII Physics, Atoms, §§12.4 and 12.6, Bohr orbits and matter waves",
+      "url": "https://ncert.nic.in/textbook/pdf/leph204.pdf#page=8"
+    },
+    {
+      "id": "physics.rev.orbit-potential",
+      "clue": "physics.bohr-orbit",
+      "stem": "A hydrogen electron in a circular Bohr orbit has electrostatic potential energy −6.8 eV. How much energy must be supplied to free the electron at rest at infinity?",
+      "options": [
+        "3.4 eV",
+        "6.8 eV",
+        "13.6 eV",
+        "1.7 eV"
+      ],
+      "answer": 0,
+      "miss": [
+        "",
+        "The bound electron also has positive kinetic energy.",
+        "That is the ground-state threshold. Use the given orbit energy.",
+        "The potential energy is twice the total bound-state energy. Apply that factor once."
+      ],
+      "steps": [
+        "In a Coulomb circular orbit K = −U/2 = +3.4 eV.",
+        "The initial total is −3.4 eV. Raising it to zero takes 3.4 eV."
+      ],
+      "transfer": "Ionisation raises the total energy of the bound atom to the continuum.",
+      "reference": "NCERT Class XII Physics, Atoms, §§12.4 and 12.6, Bohr orbits and matter waves",
+      "url": "https://ncert.nic.in/textbook/pdf/leph204.pdf#page=8"
+    },
+    {
+      "id": "physics.rev.compare-impact",
+      "clue": "physics.scattering-energy",
+      "stem": "Two identical alpha particles pass on opposite sides of the same fixed heavy nucleus with equal initial speeds. Each initial straight-line path is the same perpendicular distance from the nucleus. Ignore radiation. Which statement holds far from the nucleus after scattering?",
+      "options": [
+        "One has a lower final speed because its path bends left",
+        "Their scattering angles have equal magnitudes and their final speeds are equal",
+        "The particle passing on the right has a smaller angle magnitude",
+        "They leave at different speeds because the nucleus exerts different impulses in direction"
+      ],
+      "answer": 1,
+      "miss": [
+        "Left and right are mirror-image paths in the same central field.",
+        "",
+        "Deflection magnitude depends on the offset distance and kinetic energy.",
+        "A change of momentum direction does not imply a change of final kinetic energy."
+      ],
+      "steps": [
+        "Reflecting one trajectory in the centre line gives the other. The bends have equal magnitude.",
+        "Between two far-away points the potential energy returns to its starting value, so each final speed equals its incoming speed."
+      ],
+      "transfer": "Separate what fixes the direction of motion from what fixes the final speed.",
+      "reference": "NCERT Class XII Physics, Atoms, §12.2, alpha-particle scattering and closest approach",
+      "url": "https://ncert.nic.in/textbook/pdf/leph204.pdf#page=5"
+    },
+    {
+      "id": "physics.rev.halfway-potential",
+      "clue": "physics.scattering-energy",
+      "stem": "An alpha particle moves head-on from far away towards a fixed heavy nucleus. Its initial kinetic energy is K and its turning distance is d. On the inward journey, how much kinetic energy remains at 4d?",
+      "options": [
+        "K/4",
+        "Zero",
+        "3K/4",
+        "K/16"
+      ],
+      "answer": 2,
+      "miss": [
+        "At 4d, K/4 has become electrical potential energy.",
+        "Only at d has all kinetic energy been converted into potential energy.",
+        "",
+        "Coulomb potential energy follows 1/r, whereas the force follows 1/r²."
+      ],
+      "steps": [
+        "At the turning point U(d) = K.",
+        "At four times this distance the electrostatic potential energy is K/4. The remaining kinetic energy is K − K/4 = 3K/4."
+      ],
+      "transfer": "Use the potential-energy law, then subtract that energy from the conserved total.",
+      "reference": "NCERT Class XII Physics, Atoms, §12.2, alpha-particle scattering and closest approach",
+      "url": "https://ncert.nic.in/textbook/pdf/leph204.pdf#page=5"
+    },
+    {
+      "id": "physics.rev.same-neutrons",
+      "clue": "physics.nucleon-count",
+      "stem": "Two neutral atoms X and Y have 19 and 20 electrons respectively. Their nuclei have the same number of neutrons. If X has mass number 39, what is the mass number of Y?",
+      "options": [
+        "38",
+        "39",
+        "40",
+        "41"
+      ],
+      "answer": 2,
+      "miss": [
+        "Y has an additional proton while the neutron count stays fixed.",
+        "Equal neutron count alone does not make the mass numbers equal.",
+        "",
+        "The proton count increases by one and the neutron count stays at twenty."
+      ],
+      "steps": [
+        "In a neutral atom the electron count gives Z. X has 39 − 19 = 20 neutrons.",
+        "Y’s nucleus contains the same 20 neutrons and 20 protons, so A = 40."
+      ],
+      "transfer": "Find Z and N separately, then add them for the mass number.",
+      "reference": "NCERT Class XII Physics, Nuclei, §13.2, atomic masses and composition of nuclei",
+      "url": "https://ncert.nic.in/textbook/pdf/leph205.pdf#page=3"
+    },
+    {
+      "id": "physics.rev.ion-isotope",
+      "clue": "physics.nucleon-count",
+      "stem": "A sample consists of singly positive ions with 17 electrons and 22 neutrons each. Which neutral atoms are isotopes of the element in this sample but have a different mass number?",
+      "options": [
+        "Atoms with 17 protons and 22 neutrons",
+        "Atoms with 18 protons and 20 neutrons",
+        "Atoms with 18 protons and 22 neutrons",
+        "Atoms with 20 protons and 20 neutrons"
+      ],
+      "answer": 1,
+      "miss": [
+        "Charge changes the electron count. Seventeen electrons in a positive ion imply eighteen protons.",
+        "",
+        "Neutralising this ion alone retains exactly the same nuclide.",
+        "Keeping the original mass number while changing proton number gives a different element."
+      ],
+      "steps": [
+        "Losing one electron gives the positive ion. Its 17 remaining electrons correspond to 18 protons.",
+        "An isotope must keep those 18 protons and change the neutron count. With 20 neutrons its mass number is 38 instead of 40."
+      ],
+      "transfer": "Distinguish changing the electron count from changing the nucleus.",
+      "reference": "NCERT Class XII Physics, Nuclei, §13.2, atomic masses and composition of nuclei",
+      "url": "https://ncert.nic.in/textbook/pdf/leph205.pdf#page=3"
+    },
+    {
+      "id": "physics.rev.equal-density",
+      "clue": "physics.nuclear-volume",
+      "stem": "Two model nuclei have the same uniform mass density and practically the same mass per nucleon. Nucleus X has mass number 27 and Y has mass number 64. What is their surface-area ratio, area of Y divided by area of X?",
+      "options": [
+        "64/27",
+        "4/3",
+        "256/81",
+        "16/9"
+      ],
+      "answer": 3,
+      "miss": [
+        "This is their volume ratio.",
+        "This is their radius ratio.",
+        "Surface area uses two powers of the radius ratio.",
+        ""
+      ],
+      "steps": [
+        "Uniform density gives volume ∝ A, so the radius ratio is ∛(64/27) = 4/3.",
+        "The surface area of a sphere varies as r², giving (4/3)² = 16/9."
+      ],
+      "transfer": "Identify whether the requested observable uses one, two or three powers of radius.",
+      "reference": "NCERT Class XII Physics, Nuclei, §13.3, size of the nucleus",
+      "url": "https://ncert.nic.in/textbook/pdf/leph205.pdf#page=4"
+    },
+    {
+      "id": "physics.rev.radius-error",
+      "clue": "physics.nuclear-volume",
+      "stem": "Two analyses use the same mass for a spherical nucleus. The radius in the second analysis is 1.10 times the first. Approximately how many times as large is the second calculated density?",
+      "options": [
+        "0.75",
+        "0.91",
+        "1.10",
+        "1.33"
+      ],
+      "answer": 0,
+      "miss": [
+        "",
+        "This uses only one inverse power of the radius ratio.",
+        "At fixed mass, more volume means less density.",
+        "This is the increase in the model volume, not the density."
+      ],
+      "steps": [
+        "A 1.10-fold radius gives 1.10³ = 1.331 times the volume.",
+        "Mass stays fixed, so the density ratio is 1/1.331, approximately 0.75."
+      ],
+      "transfer": "When mass stays fixed, invert the volume ratio for density.",
+      "reference": "NCERT Class XII Physics, Nuclei, §13.3, size of the nucleus",
+      "url": "https://ncert.nic.in/textbook/pdf/leph205.pdf#page=4"
+    },
+    {
+      "id": "physics.rev.daughter-binding",
+      "clue": "physics.binding-total",
+      "stem": "A model nucleus of mass number 16 has total binding energy 128 MeV. Removing one neutron requires 10 MeV. What is the mean binding energy per nucleon of the remaining ground-state nucleus?",
+      "options": [
+        "7.375 MeV",
+        "8.53 MeV",
+        "About 7.87 MeV",
+        "10 MeV"
+      ],
+      "answer": 2,
+      "miss": [
+        "118/16 uses the original number of nucleons for the daughter.",
+        "The parent’s entire binding does not remain after a neutron is separated.",
+        "",
+        "This is the separation energy for one neutron, rather than the average for the daughter."
+      ],
+      "steps": [
+        "The daughter’s total binding is 128 − 10 = 118 MeV. A free neutron contributes zero binding.",
+        "Fifteen nucleons remain, so the mean is 118/15 ≈ 7.87 MeV per nucleon."
+      ],
+      "transfer": "Apply the separation energy to totals, then divide by the final nucleon count.",
+      "reference": "NCERT Class XII Physics, Nuclei, §13.4, mass-energy and nuclear binding energy",
+      "url": "https://ncert.nic.in/textbook/pdf/leph205.pdf#page=6"
+    },
+    {
+      "id": "physics.rev.equal-nuclei",
+      "clue": "physics.binding-total",
+      "stem": "One sample holds 100 nuclei of mass number 12 with binding energy 7.5 MeV per nucleon. A second sample holds 100 nuclei of mass number 16 with binding energy 8.0 MeV per nucleon. How much more total binding energy does the second sample have?",
+      "options": [
+        "50 MeV",
+        "3,800 MeV",
+        "38 MeV",
+        "12,800 MeV"
+      ],
+      "answer": 1,
+      "miss": [
+        "This multiplies the change per nucleon by the number of nuclei. Each nucleus contains many nucleons.",
+        "",
+        "This is the difference for just one nucleus from each sample.",
+        "The question asks for the excess over the first sample."
+      ],
+      "steps": [
+        "One nucleus contributes 12 × 7.5 = 90 MeV in the first sample and 16 × 8 = 128 MeV in the second.",
+        "There are 100 such pairs, giving 100 × (128 − 90) = 3,800 MeV."
+      ],
+      "transfer": "Check whether the problem fixes the number of nuclei or the mass of each sample.",
+      "reference": "NCERT Class XII Physics, Nuclei, §13.4, mass-energy and nuclear binding energy",
+      "url": "https://ncert.nic.in/textbook/pdf/leph205.pdf#page=6"
+    },
+    {
+      "id": "physics.rev.excited-mass",
+      "clue": "physics.mass-difference",
+      "stem": "Two nuclei of the same isotope are initially at rest. One is in its ground state and the other has 4.66 MeV of excitation energy. Using 1 u c² = 932 MeV, which mass difference follows?",
+      "options": [
+        "The excited nucleus is lighter by 0.005 u",
+        "They have identical rest masses",
+        "The excited nucleus is heavier by 200 u",
+        "The excited nucleus is heavier by 0.005 u"
+      ],
+      "answer": 3,
+      "miss": [
+        "Supplying internal energy increases a system’s rest mass.",
+        "The isotope fixes its proton and neutron counts, while internal energy can change.",
+        "Divide the energy increment by the energy per atomic mass unit.",
+        ""
+      ],
+      "steps": [
+        "The excited state contains an extra 4.66 MeV of internal energy.",
+        "The mass increment is ΔE/c² = (4.66/932) u = 0.005 u."
+      ],
+      "transfer": "Rest mass includes internal excitation even for the same nuclide.",
+      "reference": "NCERT Class XII Physics, Nuclei, §13.4, mass-energy and nuclear binding energy",
+      "url": "https://ncert.nic.in/textbook/pdf/leph205.pdf#page=5"
+    },
+    {
+      "id": "physics.rev.neutral-label",
+      "clue": "physics.mass-difference",
+      "stem": "A table gives a neutral atom’s mass M for a nucleus with Z protons and N neutrons. It also lists neutral hydrogen mass mH and free neutron mass mn. Ignoring electron binding energies, which expression gives the nuclear binding energy?",
+      "options": [
+        "(ZmH + Nmn − M)c²",
+        "(M − ZmH − Nmn)c²",
+        "(ZmH + Nmn − M − Zme)c², where me is electron mass",
+        "(NmH + Zmn − M)c²"
+      ],
+      "answer": 0,
+      "miss": [
+        "",
+        "Bound atoms weigh less than the separated constituents. Binding energy is quoted as a positive removal energy.",
+        "The same Z electrons occur on both sides of the comparison and already cancel.",
+        "Associate hydrogen masses with protons and free neutron masses with neutrons."
+      ],
+      "steps": [
+        "Imagine Z neutral hydrogen atoms and N neutrons on one side, the neutral atom on the other.",
+        "Each side contains Z electrons. The uncancelled mass deficit measures the energy released by nuclear binding."
+      ],
+      "transfer": "Write down the constituents on each side before applying a correction for electrons.",
+      "reference": "NCERT Class XII Physics, Nuclei, §13.4, mass-energy and nuclear binding energy",
+      "url": "https://ncert.nic.in/textbook/pdf/leph205.pdf#page=5"
+    },
+    {
+      "id": "physics.rev.compensated-charge",
+      "clue": "physics.carriers",
+      "stem": "A uniformly doped silicon specimen contains 9 × 10¹⁵ singly ionised donors and 5 × 10¹⁵ singly ionised acceptors per cm³. Hole density is negligible. Which mobile charge carriers and concentration approximately maintain neutrality?",
+      "options": [
+        "Holes, 4 × 10¹⁵ cm⁻³",
+        "Electrons, 14 × 10¹⁵ cm⁻³",
+        "Electrons, 4 × 10¹⁵ cm⁻³",
+        "Holes, 5 × 10¹⁵ cm⁻³"
+      ],
+      "answer": 2,
+      "miss": [
+        "Excess positive donor ions are balanced by negative mobile carriers.",
+        "The fixed donor and acceptor ions have opposite signs.",
+        "",
+        "Most acceptors are compensated by the more numerous donors."
+      ],
+      "steps": [
+        "Ionised donors are positive and ionised acceptors are negative. Their fixed net charge is +4 × 10¹⁵ elementary charges per cm³.",
+        "Electrons supply nearly all of the compensating negative charge."
+      ],
+      "transfer": "Give each ion and mobile carrier its sign before balancing charge.",
+      "reference": "NCERT Class XII Physics, Semiconductor Electronics, §§14.3–14.5, intrinsic and extrinsic semiconductors and the p–n junction",
+      "url": "https://ncert.nic.in/textbook/pdf/leph206.pdf#page=7"
+    },
+    {
+      "id": "physics.rev.junction-ions",
+      "clue": "physics.carriers",
+      "stem": "An unbiased silicon p–n junction has a depletion region. What primarily provides the positive charge on the n side of this layer?",
+      "options": [
+        "Mobile holes swept to the n side",
+        "Fixed donors whose electrons have diffused away",
+        "Mobile donors drifting towards the p side",
+        "Fixed acceptors that have captured electrons"
+      ],
+      "answer": 1,
+      "miss": [
+        "The depletion layer has few mobile carriers.",
+        "",
+        "Dopant atoms occupy sites in the crystal lattice.",
+        "Such acceptors are negatively charged and belong to the p side."
+      ],
+      "steps": [
+        "Electrons near the junction diffuse from the n side and recombine with holes.",
+        "Ionised donor atoms stay behind, giving the depleted n side a positive fixed charge."
+      ],
+      "transfer": "Ask whether a diagram labels charge in the lattice or a mobile carrier.",
+      "reference": "NCERT Class XII Physics, Semiconductor Electronics, §§14.3–14.5, intrinsic and extrinsic semiconductors and the p–n junction",
+      "url": "https://ncert.nic.in/textbook/pdf/leph206.pdf#page=7"
+    },
+    {
+      "id": "physics.rev.led-series",
+      "clue": "physics.diode-path",
+      "stem": "A battery, a resistor of 400 Ω and two identical forward-biased diodes are in one series loop. Each diode has a constant 0.70 V drop. If the battery is 3.0 V, what is the current?",
+      "options": [
+        "7.5 mA",
+        "5.75 mA",
+        "2.0 mA",
+        "4.0 mA"
+      ],
+      "answer": 3,
+      "miss": [
+        "The entire 3.0 V is not across the resistor.",
+        "Both series diodes have a forward drop.",
+        "The same full current passes through every series element.",
+        ""
+      ],
+      "steps": [
+        "The two diodes use 1.40 V together.",
+        "The resistor has 3.0 − 1.4 = 1.6 V, so I = 1.6/400 A = 4.0 mA."
+      ],
+      "transfer": "Trace a complete conducting path and mark each forward drop once.",
+      "reference": "NCERT Class XII Physics, Semiconductor Electronics, §§14.6–14.7, bias and rectification",
+      "url": "https://ncert.nic.in/textbook/pdf/leph206.pdf#page=12"
+    },
+    {
+      "id": "physics.rev.reverse-check",
+      "clue": "physics.diode-path",
+      "stem": "A 1 kΩ resistor connects a diode’s anode to +3 V. Its cathode connects directly to +4 V. Model the diode as having zero reverse current and a 0.7 V drop when conducting. What are its anode potential and current?",
+      "options": [
+        "+3 V and 0 mA",
+        "+4.7 V and 1.7 mA",
+        "+2.3 V and 0.7 mA",
+        "+4 V and 1 mA"
+      ],
+      "answer": 0,
+      "miss": [
+        "",
+        "Forcing the diode to conduct would require its anode to exceed the voltage feeding the resistor.",
+        "A forward drop applies only after forward conduction is established.",
+        "A reverse-biased diode does not short the two sources together."
+      ],
+      "steps": [
+        "Try the zero-current state. With zero resistor drop, the anode sits at +3 V.",
+        "The cathode is at +4 V, so this gives reverse bias and the assumed zero current is consistent."
+      ],
+      "transfer": "Test the open-diode voltages before assigning a forward drop.",
+      "reference": "NCERT Class XII Physics, Semiconductor Electronics, §§14.6–14.7, bias and rectification",
+      "url": "https://ncert.nic.in/textbook/pdf/leph206.pdf#page=12"
+    },
+    {
+      "id": "physics.rev.dark-offset",
+      "clue": "physics.light-current",
+      "stem": "A reverse-biased photodiode reads 5 µA under one lamp and 9 µA when the incident photon rate is doubled. Collection efficiency and dark current stay constant. What is the current in darkness?",
+      "options": [
+        "0.5 µA",
+        "1 µA",
+        "4 µA",
+        "5 µA"
+      ],
+      "answer": 1,
+      "miss": [
+        "Subtract the two readings to isolate the light current for one lamp.",
+        "",
+        "This is the current contributed by one lamp.",
+        "The one-lamp reading already includes light-generated carriers."
+      ],
+      "steps": [
+        "Doubling the photon rate adds one original lamp contribution. That increment is 9 − 5 = 4 µA.",
+        "The initial 5 µA therefore contains 4 µA of photocurrent and 1 µA of dark current."
+      ],
+      "transfer": "Use a difference of readings to isolate the part that follows photon rate.",
+      "reference": "NIOS Senior Secondary Physics, Lesson 28, §§28.6.2–28.6.3, light-emitting diodes and photodiodes",
+      "url": "https://nios.ac.in/media/documents/SrSec312NEW/312_Physics_Eng/312_Physics_Eng_Lesson28.pdf#page=17"
+    },
+    {
+      "id": "physics.rev.flux-colours",
+      "clue": "physics.light-current",
+      "stem": "A photodiode receives equal photon rates from two separate monochromatic beams, one at 450 nm and the other at 600 nm. Both photon energies exceed its band gap and its collection efficiency is the same. Compare the light-generated currents.",
+      "options": [
+        "The 450 nm beam gives 4/3 as much current",
+        "The 600 nm beam gives 4/3 as much current",
+        "The two currents are equal",
+        "The 600 nm beam gives no current"
+      ],
+      "answer": 2,
+      "miss": [
+        "Its photons have higher energy, but the given photon rates are equal.",
+        "More long-wavelength photons arrive only if the optical powers are held equal.",
+        "",
+        "Both photon energies are stated to exceed the band gap."
+      ],
+      "steps": [
+        "Collected charge per second equals photon rate times collection efficiency times electron charge.",
+        "Each of those factors is the same for both beams, so their light-generated currents are equal."
+      ],
+      "transfer": "Underline whether the comparison fixes optical power or photons per second.",
+      "reference": "NIOS Senior Secondary Physics, Lesson 28, §§28.6.2–28.6.3, light-emitting diodes and photodiodes",
+      "url": "https://nios.ac.in/media/documents/SrSec312NEW/312_Physics_Eng/312_Physics_Eng_Lesson28.pdf#page=17"
+    },
+    {
+      "id": "physics.rev.damaged-load",
+      "clue": "physics.branch-current",
+      "stem": "An ideal 5.0 V Zener is regulating a load from a 12 V supply through a 350 Ω series resistor. Its maximum safe current is 18 mA. What happens immediately if the load branch opens, treating the Zener as clamped at 5.0 V while checking the rating?",
+      "options": [
+        "Its current becomes zero",
+        "It stays within rating at 14.3 mA",
+        "Its current becomes 34.3 mA",
+        "Its current reaches 20 mA and exceeds the rating"
+      ],
+      "answer": 3,
+      "miss": [
+        "Opening the load leaves the Zener branch connected.",
+        "The series resistor has 12 − 5 volts across it.",
+        "The resistor does not have the whole 12 V across it while clamping.",
+        ""
+      ],
+      "steps": [
+        "The series current is (12 − 5)/350 = 20 mA.",
+        "The open load takes none of that current, so all 20 mA would flow through the Zener, above 18 mA."
+      ],
+      "transfer": "Check the light-load limit as well as the heavy-load limit in a shunt regulator.",
+      "reference": "NIOS Senior Secondary Physics, Lesson 29, §29.1.2, Zener diode voltage regulation",
+      "url": "https://nios.ac.in/media/documents/SrSec312NEW/312_Physics_Eng/312_Physics_Eng_Lesson29.pdf#page=6"
+    },
+    {
+      "id": "physics.rev.lost-clamp",
+      "clue": "physics.branch-current",
+      "stem": "A 6 V ideal Zener is connected across a load. The supply is 10 V through a 1.0 kΩ series resistor and the load is now 1.0 kΩ. Ignore all leakage. What is the steady load voltage?",
+      "options": [
+        "6 V",
+        "5 V",
+        "4 V",
+        "10 V"
+      ],
+      "answer": 1,
+      "miss": [
+        "Holding 6 V would require 6 mA in the load, more than the source resistor can supply at that voltage.",
+        "",
+        "Four volts is the series drop that would occur if the Zener could clamp at 6 V.",
+        "The load and series resistance both have current through them."
+      ],
+      "steps": [
+        "Test a 6 V output. The series branch supplies 4 mA while the load would need 6 mA, so that state cannot hold.",
+        "With the Zener off, the equal resistors divide 10 V equally and give 5 V, below breakdown."
+      ],
+      "transfer": "Check whether the proposed clamp leaves any positive current for the Zener.",
+      "reference": "NIOS Senior Secondary Physics, Lesson 29, §29.1.2, Zener diode voltage regulation",
+      "url": "https://nios.ac.in/media/documents/SrSec312NEW/312_Physics_Eng/312_Physics_Eng_Lesson29.pdf#page=6"
+    },
+    {
+      "id": "physics.rev.both-tied",
+      "clue": "physics.gate-output",
+      "stem": "Both inputs of one NAND gate are tied to A. Its output and a separate input B feed an AND gate. Which input pair makes the final output high?",
+      "options": [
+        "A = 1, B = 1",
+        "A = 1, B = 0",
+        "A = 0, B = 1",
+        "A = 0, B = 0"
+      ],
+      "answer": 2,
+      "miss": [
+        "The tied NAND acts as an inverter and supplies zero here.",
+        "The last AND already has a zero input from B.",
+        "",
+        "The first gate supplies one, but the other AND input is zero."
+      ],
+      "steps": [
+        "The tied NAND sends out NOT A.",
+        "The AND output needs both NOT A and B to equal one, giving A = 0 and B = 1."
+      ],
+      "transfer": "Write a temporary name for the output of each intermediate gate.",
+      "reference": "NIOS Senior Secondary Physics, Lesson 29, §29.3, logic gates",
+      "url": "https://nios.ac.in/media/documents/SrSec312NEW/312_Physics_Eng/312_Physics_Eng_Lesson29.pdf#page=15"
+    },
+    {
+      "id": "physics.rev.count-nor",
+      "clue": "physics.gate-output",
+      "stem": "A and B feed an OR gate. Its output and C feed a NOR gate. Across all eight possible input triples, how many make the last output high?",
+      "options": [
+        "One",
+        "Two",
+        "Four",
+        "Seven"
+      ],
+      "answer": 0,
+      "miss": [
+        "",
+        "A zero from the OR uses a single pair, and C is also fixed.",
+        "Fixing C at zero is necessary, but the OR must also give zero.",
+        "Seven is the count for a low final output."
+      ],
+      "steps": [
+        "NOR gives one only when both its inputs are zero.",
+        "This requires C = 0 and A OR B = 0, leaving only (0,0,0)."
+      ],
+      "transfer": "Work backwards from the required final output, including the last inversion.",
+      "reference": "NIOS Senior Secondary Physics, Lesson 29, §29.3, logic gates",
+      "url": "https://nios.ac.in/media/documents/SrSec312NEW/312_Physics_Eng/312_Physics_Eng_Lesson29.pdf#page=15"
+    },
+    {
+      "id": "physics.rev.geometry-match",
+      "clue": "physics.conductivity-geometry",
+      "stem": "A doped semiconductor bar has twice the conductivity of a second bar. It has three times the length and must have the same resistance as the second bar. What cross-sectional area is required relative to the second bar?",
+      "options": [
+        "Six times",
+        "Two thirds as much",
+        "One sixth as much",
+        "Three halves as much"
+      ],
+      "answer": 3,
+      "miss": [
+        "Higher conductivity reduces resistance and partly offsets the greater length.",
+        "This is the reciprocal of the area needed to keep resistance fixed.",
+        "A longer bar needs an increased area if the conductivity increase is smaller than the length increase.",
+        ""
+      ],
+      "steps": [
+        "For a uniform bar R = L/(σA).",
+        "At a fixed resistance the area is proportional to L/σ, giving an area ratio 3/2."
+      ],
+      "transfer": "Write R in terms of both the material and the dimensions before cancelling factors.",
+      "reference": "NCERT Class XII Physics, Semiconductor Electronics, §14.4, extrinsic semiconductor carriers, with R = length/(conductivity × area)",
+      "url": "https://ncert.nic.in/textbook/pdf/leph206.pdf#page=7"
+    },
+    {
+      "id": "physics.rev.mobilities",
+      "clue": "physics.conductivity-geometry",
+      "stem": "Two bars have the same length, cross section and density of mobile majority carriers. One conducts mainly by electrons, the other by holes. The electron mobility in the first is four times the hole mobility in the second. Ignore minority conduction. At equal applied voltage what is the electron-bar current relative to the hole-bar current?",
+      "options": [
+        "One quarter as large",
+        "The same",
+        "Twice as large",
+        "Four times as large"
+      ],
+      "answer": 3,
+      "miss": [
+        "Higher mobility means greater conductivity at the same carrier density.",
+        "Carrier counts are equal but their drift speeds differ at the same field.",
+        "At fixed field, drift speed is directly proportional to mobility.",
+        ""
+      ],
+      "steps": [
+        "Equal lengths under equal applied voltages give equal electric fields.",
+        "Current magnitude is nqμEA. Only mobility differs, so the electron bar carries four times the current."
+      ],
+      "transfer": "Compare carrier density, mobility, area and applied field separately.",
+      "reference": "NCERT Class XII Physics, Semiconductor Electronics, §14.4, extrinsic semiconductor carriers, with R = length/(conductivity × area)",
+      "url": "https://ncert.nic.in/textbook/pdf/leph206.pdf#page=7"
+    }
+  ],
+  "diagnostics": {
+    "AC01": [
+      "physics.rms-heating",
+      "physics.rms-heating",
+      null,
+      "physics.time-weighting"
+    ],
+    "AC02": [
+      null,
+      "physics.phase-timing",
+      "physics.phase-timing",
+      "physics.phase-timing"
+    ],
+    "AC03": [
+      "physics.series-phasors",
+      "physics.real-power",
+      "physics.series-phasors",
+      null
+    ],
+    "AC04": [
+      "physics.series-phasors",
+      null,
+      "physics.reactance-resonance",
+      "physics.reactance-resonance"
+    ],
+    "AC05": [
+      null,
+      "physics.reactance-resonance",
+      "physics.reactance-resonance",
+      "physics.reactance-resonance"
+    ],
+    "AC06": [
+      "physics.reactance-resonance",
+      "physics.reactance-resonance",
+      null,
+      "physics.reactance-resonance"
+    ],
+    "AC07": [
+      "physics.transformer-ratios",
+      null,
+      "physics.transformer-ratios",
+      "physics.transformer-ratios"
+    ],
+    "AC08": [
+      "physics.phase-timing",
+      "physics.real-power",
+      "physics.phase-timing",
+      null
+    ],
+    "AC09": [
+      "physics.rms-heating",
+      "physics.real-power",
+      null,
+      "physics.rms-heating"
+    ],
+    "AC10": [
+      null,
+      "physics.reactance-resonance",
+      "physics.phase-timing",
+      "physics.reactance-resonance"
+    ],
+    "AC11": [
+      "physics.reactance-resonance",
+      null,
+      "physics.reactance-resonance",
+      "physics.reactance-resonance"
+    ],
+    "AC12": [
+      "physics.real-power",
+      "physics.series-phasors",
+      "physics.real-power",
+      null
+    ],
+    "AC13": [
+      "physics.reactance-resonance",
+      "physics.series-phasors",
+      null,
+      null
+    ],
+    "AC14": [
+      null,
+      "physics.series-phasors",
+      "physics.series-phasors",
+      "physics.series-phasors"
+    ],
+    "AC15": [
+      "physics.transformer-ratios",
+      "physics.real-power",
+      "physics.real-power",
+      null
+    ],
+    "AC16": [
+      "physics.reactance-resonance",
+      null,
+      "physics.reactance-resonance",
+      "physics.reactance-resonance"
+    ],
+    "AC17": [
+      null,
+      "physics.rms-heating",
+      "physics.series-phasors",
+      "physics.series-phasors"
+    ],
+    "AC18": [
+      "physics.phase-timing",
+      "physics.time-weighting",
+      null,
+      "physics.real-power"
+    ],
+    "AT01": [
+      null,
+      null,
+      "physics.transition-gap",
+      null
+    ],
+    "AT02": [
+      "physics.transition-gap",
+      "physics.transition-gap",
+      "physics.transition-gap",
+      null
+    ],
+    "AT03": [
+      null,
+      "physics.scattering-energy",
+      "physics.scattering-energy",
+      null
+    ],
+    "AT04": [
+      "physics.bohr-orbit",
+      "physics.bohr-orbit",
+      null,
+      "physics.bohr-orbit"
+    ],
+    "AT05": [
+      "physics.scattering-energy",
+      "physics.scattering-energy",
+      "physics.scattering-energy",
+      null
+    ],
+    "AT06": [
+      null,
+      "physics.transition-gap",
+      "physics.transition-gap",
+      "physics.transition-gap"
+    ],
+    "AT07": [
+      "physics.bohr-orbit",
+      "physics.bohr-orbit",
+      null,
+      "physics.bohr-orbit"
+    ],
+    "AT08": [
+      "physics.transition-gap",
+      null,
+      "physics.transition-gap",
+      "physics.transition-gap"
+    ],
+    "AT09": [
+      "physics.bohr-orbit",
+      "physics.bohr-orbit",
+      "physics.bohr-orbit",
+      null
+    ],
+    "AT10": [
+      null,
+      "physics.bohr-orbit",
+      "physics.bohr-orbit",
+      "physics.bohr-orbit"
+    ],
+    "AT11": [
+      "physics.scattering-energy",
+      "physics.scattering-energy",
+      null,
+      "physics.scattering-energy"
+    ],
+    "AT12": [
+      "physics.transition-gap",
+      null,
+      "physics.transition-gap",
+      "physics.transition-gap"
+    ],
+    "NU01": [
+      "physics.nucleon-count",
+      "physics.nucleon-count",
+      null,
+      "physics.nucleon-count"
+    ],
+    "NU02": [
+      "physics.nucleon-count",
+      null,
+      "physics.nucleon-count",
+      "physics.nucleon-count"
+    ],
+    "NU03": [
+      "physics.nuclear-volume",
+      "physics.nuclear-volume",
+      "physics.nuclear-volume",
+      null
+    ],
+    "NU04": [
+      null,
+      "physics.binding-total",
+      "physics.mass-difference",
+      "physics.mass-difference"
+    ],
+    "NU05": [
+      "physics.binding-total",
+      "physics.binding-total",
+      null,
+      "physics.binding-total"
+    ],
+    "NU06": [
+      "physics.mass-difference",
+      null,
+      "physics.mass-difference",
+      "physics.mass-difference"
+    ],
+    "NU07": [
+      "physics.binding-total",
+      "physics.binding-total",
+      "physics.binding-total",
+      null
+    ],
+    "NU08": [
+      null,
+      "physics.mass-difference",
+      "physics.mass-difference",
+      "physics.mass-difference"
+    ],
+    "NU09": [
+      "physics.nuclear-volume",
+      "physics.nuclear-volume",
+      null,
+      "physics.nuclear-volume"
+    ],
+    "NU10": [
+      "physics.mass-difference",
+      "physics.mass-difference",
+      null,
+      null
+    ],
+    "NU11": [
+      null,
+      "physics.binding-total",
+      "physics.binding-total",
+      "physics.binding-total"
+    ],
+    "NU12": [
+      "physics.binding-total",
+      null,
+      "physics.binding-total",
+      "physics.binding-total"
+    ],
+    "SC01": [
+      "physics.carriers",
+      null,
+      "physics.carriers",
+      "physics.carriers"
+    ],
+    "SC02": [
+      "physics.carriers",
+      "physics.carriers",
+      "physics.carriers",
+      null
+    ],
+    "SC03": [
+      null,
+      "physics.diode-path",
+      "physics.diode-path",
+      "physics.diode-path"
+    ],
+    "SC04": [
+      "physics.diode-path",
+      "physics.rms-heating",
+      null,
+      "physics.time-weighting"
+    ],
+    "SC05": [
+      "physics.light-current",
+      "physics.light-current",
+      "physics.light-current",
+      null
+    ],
+    "SC06": [
+      "physics.real-power",
+      null,
+      "physics.real-power",
+      "physics.real-power"
+    ],
+    "SC07": [
+      "physics.branch-current",
+      "physics.branch-current",
+      null,
+      "physics.branch-current"
+    ],
+    "SC08": [
+      null,
+      "physics.light-current",
+      "physics.diode-path",
+      "physics.real-power"
+    ],
+    "SC09": [
+      "physics.gate-output",
+      "physics.gate-output",
+      "physics.gate-output",
+      null
+    ],
+    "SC10": [
+      "physics.conductivity-geometry",
+      "physics.conductivity-geometry",
+      null,
+      "physics.conductivity-geometry"
+    ],
+    "SC11": [
+      null,
+      "physics.diode-path",
+      "physics.diode-path",
+      "physics.diode-path"
+    ],
+    "SC12": [
+      "physics.transformer-ratios",
+      "physics.diode-path",
+      "physics.diode-path",
+      null
+    ],
+    "SC13": [
+      "physics.branch-current",
+      null,
+      "physics.branch-current",
+      "physics.branch-current"
+    ],
+    "SC14": [
+      "physics.diode-path",
+      "physics.diode-path",
+      null,
+      "physics.diode-path"
+    ],
+    "SC15": [
+      null,
+      "physics.light-current",
+      "physics.light-current",
+      "physics.light-current"
+    ],
+    "SC16": [
+      "physics.branch-current",
+      "physics.diode-path",
+      "physics.branch-current",
+      null
+    ],
+    "SC17": [
+      "physics.gate-output",
+      null,
+      "physics.gate-output",
+      "physics.gate-output"
+    ],
+    "SC18": [
+      "physics.time-weighting",
+      "physics.time-weighting",
+      null,
+      "physics.time-weighting"
+    ],
+    "AC02.0": [
+      "physics.phase-timing",
+      null,
+      "physics.phase-timing"
+    ],
+    "AC02.1": [
+      "physics.phase-timing",
+      "physics.phase-timing",
+      null
+    ],
+    "AC02.t": [
+      null,
+      "physics.phase-timing",
+      "physics.phase-timing",
+      "physics.phase-timing"
+    ],
+    "AC07.0": [
+      "physics.transformer-ratios",
+      "physics.transformer-ratios",
+      null
+    ],
+    "AC07.1": [
+      null,
+      "physics.real-power",
+      "physics.transformer-ratios"
+    ],
+    "AC07.t": [
+      "physics.transformer-ratios",
+      "physics.transformer-ratios",
+      "physics.transformer-ratios",
+      null
+    ],
+    "AC13.0": [
+      null,
+      "physics.reactance-resonance",
+      "physics.reactance-resonance"
+    ],
+    "AC13.1": [
+      "physics.reactance-resonance",
+      null,
+      "physics.reactance-resonance"
+    ],
+    "AC13.t": [
+      "physics.series-phasors",
+      "physics.series-phasors",
+      null,
+      "physics.real-power"
+    ],
+    "AC16.0": [
+      "physics.reactance-resonance",
+      "physics.reactance-resonance",
+      null
+    ],
+    "AC16.1": [
+      null,
+      "physics.series-phasors",
+      "physics.reactance-resonance"
+    ],
+    "AC16.t": [
+      "physics.series-phasors",
+      null,
+      "physics.reactance-resonance",
+      "physics.series-phasors"
+    ],
+    "AT02.0": [
+      "physics.transition-gap",
+      null,
+      "physics.transition-gap"
+    ],
+    "AT02.1": [
+      "physics.transition-gap",
+      "physics.transition-gap",
+      null
+    ],
+    "AT02.t": [
+      "physics.transition-gap",
+      null,
+      "physics.transition-gap",
+      "physics.transition-gap"
+    ],
+    "AT05.0": [
+      "physics.scattering-energy",
+      "physics.scattering-energy",
+      null
+    ],
+    "AT05.1": [
+      null,
+      "physics.scattering-energy",
+      "physics.scattering-energy"
+    ],
+    "AT05.t": [
+      "physics.scattering-energy",
+      "physics.scattering-energy",
+      null,
+      "physics.scattering-energy"
+    ],
+    "AT09.0": [
+      null,
+      "physics.bohr-orbit",
+      "physics.bohr-orbit"
+    ],
+    "AT09.1": [
+      "physics.bohr-orbit",
+      null,
+      "physics.bohr-orbit"
+    ],
+    "AT09.t": [
+      "physics.bohr-orbit",
+      "physics.bohr-orbit",
+      "physics.bohr-orbit",
+      null
+    ],
+    "NU02.0": [
+      "physics.nucleon-count",
+      null,
+      "physics.nucleon-count"
+    ],
+    "NU02.1": [
+      null,
+      "physics.nucleon-count",
+      "physics.nucleon-count"
+    ],
+    "NU02.t": [
+      "physics.nucleon-count",
+      "physics.nuclear-volume",
+      null,
+      "physics.nucleon-count"
+    ],
+    "NU05.0": [
+      "physics.binding-total",
+      "physics.binding-total",
+      null
+    ],
+    "NU05.1": [
+      null,
+      "physics.binding-total",
+      "physics.binding-total"
+    ],
+    "NU05.t": [
+      null,
+      "physics.mass-difference",
+      "physics.binding-total",
+      "physics.binding-total"
+    ],
+    "NU09.0": [
+      "physics.nuclear-volume",
+      null,
+      "physics.nuclear-volume"
+    ],
+    "NU09.1": [
+      "physics.nuclear-volume",
+      "physics.nuclear-volume",
+      null
+    ],
+    "NU09.t": [
+      "physics.nuclear-volume",
+      "physics.nuclear-volume",
+      "physics.nuclear-volume",
+      null
+    ],
+    "SC03.0": [
+      "physics.diode-path",
+      null,
+      "physics.diode-path"
+    ],
+    "SC03.1": [
+      "physics.diode-path",
+      "physics.diode-path",
+      null
+    ],
+    "SC03.t": [
+      "physics.diode-path",
+      null,
+      "physics.diode-path",
+      "physics.diode-path"
+    ],
+    "SC06.0": [
+      null,
+      "physics.real-power",
+      "physics.real-power"
+    ],
+    "SC06.1": [
+      "physics.real-power",
+      null,
+      "physics.real-power"
+    ],
+    "SC06.t": [
+      "physics.real-power",
+      "physics.real-power",
+      "physics.real-power",
+      null
+    ],
+    "SC11.0": [
+      null,
+      "physics.diode-path",
+      "physics.diode-path"
+    ],
+    "SC11.1": [
+      "physics.diode-path",
+      "physics.diode-path",
+      null
+    ],
+    "SC11.t": [
+      "physics.diode-path",
+      "physics.diode-path",
+      null,
+      "physics.diode-path"
+    ],
+    "SC17.0": [
+      "physics.gate-output",
+      null,
+      "physics.gate-output"
+    ],
+    "SC17.1": [
+      "physics.gate-output",
+      "physics.gate-output",
+      null
+    ],
+    "SC17.t": [
+      null,
+      "physics.gate-output",
+      "physics.gate-output",
+      "physics.gate-output"
+    ]
+  }
+}

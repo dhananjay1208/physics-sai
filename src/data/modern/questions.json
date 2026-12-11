@@ -1,0 +1,1886 @@
+[
+  {
+    "id": "AC01",
+    "chapter": "AC",
+    "level": "NEET",
+    "topic": "RMS from heating",
+    "stem": "A fixed resistor carries a 2 A rms sinusoidal current for 6 s, then a sinusoidal current of peak 4√2 A for 2 s. Each interval contains whole cycles. Which steady DC current would produce the same total heat in 8 s?",
+    "options": [
+      "2.5 A",
+      "√11 A",
+      "√7 A",
+      "3 A"
+    ],
+    "answer": 2,
+    "hint": "Heat accumulates during both intervals. Write the heat for each interval before combining them.",
+    "steps": [
+      "A sinusoid of peak 4√2 A has an rms value of 4 A. The first reading, 2 A, is already an rms value.",
+      "Use heat = Iᵣₘₛ²Rt in each interval. The two contributions are 2² × R × 6 and 4² × R × 2, giving 56R joules in total when R is in ohms.",
+      "A DC current flowing for 8 s gives 8RI² = 56R. Hence I² = 7 A² and I = √7 A."
+    ],
+    "miss": [
+      "2.5 A is the time-weighted average of the two rms readings. Heating gives greater weight to the larger current because it depends on I².",
+      "This value comes from inserting 4√2 A as the rms current during the second interval. That number is its peak.",
+      "",
+      "3 A gives each rms reading equal weight. The two currents flow for different lengths of time."
+    ],
+    "transfer": "For unequal time intervals, add Iᵣₘₛ² × time before dividing by the total time and taking a square root.",
+    "source": "AC",
+    "section": "7.2 · AC voltage applied to a resistor",
+    "page": 2
+  },
+  {
+    "id": "AC02",
+    "chapter": "AC",
+    "level": "NEET",
+    "topic": "Timing a phase difference",
+    "stem": "The traces show the voltage across and current into a two-terminal load. Both vertical scales are normalised to their respective peaks. Which description fits the load?",
+    "options": [
+      "Inductive, with power factor 0.50",
+      "Capacitive, with power factor 0.50",
+      "Inductive, with power factor √3/2",
+      "Capacitive, with power factor √3/2"
+    ],
+    "answer": 0,
+    "hint": "Compare two crests of the same trace to find one cycle. Then compare a voltage crest with the following current crest.",
+    "steps": [
+      "Voltage peaks at 3 ms and 15 ms, so one full cycle lasts 12 ms. The corresponding current peak arrives at 5 ms.",
+      "Current comes 2 ms later, so it lags by (2/12) × 360° = 60°. A lagging current indicates a net inductive load.",
+      "The power factor is cos 60° = 0.50. The vertical scaling has no effect on this time difference."
+    ],
+    "miss": [
+      "",
+      "The current crest lies to the right of the voltage crest, so current arrives later. A capacitive load would give a current lead.",
+      "The delay is a sixth of a full cycle. That gives 60°, whose cosine is 0.50.",
+      "Both the crest order and the conversion from delay to phase need checking. A 2 ms lag in 12 ms corresponds to 60°."
+    ],
+    "transfer": "Use matching features, such as crest to crest or two rising zero crossings, when reading phase from a graph.",
+    "source": "AC",
+    "section": "7.3 · Phasors and phase and 7.7 · Power factor",
+    "visual": {
+      "plain": "<text x=\"19\" y=\"62\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"16\" fill=\"#233d52\">v</text><text x=\"19\" y=\"139\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"16\" fill=\"#233d52\">i</text><line x1=\"52\" y1=\"20\" x2=\"52\" y2=\"173\" stroke=\"#d7dfdf\" stroke-width=\"1\" stroke-dasharray=\"3 4\"/><text x=\"52\" y=\"193\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"14\" fill=\"#233d52\">0</text><line x1=\"109\" y1=\"20\" x2=\"109\" y2=\"173\" stroke=\"#d7dfdf\" stroke-width=\"1\" stroke-dasharray=\"3 4\"/><text x=\"109\" y=\"193\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"14\" fill=\"#233d52\">3</text><line x1=\"147\" y1=\"20\" x2=\"147\" y2=\"173\" stroke=\"#d7dfdf\" stroke-width=\"1\" stroke-dasharray=\"3 4\"/><text x=\"147\" y=\"193\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"14\" fill=\"#233d52\">5</text><line x1=\"223\" y1=\"20\" x2=\"223\" y2=\"173\" stroke=\"#d7dfdf\" stroke-width=\"1\" stroke-dasharray=\"3 4\"/><text x=\"223\" y=\"193\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"14\" fill=\"#233d52\">9</text><line x1=\"280\" y1=\"20\" x2=\"280\" y2=\"173\" stroke=\"#d7dfdf\" stroke-width=\"1\" stroke-dasharray=\"3 4\"/><text x=\"280\" y=\"193\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"14\" fill=\"#233d52\">12</text><line x1=\"337\" y1=\"20\" x2=\"337\" y2=\"173\" stroke=\"#d7dfdf\" stroke-width=\"1\" stroke-dasharray=\"3 4\"/><text x=\"337\" y=\"193\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"14\" fill=\"#233d52\">15</text><line x1=\"394\" y1=\"20\" x2=\"394\" y2=\"173\" stroke=\"#d7dfdf\" stroke-width=\"1\" stroke-dasharray=\"3 4\"/><text x=\"394\" y=\"193\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"14\" fill=\"#233d52\">18</text><line x1=\"52\" y1=\"60\" x2=\"394\" y2=\"60\" stroke=\"#687886\" stroke-width=\"1\"/><path d=\"M52 60 L54.76 57.95 L57.52 55.91 L60.27 53.9 L63.03 51.92 L65.79 49.98 L68.55 48.11 L71.31 46.3 L74.06 44.58 L76.82 42.94 L79.58 41.4 L82.34 39.97 L85.1 38.65 L87.85 37.46 L90.61 36.39 L93.37 35.47 L96.13 34.68 L98.89 34.04 L101.65 33.55 L104.4 33.22 L107.16 33.03 L109.92 33.01 L112.68 33.14 L115.44 33.42 L118.19 33.86 L120.95 34.45 L123.71 35.19 L126.47 36.07 L129.23 37.09 L131.98 38.24 L134.74 39.51 L137.5 40.91 L140.26 42.41 L143.02 44.02 L145.77 45.72 L148.53 47.5 L151.29 49.35 L154.05 51.27 L156.81 53.23 L159.56 55.24 L162.32 57.27 L165.08 59.32 L167.84 61.37 L170.6 63.41 L173.35 65.44 L176.11 67.43 L178.87 69.38 L181.63 71.27 L184.39 73.1 L187.15 74.86 L189.9 76.53 L192.66 78.1 L195.42 79.57 L198.18 80.93 L200.94 82.16 L203.69 83.27 L206.45 84.24 L209.21 85.07 L211.97 85.76 L214.73 86.3 L217.48 86.69 L220.24 86.92 L223 87 L225.76 86.92 L228.52 86.69 L231.27 86.3 L234.03 85.76 L236.79 85.07 L239.55 84.24 L242.31 83.27 L245.06 82.16 L247.82 80.93 L250.58 79.57 L253.34 78.1 L256.1 76.53 L258.85 74.86 L261.61 73.1 L264.37 71.27 L267.13 69.38 L269.89 67.43 L272.65 65.44 L275.4 63.41 L278.16 61.37 L280.92 59.32 L283.68 57.27 L286.44 55.24 L289.19 53.23 L291.95 51.27 L294.71 49.35 L297.47 47.5 L300.23 45.72 L302.98 44.02 L305.74 42.41 L308.5 40.91 L311.26 39.51 L314.02 38.24 L316.77 37.09 L319.53 36.07 L322.29 35.19 L325.05 34.45 L327.81 33.86 L330.56 33.42 L333.32 33.14 L336.08 33.01 L338.84 33.03 L341.6 33.22 L344.35 33.55 L347.11 34.04 L349.87 34.68 L352.63 35.47 L355.39 36.39 L358.15 37.46 L360.9 38.65 L363.66 39.97 L366.42 41.4 L369.18 42.94 L371.94 44.58 L374.69 46.3 L377.45 48.11 L380.21 49.98 L382.97 51.92 L385.73 53.9 L388.48 55.91 L391.24 57.95 L394 60\" stroke=\"#315b86\" stroke-width=\"2.7\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"52\" y1=\"137\" x2=\"394\" y2=\"137\" stroke=\"#687886\" stroke-width=\"1\"/><path d=\"M52 160.38 L54.76 159.29 L57.52 158.07 L60.27 156.73 L63.03 155.27 L65.79 153.71 L68.55 152.05 L71.31 150.3 L74.06 148.48 L76.82 146.59 L79.58 144.65 L82.34 142.66 L85.1 140.64 L87.85 138.6 L90.61 136.54 L93.37 134.5 L96.13 132.46 L98.89 130.45 L101.65 128.48 L104.4 126.56 L107.16 124.7 L109.92 122.91 L112.68 121.2 L115.44 119.59 L118.19 118.07 L120.95 116.66 L123.71 115.37 L126.47 114.21 L129.23 113.17 L131.98 112.28 L134.74 111.53 L137.5 110.92 L140.26 110.46 L143.02 110.16 L145.77 110.02 L148.53 110.02 L151.29 110.19 L154.05 110.51 L156.81 110.98 L159.56 111.6 L162.32 112.37 L165.08 113.28 L167.84 114.33 L170.6 115.51 L173.35 116.81 L176.11 118.23 L178.87 119.76 L181.63 121.39 L184.39 123.11 L187.15 124.91 L189.9 126.77 L192.66 128.7 L195.42 130.67 L198.18 132.69 L200.94 134.72 L203.69 136.77 L206.45 138.82 L209.21 140.86 L211.97 142.88 L214.73 144.86 L217.48 146.8 L220.24 148.69 L223 150.5 L225.76 152.24 L228.52 153.89 L231.27 155.44 L234.03 156.88 L236.79 158.21 L239.55 159.42 L242.31 160.5 L245.06 161.44 L247.82 162.24 L250.58 162.89 L253.34 163.4 L256.1 163.75 L258.85 163.95 L261.61 164 L264.37 163.88 L267.13 163.62 L269.89 163.19 L272.65 162.62 L275.4 161.9 L278.16 161.04 L280.92 160.03 L283.68 158.9 L286.44 157.63 L289.19 156.25 L291.95 154.76 L294.71 153.16 L297.47 151.48 L300.23 149.7 L302.98 147.86 L305.74 145.95 L308.5 143.99 L311.26 141.99 L314.02 139.96 L316.77 137.91 L319.53 135.86 L322.29 133.82 L325.05 131.79 L327.81 129.79 L330.56 127.84 L333.32 125.93 L336.08 124.1 L338.84 122.33 L341.6 120.65 L344.35 119.07 L347.11 117.59 L349.87 116.22 L352.63 114.97 L355.39 113.85 L358.15 112.86 L360.9 112.01 L363.66 111.31 L366.42 110.75 L369.18 110.35 L371.94 110.1 L374.69 110 L377.45 110.06 L380.21 110.28 L382.97 110.65 L385.73 111.17 L388.48 111.84 L391.24 112.66 L394 113.62\" stroke=\"#26706d\" stroke-width=\"2.7\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"226\" y=\"218\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"14\" fill=\"#233d52\">Time (ms)</text>",
+      "marked": "<text x=\"19\" y=\"62\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"16\" fill=\"#233d52\">v</text><text x=\"19\" y=\"139\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"16\" fill=\"#233d52\">i</text><line x1=\"52\" y1=\"20\" x2=\"52\" y2=\"173\" stroke=\"#d7dfdf\" stroke-width=\"1\" stroke-dasharray=\"3 4\"/><text x=\"52\" y=\"193\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"14\" fill=\"#233d52\">0</text><line x1=\"109\" y1=\"20\" x2=\"109\" y2=\"173\" stroke=\"#d7dfdf\" stroke-width=\"1\" stroke-dasharray=\"3 4\"/><text x=\"109\" y=\"193\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"14\" fill=\"#233d52\">3</text><line x1=\"147\" y1=\"20\" x2=\"147\" y2=\"173\" stroke=\"#d7dfdf\" stroke-width=\"1\" stroke-dasharray=\"3 4\"/><text x=\"147\" y=\"193\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"14\" fill=\"#233d52\">5</text><line x1=\"223\" y1=\"20\" x2=\"223\" y2=\"173\" stroke=\"#d7dfdf\" stroke-width=\"1\" stroke-dasharray=\"3 4\"/><text x=\"223\" y=\"193\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"14\" fill=\"#233d52\">9</text><line x1=\"280\" y1=\"20\" x2=\"280\" y2=\"173\" stroke=\"#d7dfdf\" stroke-width=\"1\" stroke-dasharray=\"3 4\"/><text x=\"280\" y=\"193\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"14\" fill=\"#233d52\">12</text><line x1=\"337\" y1=\"20\" x2=\"337\" y2=\"173\" stroke=\"#d7dfdf\" stroke-width=\"1\" stroke-dasharray=\"3 4\"/><text x=\"337\" y=\"193\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"14\" fill=\"#233d52\">15</text><line x1=\"394\" y1=\"20\" x2=\"394\" y2=\"173\" stroke=\"#d7dfdf\" stroke-width=\"1\" stroke-dasharray=\"3 4\"/><text x=\"394\" y=\"193\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"14\" fill=\"#233d52\">18</text><line x1=\"52\" y1=\"60\" x2=\"394\" y2=\"60\" stroke=\"#687886\" stroke-width=\"1\"/><path d=\"M52 60 L54.76 57.95 L57.52 55.91 L60.27 53.9 L63.03 51.92 L65.79 49.98 L68.55 48.11 L71.31 46.3 L74.06 44.58 L76.82 42.94 L79.58 41.4 L82.34 39.97 L85.1 38.65 L87.85 37.46 L90.61 36.39 L93.37 35.47 L96.13 34.68 L98.89 34.04 L101.65 33.55 L104.4 33.22 L107.16 33.03 L109.92 33.01 L112.68 33.14 L115.44 33.42 L118.19 33.86 L120.95 34.45 L123.71 35.19 L126.47 36.07 L129.23 37.09 L131.98 38.24 L134.74 39.51 L137.5 40.91 L140.26 42.41 L143.02 44.02 L145.77 45.72 L148.53 47.5 L151.29 49.35 L154.05 51.27 L156.81 53.23 L159.56 55.24 L162.32 57.27 L165.08 59.32 L167.84 61.37 L170.6 63.41 L173.35 65.44 L176.11 67.43 L178.87 69.38 L181.63 71.27 L184.39 73.1 L187.15 74.86 L189.9 76.53 L192.66 78.1 L195.42 79.57 L198.18 80.93 L200.94 82.16 L203.69 83.27 L206.45 84.24 L209.21 85.07 L211.97 85.76 L214.73 86.3 L217.48 86.69 L220.24 86.92 L223 87 L225.76 86.92 L228.52 86.69 L231.27 86.3 L234.03 85.76 L236.79 85.07 L239.55 84.24 L242.31 83.27 L245.06 82.16 L247.82 80.93 L250.58 79.57 L253.34 78.1 L256.1 76.53 L258.85 74.86 L261.61 73.1 L264.37 71.27 L267.13 69.38 L269.89 67.43 L272.65 65.44 L275.4 63.41 L278.16 61.37 L280.92 59.32 L283.68 57.27 L286.44 55.24 L289.19 53.23 L291.95 51.27 L294.71 49.35 L297.47 47.5 L300.23 45.72 L302.98 44.02 L305.74 42.41 L308.5 40.91 L311.26 39.51 L314.02 38.24 L316.77 37.09 L319.53 36.07 L322.29 35.19 L325.05 34.45 L327.81 33.86 L330.56 33.42 L333.32 33.14 L336.08 33.01 L338.84 33.03 L341.6 33.22 L344.35 33.55 L347.11 34.04 L349.87 34.68 L352.63 35.47 L355.39 36.39 L358.15 37.46 L360.9 38.65 L363.66 39.97 L366.42 41.4 L369.18 42.94 L371.94 44.58 L374.69 46.3 L377.45 48.11 L380.21 49.98 L382.97 51.92 L385.73 53.9 L388.48 55.91 L391.24 57.95 L394 60\" stroke=\"#315b86\" stroke-width=\"2.7\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"52\" y1=\"137\" x2=\"394\" y2=\"137\" stroke=\"#687886\" stroke-width=\"1\"/><path d=\"M52 160.38 L54.76 159.29 L57.52 158.07 L60.27 156.73 L63.03 155.27 L65.79 153.71 L68.55 152.05 L71.31 150.3 L74.06 148.48 L76.82 146.59 L79.58 144.65 L82.34 142.66 L85.1 140.64 L87.85 138.6 L90.61 136.54 L93.37 134.5 L96.13 132.46 L98.89 130.45 L101.65 128.48 L104.4 126.56 L107.16 124.7 L109.92 122.91 L112.68 121.2 L115.44 119.59 L118.19 118.07 L120.95 116.66 L123.71 115.37 L126.47 114.21 L129.23 113.17 L131.98 112.28 L134.74 111.53 L137.5 110.92 L140.26 110.46 L143.02 110.16 L145.77 110.02 L148.53 110.02 L151.29 110.19 L154.05 110.51 L156.81 110.98 L159.56 111.6 L162.32 112.37 L165.08 113.28 L167.84 114.33 L170.6 115.51 L173.35 116.81 L176.11 118.23 L178.87 119.76 L181.63 121.39 L184.39 123.11 L187.15 124.91 L189.9 126.77 L192.66 128.7 L195.42 130.67 L198.18 132.69 L200.94 134.72 L203.69 136.77 L206.45 138.82 L209.21 140.86 L211.97 142.88 L214.73 144.86 L217.48 146.8 L220.24 148.69 L223 150.5 L225.76 152.24 L228.52 153.89 L231.27 155.44 L234.03 156.88 L236.79 158.21 L239.55 159.42 L242.31 160.5 L245.06 161.44 L247.82 162.24 L250.58 162.89 L253.34 163.4 L256.1 163.75 L258.85 163.95 L261.61 164 L264.37 163.88 L267.13 163.62 L269.89 163.19 L272.65 162.62 L275.4 161.9 L278.16 161.04 L280.92 160.03 L283.68 158.9 L286.44 157.63 L289.19 156.25 L291.95 154.76 L294.71 153.16 L297.47 151.48 L300.23 149.7 L302.98 147.86 L305.74 145.95 L308.5 143.99 L311.26 141.99 L314.02 139.96 L316.77 137.91 L319.53 135.86 L322.29 133.82 L325.05 131.79 L327.81 129.79 L330.56 127.84 L333.32 125.93 L336.08 124.1 L338.84 122.33 L341.6 120.65 L344.35 119.07 L347.11 117.59 L349.87 116.22 L352.63 114.97 L355.39 113.85 L358.15 112.86 L360.9 112.01 L363.66 111.31 L366.42 110.75 L369.18 110.35 L371.94 110.1 L374.69 110 L377.45 110.06 L380.21 110.28 L382.97 110.65 L385.73 111.17 L388.48 111.84 L391.24 112.66 L394 113.62\" stroke=\"#26706d\" stroke-width=\"2.7\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"226\" y=\"218\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"14\" fill=\"#233d52\">Time (ms)</text><circle cx=\"109\" cy=\"33\" r=\"6\" fill=\"none\" stroke=\"#a53b13\" stroke-width=\"3\"/><circle cx=\"337\" cy=\"33\" r=\"6\" fill=\"none\" stroke=\"#a53b13\" stroke-width=\"3\"/><circle cx=\"147\" cy=\"110\" r=\"6\" fill=\"none\" stroke=\"#a53b13\" stroke-width=\"3\"/><line x1=\"109\" y1=\"88\" x2=\"147\" y2=\"88\" stroke=\"#a53b13\" stroke-width=\"2.5\"/><line x1=\"109\" y1=\"83\" x2=\"109\" y2=\"93\" stroke=\"#a53b13\" stroke-width=\"2.5\"/><line x1=\"147\" y1=\"83\" x2=\"147\" y2=\"93\" stroke=\"#a53b13\" stroke-width=\"2.5\"/><text x=\"156\" y=\"93\" text-anchor=\"start\" font-family=\"Arial,sans-serif\" font-size=\"14\" fill=\"#a53b13\">2 ms</text>",
+      "alt": "On the common time scale, the upper voltage trace crests at 3 and 15 ms, and the lower current trace crests at 5 and 17 ms.",
+      "cue": "The circled current crest follows the first circled voltage crest by 2 ms, while the two voltage crests are 12 ms apart."
+    },
+    "page": 5
+  },
+  {
+    "id": "AC03",
+    "chapter": "AC",
+    "level": "NEET",
+    "topic": "Voltmeter readings in series",
+    "stem": "In a series RLC circuit, the rms voltages across a 12 Ω resistor, an ideal inductor and an ideal capacitor are 36 V, 75 V and 48 V respectively. Which pair gives the rms supply voltage and the mean power absorbed by the circuit?",
+    "options": [
+      "159 V and 108 W",
+      "45 V and 135 W",
+      "63 V and 108 W",
+      "45 V and 108 W"
+    ],
+    "answer": 3,
+    "hint": "Pick the voltage that gives the current directly. Then place the two reactive voltages on one axis.",
+    "steps": [
+      "The resistor carries 36/12 = 3 A rms. This same current passes through all three components.",
+      "The inductor and capacitor voltages point in opposite directions. Their difference is 75 − 48 = 27 V, perpendicular to the 36 V resistor voltage. Thus V = √(36² + 27²) = 45 V.",
+      "The ideal reactive components return their stored energy each cycle. Mean power goes into the resistor and equals 3² × 12 = 108 W."
+    ],
+    "miss": [
+      "159 V adds three meter readings as ordinary numbers. Two voltages oppose each other, and the third is perpendicular to their difference.",
+      "45 × 3 gives 135 VA, the apparent power. Only the 36 V component in phase with the current contributes to mean power.",
+      "The net reactive voltage is 27 V, but it is a quarter cycle out of phase with the 36 V resistor drop. Use a right triangle.",
+      ""
+    ],
+    "transfer": "For a series circuit, use the resistor reading to find both current and real power before combining any phasors.",
+    "source": "AC",
+    "section": "7.6.1 · Phasor-diagram solution and 7.7 · Power in an AC circuit",
+    "page": 11
+  },
+  {
+    "id": "AC04",
+    "chapter": "AC",
+    "level": "NEET",
+    "topic": "Changing the frequency of an RC load",
+    "stem": "At frequency f, the two rms voltages in a series circuit containing a fixed resistor and an ideal capacitor are equal. The source frequency doubles while its rms voltage stays fixed. What happens to the mean power and to the angle by which current leads the supply voltage?",
+    "options": [
+      "Power doubles and the lead angle decreases.",
+      "Power becomes 8/5 of its old value and the lead angle decreases.",
+      "Power becomes 5/8 of its old value and the lead angle increases.",
+      "Power becomes 8/5 of its old value and the lead angle increases."
+    ],
+    "answer": 1,
+    "hint": "Equal component voltages have a special meaning when the current is common to both components.",
+    "steps": [
+      "Equal drops imply X꜀ = R initially. Since X꜀ = 1/(2πfC), doubling f reduces X꜀ to R/2.",
+      "The old impedance squared was 2R². The new value is R² + (R/2)² = 5R²/4. At fixed voltage, P = V²R/Z², so Pnew/Pold = 2/(5/4) = 8/5.",
+      "The lead angle satisfies tan φ = X꜀/R. That ratio falls from 1 to 1/2, so the lead becomes smaller."
+    ],
+    "miss": [
+      "Frequency doubles, but resistance stays fixed. Both R and the new X꜀ enter the impedance, so power does not double.",
+      "",
+      "This inverts the power ratio and treats the capacitor as more reactive at higher frequency. Its reactance actually falls.",
+      "The power ratio is right. The angle follows X꜀/R, which falls when the capacitive reactance halves."
+    ],
+    "transfer": "For a frequency change, recalculate the reactance before deciding how current, power or phase changes.",
+    "source": "AC",
+    "section": "7.5 · Capacitive reactance and 7.6.1 · Impedance",
+    "page": 8
+  },
+  {
+    "id": "AC05",
+    "chapter": "AC",
+    "level": "NEET",
+    "topic": "Retuning a resonant circuit",
+    "stem": "A series RLC circuit is driven at resonance. Its capacitor is replaced by one of four times the capacitance, and the supply is retuned to the new resonance at the same rms voltage. R and L stay fixed. How do the rms current and rms voltage across L compare with their original values?",
+    "options": [
+      "Current stays the same and the inductor voltage halves.",
+      "Current doubles and the inductor voltage stays the same.",
+      "Current stays the same and the inductor voltage doubles.",
+      "Current halves and the inductor voltage falls to one quarter."
+    ],
+    "answer": 0,
+    "hint": "Separate what controls the resonant frequency from what controls the current at resonance.",
+    "steps": [
+      "The resonance frequency is proportional to 1/√(LC). Quadrupling C halves the frequency.",
+      "At each resonance, the reactive voltages cancel and the supply sees only R. The current V/R therefore stays the same.",
+      "The inductor voltage is I × 2πfL. Only f has changed in this product, so the inductor voltage halves."
+    ],
+    "miss": [
+      "",
+      "Although capacitive reactance changes, retuning restores cancellation. R sets the resonant current at both frequencies.",
+      "At the lower resonance frequency the inductive reactance halves because Xₗ = 2πfL.",
+      "Current would drop only if the impedance increased. At the new resonance it is again R."
+    ],
+    "transfer": "At resonance the source voltage can stay fixed while the separate inductor and capacitor voltages change.",
+    "source": "AC",
+    "section": "7.6.2 · Resonance",
+    "page": 12
+  },
+  {
+    "id": "AC06",
+    "chapter": "AC",
+    "level": "NEET",
+    "topic": "Reading a coil with DC and AC",
+    "stem": "A coil modelled by a fixed resistance in series with an ideal inductance takes 5 A from 60 V DC after steady state is reached. On 60 V rms AC at angular frequency 500 rad/s it takes 3 A rms. Which ideal capacitance, added in series, makes the AC current 5 A rms again?",
+    "options": [
+      "100 µF",
+      "167 µF",
+      "125 µF",
+      "62.5 µF"
+    ],
+    "answer": 2,
+    "hint": "Use the DC reading to isolate the resistance. The AC reading then gives the length of the impedance triangle.",
+    "steps": [
+      "Steady DC gives R = 60/5 = 12 Ω. The AC impedance magnitude is 60/3 = 20 Ω.",
+      "For the coil, Z² = R² + Xₗ², so Xₗ = √(20² − 12²) = 16 Ω. To draw 5 A, the total impedance must fall back to 12 Ω, requiring X꜀ = 16 Ω.",
+      "With angular frequency already given, C = 1/(ωX꜀) = 1/(500 × 16) F = 125 µF."
+    ],
+    "miss": [
+      "100 µF gives X꜀ = 20 Ω, which cancels the magnitude of the whole coil impedance only numerically. The capacitor must cancel its 16 Ω reactive part.",
+      "167 µF gives X꜀ close to 12 Ω. That equals the resistance, whereas resonance requires matching the inductive reactance.",
+      "",
+      "62.5 µF makes X꜀ = 32 Ω, twice the required value. Subtracting 32 Ω from 16 Ω leaves a reactive part."
+    ],
+    "transfer": "DC and AC readings together let you separate the coil resistance from its inductive reactance.",
+    "source": "AC",
+    "section": "7.4 · Inductive reactance and 7.6.2 · Resonance",
+    "page": 5
+  },
+  {
+    "id": "AC07",
+    "chapter": "AC",
+    "level": "NEET",
+    "topic": "A tapped transformer winding",
+    "stem": "The ideal transformer has a 120 V rms supply across its primary. A 12 Ω resistor is connected to the secondary taps as drawn. What are the rms load voltage and rms primary current?",
+    "options": [
+      "30 V and 0.625 A",
+      "12 V and 0.10 A",
+      "18 V and 0.225 A",
+      "12 V and 1.0 A"
+    ],
+    "answer": 1,
+    "hint": "Follow both leads from the resistor to see which turns supply it.",
+    "steps": [
+      "The load is connected between B and C, so it spans 60 secondary turns. The primary spans 600 turns.",
+      "The voltage scales with the turn count, giving Vload = 120 × 60/600 = 12 V. The 12 Ω resistor therefore draws 1 A and consumes 12 W.",
+      "An ideal transformer takes the same 12 W at its input. The load is resistive, so the primary current is 12 W / 120 V = 0.10 A."
+    ],
+    "miss": [
+      "These values use all 150 secondary turns. Tap A is open and the resistor is connected only from B to C.",
+      "",
+      "These values use the 90 turns between A and B. Trace the lower resistor lead to C.",
+      "1.0 A flows in the 12 Ω resistor. The higher-voltage primary delivers the same power using a smaller current."
+    ],
+    "transfer": "On a tapped winding, count only the turns between the two terminals connected to the load.",
+    "source": "AC",
+    "section": "7.8 · Transformers",
+    "visual": {
+      "plain": "<text x=\"91\" y=\"23\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"16\" fill=\"#233d52\">Primary</text><text x=\"235\" y=\"23\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"16\" fill=\"#233d52\">Secondary</text><line x1=\"58\" y1=\"50\" x2=\"137\" y2=\"50\" stroke=\"#233d52\" stroke-width=\"2\"/><line x1=\"58\" y1=\"180\" x2=\"137\" y2=\"180\" stroke=\"#233d52\" stroke-width=\"2\"/><line x1=\"150\" y1=\"44\" x2=\"150\" y2=\"187\" stroke=\"#687886\" stroke-width=\"3\"/><line x1=\"162\" y1=\"44\" x2=\"162\" y2=\"187\" stroke=\"#687886\" stroke-width=\"3\"/><path d=\"M137 50 q-24 13 0 26\" stroke=\"#233d52\" stroke-width=\"2.5\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M178 50 q24 13 0 26\" stroke=\"#233d52\" stroke-width=\"2.5\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M137 76 q-24 13 0 26\" stroke=\"#233d52\" stroke-width=\"2.5\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M178 76 q24 13 0 26\" stroke=\"#233d52\" stroke-width=\"2.5\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M137 102 q-24 13 0 26\" stroke=\"#233d52\" stroke-width=\"2.5\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M178 102 q24 13 0 26\" stroke=\"#233d52\" stroke-width=\"2.5\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M137 128 q-24 13 0 26\" stroke=\"#233d52\" stroke-width=\"2.5\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M178 128 q24 13 0 26\" stroke=\"#233d52\" stroke-width=\"2.5\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M137 154 q-24 13 0 26\" stroke=\"#233d52\" stroke-width=\"2.5\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M178 154 q24 13 0 26\" stroke=\"#233d52\" stroke-width=\"2.5\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"50\" y=\"100\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"14\" fill=\"#233d52\">120 V rms</text><text x=\"83\" y=\"141\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"14\" fill=\"#233d52\">600 turns</text><line x1=\"178\" y1=\"50\" x2=\"281\" y2=\"50\" stroke=\"#233d52\" stroke-width=\"2\"/><line x1=\"178\" y1=\"128\" x2=\"367\" y2=\"128\" stroke=\"#233d52\" stroke-width=\"2\"/><line x1=\"178\" y1=\"180\" x2=\"367\" y2=\"180\" stroke=\"#233d52\" stroke-width=\"2\"/><line x1=\"367\" y1=\"128\" x2=\"367\" y2=\"137\" stroke=\"#233d52\" stroke-width=\"2\"/><path d=\"M367 137 l-6 4 12 5 -12 5 12 5 -12 5 12 5 -6 4\" stroke=\"#233d52\" stroke-width=\"2\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"367\" y1=\"170\" x2=\"367\" y2=\"180\" stroke=\"#233d52\" stroke-width=\"2\"/><text x=\"390\" y=\"158\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"14\" fill=\"#233d52\">12 Ω</text><text x=\"231\" y=\"95\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"14\" fill=\"#233d52\">90 turns</text><text x=\"232\" y=\"159\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"14\" fill=\"#233d52\">60 turns</text><circle cx=\"281\" cy=\"50\" r=\"3.5\" fill=\"#233d52\"/><text x=\"281\" y=\"42\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"14\" fill=\"#233d52\">A</text><circle cx=\"281\" cy=\"128\" r=\"3.5\" fill=\"#233d52\"/><text x=\"281\" y=\"120\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"14\" fill=\"#233d52\">B</text><circle cx=\"281\" cy=\"180\" r=\"3.5\" fill=\"#233d52\"/><text x=\"281\" y=\"172\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"14\" fill=\"#233d52\">C</text>",
+      "marked": "<text x=\"91\" y=\"23\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"16\" fill=\"#233d52\">Primary</text><text x=\"235\" y=\"23\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"16\" fill=\"#233d52\">Secondary</text><line x1=\"58\" y1=\"50\" x2=\"137\" y2=\"50\" stroke=\"#233d52\" stroke-width=\"2\"/><line x1=\"58\" y1=\"180\" x2=\"137\" y2=\"180\" stroke=\"#233d52\" stroke-width=\"2\"/><line x1=\"150\" y1=\"44\" x2=\"150\" y2=\"187\" stroke=\"#687886\" stroke-width=\"3\"/><line x1=\"162\" y1=\"44\" x2=\"162\" y2=\"187\" stroke=\"#687886\" stroke-width=\"3\"/><path d=\"M137 50 q-24 13 0 26\" stroke=\"#233d52\" stroke-width=\"2.5\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M178 50 q24 13 0 26\" stroke=\"#233d52\" stroke-width=\"2.5\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M137 76 q-24 13 0 26\" stroke=\"#233d52\" stroke-width=\"2.5\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M178 76 q24 13 0 26\" stroke=\"#233d52\" stroke-width=\"2.5\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M137 102 q-24 13 0 26\" stroke=\"#233d52\" stroke-width=\"2.5\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M178 102 q24 13 0 26\" stroke=\"#233d52\" stroke-width=\"2.5\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M137 128 q-24 13 0 26\" stroke=\"#233d52\" stroke-width=\"2.5\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M178 128 q24 13 0 26\" stroke=\"#233d52\" stroke-width=\"2.5\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M137 154 q-24 13 0 26\" stroke=\"#233d52\" stroke-width=\"2.5\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M178 154 q24 13 0 26\" stroke=\"#233d52\" stroke-width=\"2.5\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"50\" y=\"100\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"14\" fill=\"#233d52\">120 V rms</text><text x=\"83\" y=\"141\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"14\" fill=\"#233d52\">600 turns</text><line x1=\"178\" y1=\"50\" x2=\"281\" y2=\"50\" stroke=\"#233d52\" stroke-width=\"2\"/><line x1=\"178\" y1=\"128\" x2=\"367\" y2=\"128\" stroke=\"#233d52\" stroke-width=\"2\"/><line x1=\"178\" y1=\"180\" x2=\"367\" y2=\"180\" stroke=\"#233d52\" stroke-width=\"2\"/><line x1=\"367\" y1=\"128\" x2=\"367\" y2=\"137\" stroke=\"#233d52\" stroke-width=\"2\"/><path d=\"M367 137 l-6 4 12 5 -12 5 12 5 -12 5 12 5 -6 4\" stroke=\"#233d52\" stroke-width=\"2\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"367\" y1=\"170\" x2=\"367\" y2=\"180\" stroke=\"#233d52\" stroke-width=\"2\"/><text x=\"390\" y=\"158\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"14\" fill=\"#233d52\">12 Ω</text><text x=\"231\" y=\"95\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"14\" fill=\"#233d52\">90 turns</text><text x=\"232\" y=\"159\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"14\" fill=\"#233d52\">60 turns</text><circle cx=\"281\" cy=\"50\" r=\"3.5\" fill=\"#233d52\"/><text x=\"281\" y=\"42\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"14\" fill=\"#233d52\">A</text><circle cx=\"281\" cy=\"128\" r=\"3.5\" fill=\"#233d52\"/><text x=\"281\" y=\"120\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"14\" fill=\"#233d52\">B</text><circle cx=\"281\" cy=\"180\" r=\"3.5\" fill=\"#233d52\"/><text x=\"281\" y=\"172\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"14\" fill=\"#233d52\">C</text><line x1=\"285\" y1=\"128\" x2=\"361\" y2=\"128\" stroke=\"#a53b13\" stroke-width=\"3\"/><line x1=\"285\" y1=\"180\" x2=\"361\" y2=\"180\" stroke=\"#a53b13\" stroke-width=\"3\"/><circle cx=\"281\" cy=\"128\" r=\"5.5\" fill=\"none\" stroke=\"#a53b13\" stroke-width=\"3\"/><circle cx=\"281\" cy=\"180\" r=\"5.5\" fill=\"none\" stroke=\"#a53b13\" stroke-width=\"3\"/><path d=\"M204 132 h-5 v43 h5\" stroke=\"#a53b13\" stroke-width=\"2.5\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+      "alt": "The 600-turn primary has 120 V rms across it. The secondary has 90 turns from A to B and 60 from B to C, with the 12 Ω resistor wired between B and C.",
+      "cue": "The two highlighted leads contact B and C, enclosing the bracketed 60-turn section."
+    },
+    "page": 18
+  },
+  {
+    "id": "AC08",
+    "chapter": "AC",
+    "level": "NEET",
+    "topic": "Energy flow into a capacitor",
+    "stem": "For an ideal capacitor, v = Vₘ cos(ωt) is the voltage of the terminal into which positive current is defined to enter. At t = T/8, which choice gives the current and the direction of energy transfer?",
+    "options": [
+      "+ωCVₘ/√2, from source to capacitor",
+      "−ωCVₘ/√2, from source to capacitor",
+      "Zero, with no energy transfer",
+      "−ωCVₘ/√2, from capacitor to source"
+    ],
+    "answer": 3,
+    "hint": "The sign of current follows the slope of voltage. The sign of the product vi tells you the direction of power.",
+    "steps": [
+      "At t = T/8 the phase is π/4. The capacitor still has positive voltage v = Vₘ/√2, but its voltage is falling.",
+      "Differentiating its voltage gives i = C dv/dt = −ωCVₘ sin(ωt), so i = −ωCVₘ/√2.",
+      "With the stated reference direction, vi is negative. Stored electric energy is decreasing, and the capacitor is delivering energy to the source."
+    ],
+    "miss": [
+      "A positive capacitor voltage can have a negative slope. The falling voltage sets the sign of current here.",
+      "The current is correct, but its product with the positive voltage is negative. Energy is leaving the capacitor.",
+      "Current vanishes at a voltage extremum. At one eighth of a cycle the cosine is already falling.",
+      ""
+    ],
+    "transfer": "When a question asks who is supplying energy at one instant, use instantaneous vi with the specified sign convention.",
+    "source": "AC",
+    "section": "7.5 · AC voltage applied to a capacitor",
+    "page": 8
+  },
+  {
+    "id": "AC09",
+    "chapter": "AC",
+    "level": "NEET",
+    "topic": "Power factor and feeder loss",
+    "stem": "A single-phase load receives 6 kW at a fixed rms terminal voltage. An ideal compensating device at the load raises the combined power factor from 0.60 to 0.90. For the same delivered real power and feeder resistance, what is the ratio of new feeder heating to old feeder heating?",
+    "options": [
+      "2/3",
+      "3/2",
+      "4/9",
+      "9/4"
+    ],
+    "answer": 2,
+    "hint": "First find the ratio of line currents for the same delivered watts. Then decide how line heating depends on current.",
+    "steps": [
+      "The load receives P = VI cos φ. With both P and V fixed, a larger power factor means a smaller line current.",
+      "Inew/Iold = 0.60/0.90 = 2/3. The feeder supplies this reduced current upstream of the compensator.",
+      "Feeder loss is I²R, so the heating ratio is (2/3)² = 4/9."
+    ],
+    "miss": [
+      "2/3 is the current ratio. Heating is proportional to the square of current.",
+      "This reverses the current ratio. Better power factor lowers the line current for a given delivered power.",
+      "",
+      "9/4 would mean increased losses. A reduced current through the same line resistance must dissipate less heat."
+    ],
+    "transfer": "Distinguish the watts useful to the load from the I²R watts lost in the wires.",
+    "source": "AC",
+    "section": "7.7 · Power factor and transmission loss",
+    "page": 14
+  },
+  {
+    "id": "AC10",
+    "chapter": "AC",
+    "level": "JEE Main",
+    "topic": "Two equal-current frequencies",
+    "stem": "A series RLC circuit draws the same rms current at 80 Hz and 180 Hz under the same rms supply voltage. Which pair gives the resonance frequency and the phase behaviour at 80 Hz?",
+    "options": [
+      "120 Hz, current leads the supply voltage",
+      "130 Hz, current leads the supply voltage",
+      "120 Hz, current lags the supply voltage",
+      "130 Hz, current lags the supply voltage"
+    ],
+    "answer": 0,
+    "hint": "Equal current at equal voltage means equal impedance magnitudes. Think about the sign of the net reactance at the two frequencies.",
+    "steps": [
+      "Write X(ω) = ωL − 1/(ωC). This increases steadily with frequency. Equal impedances at two distinct frequencies require equal and opposite net reactances.",
+      "Set X(ω₁) = −X(ω₂). Rearranging gives L(ω₁ + ω₂) = (ω₁ + ω₂)/(Cω₁ω₂), so ω₁ω₂ = 1/(LC) = ω₀².",
+      "Converting angular frequencies to hertz gives f₀ = √(80 × 180) = 120 Hz. At 80 Hz the capacitor dominates and current leads."
+    ],
+    "miss": [
+      "",
+      "130 Hz is the arithmetic midpoint. Equal-current frequencies have a product fixed by resonance.",
+      "The frequency is right. Below resonance, the capacitive reactance exceeds the inductive reactance, producing a lead.",
+      "Recheck both the equal-impedance condition and the sign of the net reactance below resonance."
+    ],
+    "transfer": "For equal responses on opposite sides of series resonance, test the geometric mean before using the arithmetic mean.",
+    "source": "AC",
+    "section": "7.6.1 · Impedance and 7.6.2 · Resonance",
+    "page": 11
+  },
+  {
+    "id": "AC11",
+    "chapter": "AC",
+    "level": "JEE Main",
+    "topic": "Recovering two hidden components",
+    "stem": "A series RLC circuit has net reactance 30 Ω capacitive at 1,000 rad/s and 15 Ω inductive at 2,000 rad/s. Which values of L and C fit both measurements?",
+    "options": [
+      "50 mH and 50 µF",
+      "20 mH and 20 µF",
+      "10 mH and 25 µF",
+      "30 mH and 33.3 µF"
+    ],
+    "answer": 1,
+    "hint": "At the doubled angular frequency, one reactance doubles while the other halves. Retain the sign of their difference.",
+    "steps": [
+      "Call the two positive reactance magnitudes at 1,000 rad/s a = Xₗ and b = X꜀. Capacitive behaviour means a − b = −30 Ω.",
+      "At the second frequency, 2a − b/2 = +15 Ω. Substituting b = a + 30 gives a = 20 Ω and b = 50 Ω.",
+      "L = a/ω = 20/1,000 H = 20 mH. C = 1/(ωb) = 1/(1,000 × 50) F = 20 µF."
+    ],
+    "miss": [
+      "At the lower frequency these values give Xₗ = 50 Ω and X꜀ = 20 Ω, producing an inductive result.",
+      "",
+      "They fit the first measurement but at 2,000 rad/s they give 20 Ω − 20 Ω = 0 Ω.",
+      "These values would already be close to resonance at the lower frequency, inconsistent with a 30 Ω capacitive result."
+    ],
+    "transfer": "Use the second frequency to rule out component pairs that fit only the first reading.",
+    "source": "AC",
+    "section": "7.4–7.6 · Reactance and series impedance",
+    "page": 5
+  },
+  {
+    "id": "AC12",
+    "chapter": "AC",
+    "level": "JEE Main",
+    "topic": "Power with a variable resistance",
+    "stem": "A variable resistor is the only dissipative element in a series RLC circuit. The supply frequency and rms voltage stay fixed. The resistor dissipates equal power at 9 Ω and 36 Ω. At which positive resistance would it dissipate maximum power?",
+    "options": [
+      "9 Ω",
+      "22.5 Ω",
+      "36 Ω",
+      "18 Ω"
+    ],
+    "answer": 3,
+    "hint": "Express the current in terms of the adjustable R and the fixed net reactance X.",
+    "steps": [
+      "Since I = V/√(R² + X²), the resistor power is P = V²R/(R² + X²). Equal powers give 9/(81 + X²) = 36/(1296 + X²).",
+      "Cross multiplication gives X² = 324 Ω². The magnitude of the fixed net reactance is 18 Ω.",
+      "Divide the power formula by R to get P = V²/(R + X²/R). For R > 0, the denominator is smallest when R = X²/R, since (R − |X|)² ≥ 0. Thus the maximum occurs at 18 Ω."
+    ],
+    "miss": [
+      "9 Ω is one of two distinct resistances producing the same power. It lies below the maximum-power resistance.",
+      "22.5 Ω is their arithmetic mean. The two equal-power readings give |X|² = R₁R₂.",
+      "36 Ω lies above the maximum-power resistance. Past the maximum, the falling current outweighs the larger R.",
+      ""
+    ],
+    "transfer": "When the load resistance changes, update both the R in I²R and the current that flows through it.",
+    "source": "AC",
+    "section": "7.6.1 · Impedance and 7.7 · Average power",
+    "page": 11
+  },
+  {
+    "id": "AC13",
+    "chapter": "AC",
+    "level": "JEE Main",
+    "topic": "Comparing two resonance curves",
+    "stem": "Two series RLC circuits A and B have identical L and C and different resistances. Their rms currents are plotted for the same fixed rms supply voltage. At a frequency where the magnitude of the common net reactance equals the resistance of circuit B, what is the mean power ratio Pₐ/Pᵦ?",
+    "options": [
+      "2",
+      "1/2",
+      "4/5",
+      "5/4"
+    ],
+    "answer": 2,
+    "hint": "Read the two peak currents. Use them to infer the resistance ratio before applying the off-resonance condition.",
+    "steps": [
+      "Each curve reaches its largest rms current at resonance. The peaks are 4 A for A and 2 A for B, so Rᵦ = 2Rₐ because V is common.",
+      "Let Rₐ = r. At the test frequency |X| = Rᵦ = 2r. Hence Zₐ² = r² + (2r)² = 5r² and Zᵦ² = (2r)² + (2r)² = 8r².",
+      "Use P = V²R/Z². The ratio is [r/(5r²)] ÷ [2r/(8r²)] = 4/5. Circuit A has the taller resonance peak, yet it dissipates less at this frequency."
+    ],
+    "miss": [
+      "2 is the power ratio at resonance. The question moves to a frequency where |X| is substantial.",
+      "1/2 is the resistance ratio. At fixed voltage the powers also depend on the different impedances.",
+      "",
+      "5/4 is Pᵦ/Pₐ. Keep the power of the taller-peak circuit in the numerator."
+    ],
+    "transfer": "A taller resonance peak identifies a smaller resistance. To compare powers away from the peak, calculate each impedance again.",
+    "source": "AC",
+    "section": "7.6.2 · Resonance curves and 7.7 · Power in an AC circuit",
+    "visual": {
+      "plain": "<line x1=\"65\" y1=\"180\" x2=\"396\" y2=\"180\" stroke=\"#233d52\" stroke-width=\"2\"/><path d=\"M 404 180 L 396 184 L 396 176 Z\" stroke=\"#233d52\" stroke-width=\"1\" fill=\"#233d52\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"65\" y1=\"180\" x2=\"65\" y2=\"32\" stroke=\"#233d52\" stroke-width=\"2\"/><path d=\"M 65 24 L 69 32 L 61 32 Z\" stroke=\"#233d52\" stroke-width=\"1\" fill=\"#233d52\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"28\" y=\"22\" text-anchor=\"start\" font-family=\"Arial,sans-serif\" font-size=\"15\" fill=\"#233d52\">I (A)</text><text x=\"234\" y=\"220\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"14\" fill=\"#233d52\">Angular frequency (rad/s)</text><line x1=\"62\" y1=\"179\" x2=\"394\" y2=\"179\" stroke=\"#d7dfdf\" stroke-width=\"1\" stroke-dasharray=\"3 5\"/><text x=\"54\" y=\"183\" text-anchor=\"end\" font-family=\"Arial,sans-serif\" font-size=\"14\" fill=\"#233d52\">0</text><line x1=\"62\" y1=\"111\" x2=\"394\" y2=\"111\" stroke=\"#d7dfdf\" stroke-width=\"1\" stroke-dasharray=\"3 5\"/><text x=\"54\" y=\"115\" text-anchor=\"end\" font-family=\"Arial,sans-serif\" font-size=\"14\" fill=\"#233d52\">2</text><line x1=\"62\" y1=\"43\" x2=\"394\" y2=\"43\" stroke=\"#d7dfdf\" stroke-width=\"1\" stroke-dasharray=\"3 5\"/><text x=\"54\" y=\"47\" text-anchor=\"end\" font-family=\"Arial,sans-serif\" font-size=\"14\" fill=\"#233d52\">4</text><line x1=\"65\" y1=\"178\" x2=\"65\" y2=\"184\" stroke=\"#233d52\" stroke-width=\"2\"/><text x=\"65\" y=\"201\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"14\" fill=\"#233d52\">40</text><line x1=\"144.5\" y1=\"178\" x2=\"144.5\" y2=\"184\" stroke=\"#233d52\" stroke-width=\"2\"/><text x=\"144.5\" y=\"201\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"14\" fill=\"#233d52\">70</text><line x1=\"224\" y1=\"178\" x2=\"224\" y2=\"184\" stroke=\"#233d52\" stroke-width=\"2\"/><text x=\"224\" y=\"201\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"14\" fill=\"#233d52\">100</text><line x1=\"303.5\" y1=\"178\" x2=\"303.5\" y2=\"184\" stroke=\"#233d52\" stroke-width=\"2\"/><text x=\"303.5\" y=\"201\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"14\" fill=\"#233d52\">130</text><line x1=\"383\" y1=\"178\" x2=\"383\" y2=\"184\" stroke=\"#233d52\" stroke-width=\"2\"/><text x=\"383\" y=\"201\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"14\" fill=\"#233d52\">160</text><path d=\"M65 166.11 L67.67 165.66 L70.34 165.19 L73.01 164.72 L75.69 164.23 L78.36 163.73 L81.03 163.21 L83.7 162.68 L86.37 162.13 L89.04 161.56 L91.71 160.98 L94.39 160.37 L97.06 159.75 L99.73 159.1 L102.4 158.43 L105.07 157.73 L107.74 157 L110.41 156.25 L113.08 155.47 L115.76 154.65 L118.43 153.8 L121.1 152.91 L123.77 151.98 L126.44 151 L129.11 149.98 L131.78 148.91 L134.46 147.79 L137.13 146.61 L139.8 145.36 L142.47 144.05 L145.14 142.66 L147.81 141.19 L150.48 139.63 L153.16 137.98 L155.83 136.23 L158.5 134.36 L161.17 132.36 L163.84 130.24 L166.51 127.96 L169.18 125.52 L171.85 122.91 L174.53 120.1 L177.2 117.08 L179.87 113.83 L182.54 110.33 L185.21 106.57 L187.88 102.52 L190.55 98.17 L193.23 93.52 L195.9 88.57 L198.57 83.34 L201.24 77.87 L203.91 72.24 L206.58 66.56 L209.25 60.99 L211.93 55.75 L214.6 51.1 L217.27 47.29 L219.94 44.59 L222.61 43.19 L225.28 43.16 L227.95 44.47 L230.63 46.97 L233.3 50.43 L235.97 54.6 L238.64 59.23 L241.31 64.1 L243.98 69.03 L246.65 73.9 L249.32 78.61 L252 83.12 L254.67 87.39 L257.34 91.41 L260.01 95.17 L262.68 98.69 L265.35 101.97 L268.02 105.03 L270.7 107.88 L273.37 110.54 L276.04 113.02 L278.71 115.34 L281.38 117.51 L284.05 119.53 L286.72 121.43 L289.4 123.22 L292.07 124.89 L294.74 126.47 L297.41 127.96 L300.08 129.36 L302.75 130.69 L305.42 131.94 L308.09 133.13 L310.77 134.26 L313.44 135.33 L316.11 136.35 L318.78 137.31 L321.45 138.24 L324.12 139.12 L326.79 139.96 L329.47 140.76 L332.14 141.53 L334.81 142.27 L337.48 142.97 L340.15 143.65 L342.82 144.3 L345.49 144.93 L348.17 145.53 L350.84 146.11 L353.51 146.66 L356.18 147.2 L358.85 147.72 L361.52 148.21 L364.19 148.7 L366.86 149.16 L369.54 149.61 L372.21 150.05 L374.88 150.47 L377.55 150.88 L380.22 151.27 L382.89 151.66 L385.56 152.03 L388.24 152.39 L390.91 152.74 L393.58 153.08 L396.25 153.41\" stroke=\"#26706d\" stroke-width=\"2.8\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M65 166.28 L67.67 165.84 L70.34 165.4 L73.01 164.95 L75.69 164.49 L78.36 164.01 L81.03 163.52 L83.7 163.02 L86.37 162.51 L89.04 161.98 L91.71 161.43 L94.39 160.88 L97.06 160.3 L99.73 159.71 L102.4 159.1 L105.07 158.47 L107.74 157.82 L110.41 157.15 L113.08 156.46 L115.76 155.74 L118.43 155 L121.1 154.24 L123.77 153.45 L126.44 152.63 L129.11 151.78 L131.78 150.91 L134.46 150 L137.13 149.06 L139.8 148.08 L142.47 147.07 L145.14 146.02 L147.81 144.93 L150.48 143.81 L153.16 142.64 L155.83 141.44 L158.5 140.19 L161.17 138.9 L163.84 137.57 L166.51 136.21 L169.18 134.8 L171.85 133.36 L174.53 131.88 L177.2 130.38 L179.87 128.85 L182.54 127.31 L185.21 125.76 L187.88 124.21 L190.55 122.68 L193.23 121.18 L195.9 119.71 L198.57 118.31 L201.24 116.98 L203.91 115.75 L206.58 114.62 L209.25 113.63 L211.93 112.78 L214.6 112.08 L217.27 111.56 L219.94 111.2 L222.61 111.02 L225.28 111.02 L227.95 111.19 L230.63 111.51 L233.3 111.99 L235.97 112.6 L238.64 113.33 L241.31 114.17 L243.98 115.1 L246.65 116.1 L249.32 117.15 L252 118.25 L254.67 119.38 L257.34 120.53 L260.01 121.69 L262.68 122.86 L265.35 124.01 L268.02 125.16 L270.7 126.29 L273.37 127.4 L276.04 128.49 L278.71 129.55 L281.38 130.59 L284.05 131.59 L286.72 132.57 L289.4 133.53 L292.07 134.45 L294.74 135.34 L297.41 136.21 L300.08 137.04 L302.75 137.85 L305.42 138.64 L308.09 139.39 L310.77 140.13 L313.44 140.83 L316.11 141.52 L318.78 142.18 L321.45 142.82 L324.12 143.44 L326.79 144.04 L329.47 144.62 L332.14 145.19 L334.81 145.73 L337.48 146.26 L340.15 146.77 L342.82 147.26 L345.49 147.74 L348.17 148.21 L350.84 148.66 L353.51 149.1 L356.18 149.52 L358.85 149.94 L361.52 150.34 L364.19 150.73 L366.86 151.11 L369.54 151.48 L372.21 151.84 L374.88 152.18 L377.55 152.52 L380.22 152.86 L382.89 153.18 L385.56 153.49 L388.24 153.8 L390.91 154.1 L393.58 154.39 L396.25 154.67\" stroke=\"#315b86\" stroke-width=\"2.8\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"270\" y1=\"27\" x2=\"226\" y2=\"40\" stroke=\"#26706d\" stroke-width=\"1.3\"/><text x=\"276\" y=\"31\" text-anchor=\"start\" font-family=\"Arial,sans-serif\" font-size=\"15\" fill=\"#26706d\">A</text><line x1=\"285\" y1=\"96\" x2=\"230.65\" y2=\"111\" stroke=\"#315b86\" stroke-width=\"1.3\"/><text x=\"291\" y=\"100\" text-anchor=\"start\" font-family=\"Arial,sans-serif\" font-size=\"15\" fill=\"#315b86\">B</text>",
+      "marked": "<line x1=\"65\" y1=\"180\" x2=\"396\" y2=\"180\" stroke=\"#233d52\" stroke-width=\"2\"/><path d=\"M 404 180 L 396 184 L 396 176 Z\" stroke=\"#233d52\" stroke-width=\"1\" fill=\"#233d52\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"65\" y1=\"180\" x2=\"65\" y2=\"32\" stroke=\"#233d52\" stroke-width=\"2\"/><path d=\"M 65 24 L 69 32 L 61 32 Z\" stroke=\"#233d52\" stroke-width=\"1\" fill=\"#233d52\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"28\" y=\"22\" text-anchor=\"start\" font-family=\"Arial,sans-serif\" font-size=\"15\" fill=\"#233d52\">I (A)</text><text x=\"234\" y=\"220\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"14\" fill=\"#233d52\">Angular frequency (rad/s)</text><line x1=\"62\" y1=\"179\" x2=\"394\" y2=\"179\" stroke=\"#d7dfdf\" stroke-width=\"1\" stroke-dasharray=\"3 5\"/><text x=\"54\" y=\"183\" text-anchor=\"end\" font-family=\"Arial,sans-serif\" font-size=\"14\" fill=\"#233d52\">0</text><line x1=\"62\" y1=\"111\" x2=\"394\" y2=\"111\" stroke=\"#d7dfdf\" stroke-width=\"1\" stroke-dasharray=\"3 5\"/><text x=\"54\" y=\"115\" text-anchor=\"end\" font-family=\"Arial,sans-serif\" font-size=\"14\" fill=\"#233d52\">2</text><line x1=\"62\" y1=\"43\" x2=\"394\" y2=\"43\" stroke=\"#d7dfdf\" stroke-width=\"1\" stroke-dasharray=\"3 5\"/><text x=\"54\" y=\"47\" text-anchor=\"end\" font-family=\"Arial,sans-serif\" font-size=\"14\" fill=\"#233d52\">4</text><line x1=\"65\" y1=\"178\" x2=\"65\" y2=\"184\" stroke=\"#233d52\" stroke-width=\"2\"/><text x=\"65\" y=\"201\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"14\" fill=\"#233d52\">40</text><line x1=\"144.5\" y1=\"178\" x2=\"144.5\" y2=\"184\" stroke=\"#233d52\" stroke-width=\"2\"/><text x=\"144.5\" y=\"201\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"14\" fill=\"#233d52\">70</text><line x1=\"224\" y1=\"178\" x2=\"224\" y2=\"184\" stroke=\"#233d52\" stroke-width=\"2\"/><text x=\"224\" y=\"201\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"14\" fill=\"#233d52\">100</text><line x1=\"303.5\" y1=\"178\" x2=\"303.5\" y2=\"184\" stroke=\"#233d52\" stroke-width=\"2\"/><text x=\"303.5\" y=\"201\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"14\" fill=\"#233d52\">130</text><line x1=\"383\" y1=\"178\" x2=\"383\" y2=\"184\" stroke=\"#233d52\" stroke-width=\"2\"/><text x=\"383\" y=\"201\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"14\" fill=\"#233d52\">160</text><path d=\"M65 166.11 L67.67 165.66 L70.34 165.19 L73.01 164.72 L75.69 164.23 L78.36 163.73 L81.03 163.21 L83.7 162.68 L86.37 162.13 L89.04 161.56 L91.71 160.98 L94.39 160.37 L97.06 159.75 L99.73 159.1 L102.4 158.43 L105.07 157.73 L107.74 157 L110.41 156.25 L113.08 155.47 L115.76 154.65 L118.43 153.8 L121.1 152.91 L123.77 151.98 L126.44 151 L129.11 149.98 L131.78 148.91 L134.46 147.79 L137.13 146.61 L139.8 145.36 L142.47 144.05 L145.14 142.66 L147.81 141.19 L150.48 139.63 L153.16 137.98 L155.83 136.23 L158.5 134.36 L161.17 132.36 L163.84 130.24 L166.51 127.96 L169.18 125.52 L171.85 122.91 L174.53 120.1 L177.2 117.08 L179.87 113.83 L182.54 110.33 L185.21 106.57 L187.88 102.52 L190.55 98.17 L193.23 93.52 L195.9 88.57 L198.57 83.34 L201.24 77.87 L203.91 72.24 L206.58 66.56 L209.25 60.99 L211.93 55.75 L214.6 51.1 L217.27 47.29 L219.94 44.59 L222.61 43.19 L225.28 43.16 L227.95 44.47 L230.63 46.97 L233.3 50.43 L235.97 54.6 L238.64 59.23 L241.31 64.1 L243.98 69.03 L246.65 73.9 L249.32 78.61 L252 83.12 L254.67 87.39 L257.34 91.41 L260.01 95.17 L262.68 98.69 L265.35 101.97 L268.02 105.03 L270.7 107.88 L273.37 110.54 L276.04 113.02 L278.71 115.34 L281.38 117.51 L284.05 119.53 L286.72 121.43 L289.4 123.22 L292.07 124.89 L294.74 126.47 L297.41 127.96 L300.08 129.36 L302.75 130.69 L305.42 131.94 L308.09 133.13 L310.77 134.26 L313.44 135.33 L316.11 136.35 L318.78 137.31 L321.45 138.24 L324.12 139.12 L326.79 139.96 L329.47 140.76 L332.14 141.53 L334.81 142.27 L337.48 142.97 L340.15 143.65 L342.82 144.3 L345.49 144.93 L348.17 145.53 L350.84 146.11 L353.51 146.66 L356.18 147.2 L358.85 147.72 L361.52 148.21 L364.19 148.7 L366.86 149.16 L369.54 149.61 L372.21 150.05 L374.88 150.47 L377.55 150.88 L380.22 151.27 L382.89 151.66 L385.56 152.03 L388.24 152.39 L390.91 152.74 L393.58 153.08 L396.25 153.41\" stroke=\"#26706d\" stroke-width=\"2.8\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M65 166.28 L67.67 165.84 L70.34 165.4 L73.01 164.95 L75.69 164.49 L78.36 164.01 L81.03 163.52 L83.7 163.02 L86.37 162.51 L89.04 161.98 L91.71 161.43 L94.39 160.88 L97.06 160.3 L99.73 159.71 L102.4 159.1 L105.07 158.47 L107.74 157.82 L110.41 157.15 L113.08 156.46 L115.76 155.74 L118.43 155 L121.1 154.24 L123.77 153.45 L126.44 152.63 L129.11 151.78 L131.78 150.91 L134.46 150 L137.13 149.06 L139.8 148.08 L142.47 147.07 L145.14 146.02 L147.81 144.93 L150.48 143.81 L153.16 142.64 L155.83 141.44 L158.5 140.19 L161.17 138.9 L163.84 137.57 L166.51 136.21 L169.18 134.8 L171.85 133.36 L174.53 131.88 L177.2 130.38 L179.87 128.85 L182.54 127.31 L185.21 125.76 L187.88 124.21 L190.55 122.68 L193.23 121.18 L195.9 119.71 L198.57 118.31 L201.24 116.98 L203.91 115.75 L206.58 114.62 L209.25 113.63 L211.93 112.78 L214.6 112.08 L217.27 111.56 L219.94 111.2 L222.61 111.02 L225.28 111.02 L227.95 111.19 L230.63 111.51 L233.3 111.99 L235.97 112.6 L238.64 113.33 L241.31 114.17 L243.98 115.1 L246.65 116.1 L249.32 117.15 L252 118.25 L254.67 119.38 L257.34 120.53 L260.01 121.69 L262.68 122.86 L265.35 124.01 L268.02 125.16 L270.7 126.29 L273.37 127.4 L276.04 128.49 L278.71 129.55 L281.38 130.59 L284.05 131.59 L286.72 132.57 L289.4 133.53 L292.07 134.45 L294.74 135.34 L297.41 136.21 L300.08 137.04 L302.75 137.85 L305.42 138.64 L308.09 139.39 L310.77 140.13 L313.44 140.83 L316.11 141.52 L318.78 142.18 L321.45 142.82 L324.12 143.44 L326.79 144.04 L329.47 144.62 L332.14 145.19 L334.81 145.73 L337.48 146.26 L340.15 146.77 L342.82 147.26 L345.49 147.74 L348.17 148.21 L350.84 148.66 L353.51 149.1 L356.18 149.52 L358.85 149.94 L361.52 150.34 L364.19 150.73 L366.86 151.11 L369.54 151.48 L372.21 151.84 L374.88 152.18 L377.55 152.52 L380.22 152.86 L382.89 153.18 L385.56 153.49 L388.24 153.8 L390.91 154.1 L393.58 154.39 L396.25 154.67\" stroke=\"#315b86\" stroke-width=\"2.8\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"270\" y1=\"27\" x2=\"226\" y2=\"40\" stroke=\"#26706d\" stroke-width=\"1.3\"/><text x=\"276\" y=\"31\" text-anchor=\"start\" font-family=\"Arial,sans-serif\" font-size=\"15\" fill=\"#26706d\">A</text><line x1=\"285\" y1=\"96\" x2=\"230.65\" y2=\"111\" stroke=\"#315b86\" stroke-width=\"1.3\"/><text x=\"291\" y=\"100\" text-anchor=\"start\" font-family=\"Arial,sans-serif\" font-size=\"15\" fill=\"#315b86\">B</text><line x1=\"65\" y1=\"43\" x2=\"224\" y2=\"43\" stroke=\"#a53b13\" stroke-width=\"2\" stroke-dasharray=\"6 4\"/><line x1=\"65\" y1=\"111\" x2=\"224\" y2=\"111\" stroke=\"#a53b13\" stroke-width=\"2\" stroke-dasharray=\"6 4\"/><circle cx=\"224\" cy=\"43\" r=\"6\" fill=\"none\" stroke=\"#a53b13\" stroke-width=\"3\"/><circle cx=\"224\" cy=\"111\" r=\"6\" fill=\"none\" stroke=\"#a53b13\" stroke-width=\"3\"/>",
+      "alt": "Both frequency-response curves peak at 100 rad/s. Curve A reaches 4 A rms and curve B reaches 2 A rms.",
+      "cue": "The two circled resonance peaks lie at 4 A for A and 2 A for B, so circuit A has half the resistance of circuit B."
+    },
+    "page": 12
+  },
+  {
+    "id": "AC14",
+    "chapter": "AC",
+    "level": "JEE Main",
+    "topic": "Separating the losses in a coil",
+    "stem": "A pure resistor and a coil containing resistance and inductance are in series. The rms current is 2 A. The rms voltages are 30 V across the resistor, 50 V across the coil and 20√13 V across the entire circuit. What are the coil resistance and its inductive reactance?",
+    "options": [
+      "15 Ω and 20 Ω",
+      "25 Ω and 0 Ω",
+      "20 Ω and 15 Ω",
+      "0 Ω and 25 Ω"
+    ],
+    "answer": 0,
+    "hint": "Split the coil voltage into an in-phase part and a perpendicular part. The external 30 V adds only to the in-phase part.",
+    "steps": [
+      "Call the coil’s two voltage components u and w. The coil reading gives u² + w² = 50². The full circuit gives (30 + u)² + w² = (20√13)² = 5200.",
+      "Subtracting cancels w² and leaves 900 + 60u = 2700, so u = 30 V. Then w = √(50² − 30²) = 40 V.",
+      "The in-phase part comes from resistance and the perpendicular part from inductance. Divide each by 2 A to get Rcoil = 15 Ω and Xₗ = 20 Ω."
+    ],
+    "miss": [
+      "",
+      "25 Ω is the magnitude of the coil impedance. A purely resistive coil would make the full voltage 80 V.",
+      "This assigns the 40 V perpendicular component to resistance. The in-phase component that adds to the 30 V resistor drop is 30 V.",
+      "A pure inductor would make the two meter readings perpendicular and give √(30² + 50²) V across the circuit."
+    ],
+    "transfer": "When a coil has internal resistance, draw the voltage across that resistance along the same axis as the external resistor voltage.",
+    "source": "AC",
+    "section": "7.6.1 · Phasor-diagram solution",
+    "page": 11
+  },
+  {
+    "id": "AC15",
+    "chapter": "AC",
+    "level": "JEE Main",
+    "topic": "A transformer behind a series resistor",
+    "stem": "An ideal transformer has four primary turns for every secondary turn. A 2 Ω resistor is attached to its secondary. Its primary is fed through an 8 Ω series resistor from a 100 V rms source. How much mean power reaches the 2 Ω load?",
+    "options": [
+      "312.5 W",
+      "250 W",
+      "50 W",
+      "200 W"
+    ],
+    "answer": 3,
+    "hint": "Relate the voltage and current on both sides of the transformer before assigning the source voltage to either winding.",
+    "steps": [
+      "The primary voltage is four times the secondary voltage, and the primary current is one quarter of the secondary current. Thus Vp/Ip = 4² × 2 Ω = 32 Ω as seen from the primary.",
+      "The source sees 8 + 32 = 40 Ω. It supplies 100/40 = 2.5 A rms, leaving 2.5 × 32 = 80 V across the primary.",
+      "The secondary has 80/4 = 20 V rms. The load power is 20²/2 = 200 W. The other 50 W is dissipated in the series resistor."
+    ],
+    "miss": [
+      "This puts all 100 V across the primary. The series resistor takes a voltage drop when current flows.",
+      "250 W is the total source power, including the heat in the 8 Ω resistor.",
+      "50 W is the power dissipated by the primary-side series resistor. The question asks for the secondary load power.",
+      ""
+    ],
+    "transfer": "When both a transformer and a series resistance appear, first express the load as the resistance seen by the source.",
+    "source": "AC",
+    "section": "7.8 · Ideal transformer voltage and current relations",
+    "page": 18
+  },
+  {
+    "id": "AC16",
+    "chapter": "AC",
+    "level": "JEE Main",
+    "topic": "Retuning from a voltage phasor diagram",
+    "stem": "The diagram gives rms component voltages for a series RLC circuit at frequency f. The components and rms supply voltage stay fixed while the frequency is adjusted until resonance. What are the new frequency and current relative to f and the original current I?",
+    "options": [
+      "f/√3 and 5I/3",
+      "√3 f and 5I/3",
+      "√3 f and 3I/5",
+      "3f and 5I/3"
+    ],
+    "answer": 1,
+    "hint": "Use the two reactive voltages to find their ratio. Then use the voltage triangle to compare the original current with the resonant current.",
+    "steps": [
+      "The diagram gives Vₗ = 40 V and V꜀ = 120 V. Their ratio equals Xₗ/X꜀ = ω²LC = 1/3, so the new frequency must be √3 f to make that ratio one.",
+      "The reactive voltages oppose each other, leaving 80 V perpendicular to Vᵣ = 60 V. The fixed supply voltage is √(80² + 60²) = 100 V.",
+      "Originally I = 60/R. At resonance the full supply voltage appears across R, giving Inew = 100/R. Thus Inew/I = 100/60 = 5/3."
+    ],
+    "miss": [
+      "Capacitive voltage is larger at the starting frequency. Lowering the frequency would increase that imbalance.",
+      "",
+      "The frequency factor is right. At resonance the impedance falls to its minimum, so current increases.",
+      "The reactance ratio changes as f², because Xₗ grows while X꜀ falls. A factor of √3 in frequency supplies the required factor of three in the ratio."
+    ],
+    "transfer": "Use Vₗ/V꜀ to locate the initial frequency relative to resonance and Vsource/Vᵣ to find the current gain.",
+    "source": "AC",
+    "section": "7.6.1 · Phasors and 7.6.2 · Resonance",
+    "visual": {
+      "plain": "<text x=\"14\" y=\"20\" text-anchor=\"start\" font-family=\"Arial,sans-serif\" font-size=\"15\" fill=\"#233d52\">RMS voltage phasors</text><line x1=\"155\" y1=\"76\" x2=\"219\" y2=\"76\" stroke=\"#26706d\" stroke-width=\"3\"/><path d=\"M 227 76 L 219 80 L 219 72 Z\" stroke=\"#26706d\" stroke-width=\"1\" fill=\"#26706d\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"155\" y1=\"76\" x2=\"155\" y2=\"36\" stroke=\"#315b86\" stroke-width=\"3\"/><path d=\"M 155 28 L 159 36 L 151 36 Z\" stroke=\"#315b86\" stroke-width=\"1\" fill=\"#315b86\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"155\" y1=\"76\" x2=\"155\" y2=\"212\" stroke=\"#687886\" stroke-width=\"3\"/><path d=\"M 155 220 L 151 212 L 159 212 Z\" stroke=\"#687886\" stroke-width=\"1\" fill=\"#687886\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"155\" cy=\"76\" r=\"3.5\" fill=\"#233d52\"/><text x=\"236\" y=\"81\" text-anchor=\"start\" font-family=\"Arial,sans-serif\" font-size=\"15\" fill=\"#233d52\">Resistor 60 V</text><text x=\"168\" y=\"42\" text-anchor=\"start\" font-family=\"Arial,sans-serif\" font-size=\"15\" fill=\"#233d52\">Inductor 40 V</text><text x=\"167\" y=\"213\" text-anchor=\"start\" font-family=\"Arial,sans-serif\" font-size=\"15\" fill=\"#233d52\">Capacitor 120 V</text>",
+      "marked": "<text x=\"14\" y=\"20\" text-anchor=\"start\" font-family=\"Arial,sans-serif\" font-size=\"15\" fill=\"#233d52\">RMS voltage phasors</text><line x1=\"155\" y1=\"76\" x2=\"219\" y2=\"76\" stroke=\"#26706d\" stroke-width=\"3\"/><path d=\"M 227 76 L 219 80 L 219 72 Z\" stroke=\"#26706d\" stroke-width=\"1\" fill=\"#26706d\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"155\" y1=\"76\" x2=\"155\" y2=\"36\" stroke=\"#315b86\" stroke-width=\"3\"/><path d=\"M 155 28 L 159 36 L 151 36 Z\" stroke=\"#315b86\" stroke-width=\"1\" fill=\"#315b86\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"155\" y1=\"76\" x2=\"155\" y2=\"212\" stroke=\"#687886\" stroke-width=\"3\"/><path d=\"M 155 220 L 151 212 L 159 212 Z\" stroke=\"#687886\" stroke-width=\"1\" fill=\"#687886\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"155\" cy=\"76\" r=\"3.5\" fill=\"#233d52\"/><text x=\"236\" y=\"81\" text-anchor=\"start\" font-family=\"Arial,sans-serif\" font-size=\"15\" fill=\"#233d52\">Resistor 60 V</text><text x=\"168\" y=\"42\" text-anchor=\"start\" font-family=\"Arial,sans-serif\" font-size=\"15\" fill=\"#233d52\">Inductor 40 V</text><text x=\"167\" y=\"213\" text-anchor=\"start\" font-family=\"Arial,sans-serif\" font-size=\"15\" fill=\"#233d52\">Capacitor 120 V</text><line x1=\"142\" y1=\"76\" x2=\"142\" y2=\"164\" stroke=\"#a53b13\" stroke-width=\"3.5\"/><path d=\"M 142 172 L 138 164 L 146 164 Z\" stroke=\"#a53b13\" stroke-width=\"1\" fill=\"#a53b13\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"126\" y=\"132\" text-anchor=\"end\" font-family=\"Arial,sans-serif\" font-size=\"15\" fill=\"#a53b13\">80 V</text><line x1=\"144\" y1=\"172\" x2=\"227\" y2=\"172\" stroke=\"#a53b13\" stroke-width=\"1.5\" stroke-dasharray=\"4 4\"/><line x1=\"227\" y1=\"78\" x2=\"227\" y2=\"172\" stroke=\"#a53b13\" stroke-width=\"1.5\" stroke-dasharray=\"4 4\"/><line x1=\"155\" y1=\"76\" x2=\"222.2\" y2=\"165.6\" stroke=\"#a53b13\" stroke-width=\"2.2\"/><path d=\"M 227 172 L 219 168 L 225.4 163.2 Z\" stroke=\"#a53b13\" stroke-width=\"1\" fill=\"#a53b13\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+      "alt": "From one origin the resistor voltage points right at 60 V, the inductor voltage points up at 40 V and the capacitor voltage points down at 120 V.",
+      "cue": "The 120 V downward phasor extends 80 V beyond the opposing 40 V contribution, and the dashed guides combine that net drop with the 60 V resistor voltage."
+    },
+    "page": 11
+  },
+  {
+    "id": "AC17",
+    "chapter": "AC",
+    "level": "JEE Main",
+    "topic": "Energy from two voltmeter readings",
+    "stem": "In a series RLC circuit, one rms voltmeter spans R and L together and another spans R and C together. Both read 65 V. The source provides 25 V rms at 1,000 rad/s and the rms current is 5 A. What is the maximum magnetic energy stored in the ideal inductor?",
+    "options": [
+      "0.30 J",
+      "0.15 J",
+      "0.325 J",
+      "1.50 J"
+    ],
+    "answer": 0,
+    "hint": "Both voltmeters include the same resistor voltage. What must be true of the magnitudes of their other components?",
+    "steps": [
+      "The two readings satisfy Vᵣ² + Vₗ² = Vᵣ² + V꜀², so Vₗ = V꜀. They cancel in the full circuit, leaving Vᵣ equal to the 25 V supply.",
+      "The inductor voltage is √(65² − 25²) = 60 V rms. Thus Xₗ = 60/5 = 12 Ω, and L = Xₗ/ω = 0.012 H.",
+      "Use the peak current to find the maximum energy. Umax = ½L(√2 × 5)² = 0.30 J."
+    ],
+    "miss": [
+      "",
+      "0.15 J uses the rms current in the instantaneous energy formula. The maximum occurs when the current reaches its peak.",
+      "0.325 J treats the entire 65 V pair reading as the inductor voltage. Part of that reading is due to the resistor.",
+      "1.50 J comes from using the 60 V drop as if it were a reactance in ohms. Divide the voltage by the current to find Xₗ."
+    ],
+    "transfer": "Equal voltages across overlapping pairs can expose resonance even when neither meter measures a single reactive component.",
+    "source": "AC",
+    "section": "7.4 · Inductive reactance and energy and 7.6.1 · Phasor-diagram solution",
+    "page": 5
+  },
+  {
+    "id": "AC18",
+    "chapter": "AC",
+    "level": "JEE Main",
+    "topic": "When a load returns energy",
+    "stem": "The rms voltage across the resistor in a series RL load equals the rms voltage across its ideal inductor. During what fraction of each complete sinusoidal cycle does the load as a whole return energy to the AC source?",
+    "options": [
+      "1/2",
+      "1/8",
+      "1/4",
+      "3/4"
+    ],
+    "answer": 2,
+    "hint": "The source receives energy whenever its supplied voltage and the load current have opposite signs. Work out how far their zero crossings are separated.",
+    "steps": [
+      "Equal rms component drops mean Xₗ = R, so tan φ = 1 and current lags the supply voltage by φ = π/4.",
+      "Take v proportional to sin θ and i to sin(θ − φ). At the start of each voltage half-cycle, the current keeps its previous sign for an angular interval φ. The product vi is negative in that interval.",
+      "There are two such intervals per 2π cycle. Their combined fraction is 2φ/(2π) = (π/4)/π = 1/4."
+    ],
+    "miss": [
+      "A pure ideal inductor returns energy for half the cycle. The resistor here reduces the lag below π/2.",
+      "1/8 counts one interval of opposite signs. A second interval occurs after the next voltage zero crossing.",
+      "",
+      "3/4 is the fraction during which the load absorbs energy. The question asks for the intervals of negative power."
+    ],
+    "transfer": "For sinusoidal voltage and current, mark both zero crossings in one cycle and check the sign of vi in each interval.",
+    "source": "AC",
+    "section": "7.4 · Inductive phase lag and 7.7 · Instantaneous power",
+    "page": 5
+  },
+  {
+    "id": "AT01",
+    "chapter": "AT",
+    "level": "NEET",
+    "topic": "Excitation by electron impact",
+    "stem": "Slow, ground-state H atoms are each struck once by an electron of kinetic energy 12.3 eV. Across a large sample, all energetically accessible excitations and downward transitions occur. What is the largest number of different emission lines? Use Eₙ = −13.6/n² eV and neglect recoil.",
+    "options": [
+      "2",
+      "3",
+      "6",
+      "1"
+    ],
+    "answer": 1,
+    "hint": "An incoming electron can leave the collision with some kinetic energy. First find the highest accessible level.",
+    "steps": [
+      "From n = 1, reaching n = 2 needs 10.2 eV and reaching n = 3 needs 13.6(1 − 1/9) ≈ 12.09 eV. Both fit within 12.3 eV.",
+      "Reaching n = 4 would require 12.75 eV, above the available energy. The highest level populated is n = 3.",
+      "Across the sample the possible drops are 3 → 2, 3 → 1 and 2 → 1. They give three distinct photon energies."
+    ],
+    "miss": [
+      "Two counts the excited levels. A transition between those levels gives another line.",
+      "",
+      "Six lines would require four populated levels. The n = 4 threshold exceeds 12.3 eV.",
+      "One direct drop misses atoms that finish through an intermediate level."
+    ],
+    "transfer": "For particle impact compare the available kinetic energy with each threshold. Then count the permitted drops across the whole sample.",
+    "source": "AT",
+    "section": "12.5 · Line spectra of hydrogen",
+    "page": 11
+  },
+  {
+    "id": "AT02",
+    "chapter": "AT",
+    "level": "NEET",
+    "topic": "Wavelengths on a level diagram",
+    "stem": "P and Q are two hydrogen emission lines shown by arrows. What is λP/λQ? Use Eₙ = −13.6/n² eV.",
+    "options": [
+      "27/20",
+      "4/3",
+      "3/4",
+      "20/27"
+    ],
+    "answer": 3,
+    "hint": "Read both ends of each arrow. Wavelength depends on the energy lost in the whole drop.",
+    "steps": [
+      "P runs from 4 to 2, so its photon energy is 13.6(1/4 − 1/16) = 13.6 × 3/16 eV.",
+      "Q runs from 3 to 2, giving 13.6(1/4 − 1/9) = 13.6 × 5/36 eV.",
+      "Since λ = hc/ΔE, λP/λQ = (5/36)/(3/16) = 20/27. The larger drop produces the shorter wavelength."
+    ],
+    "miss": [
+      "27/20 is the ratio of photon energies. Wavelength reverses that ratio.",
+      "4/3 divides the initial quantum numbers. Their energies depend on inverse squares.",
+      "3/4 inverts the level labels, but neither label accounts for the final level n = 2.",
+      ""
+    ],
+    "transfer": "When two arrows share a final state, keep that final energy in both subtractions.",
+    "source": "AT",
+    "section": "12.5 · Line spectra of hydrogen",
+    "visual": {
+      "plain": "<text x=\"220\" y=\"23\" text-anchor=\"middle\" fill=\"#253b4c\" font-size=\"16\" font-family=\"Arial,sans-serif\">Hydrogen levels (schematic)</text><line x1=\"97\" y1=\"56\" x2=\"381\" y2=\"56\" stroke=\"#afbfbe\" stroke-width=\"2\"/><text x=\"79\" y=\"61\" text-anchor=\"end\" fill=\"#253b4c\" font-size=\"15\" font-family=\"Arial,sans-serif\">n = 4</text><line x1=\"97\" y1=\"108\" x2=\"381\" y2=\"108\" stroke=\"#afbfbe\" stroke-width=\"2\"/><text x=\"79\" y=\"113\" text-anchor=\"end\" fill=\"#253b4c\" font-size=\"15\" font-family=\"Arial,sans-serif\">n = 3</text><line x1=\"97\" y1=\"182\" x2=\"381\" y2=\"182\" stroke=\"#afbfbe\" stroke-width=\"2\"/><text x=\"79\" y=\"187\" text-anchor=\"end\" fill=\"#253b4c\" font-size=\"15\" font-family=\"Arial,sans-serif\">n = 2</text><line x1=\"189\" y1=\"58\" x2=\"189\" y2=\"180\" stroke=\"#37668b\" stroke-width=\"2\"/><path d=\"M 184.5,171 L 189,180 L 193.5,171\" fill=\"none\" stroke=\"#37668b\" stroke-width=\"2\"/><text x=\"176\" y=\"87\" text-anchor=\"middle\" fill=\"#253b4c\" font-size=\"15\" font-family=\"Arial,sans-serif\">P</text><line x1=\"293\" y1=\"110\" x2=\"293\" y2=\"180\" stroke=\"#37668b\" stroke-width=\"2\"/><path d=\"M 288.5,171 L 293,180 L 297.5,171\" fill=\"none\" stroke=\"#37668b\" stroke-width=\"2\"/><text x=\"312\" y=\"145\" text-anchor=\"middle\" fill=\"#253b4c\" font-size=\"15\" font-family=\"Arial,sans-serif\">Q</text>",
+      "marked": "<text x=\"220\" y=\"23\" text-anchor=\"middle\" fill=\"#253b4c\" font-size=\"16\" font-family=\"Arial,sans-serif\">Hydrogen levels (schematic)</text><line x1=\"97\" y1=\"56\" x2=\"381\" y2=\"56\" stroke=\"#afbfbe\" stroke-width=\"2\"/><text x=\"79\" y=\"61\" text-anchor=\"end\" fill=\"#253b4c\" font-size=\"15\" font-family=\"Arial,sans-serif\">n = 4</text><line x1=\"97\" y1=\"108\" x2=\"381\" y2=\"108\" stroke=\"#afbfbe\" stroke-width=\"2\"/><text x=\"79\" y=\"113\" text-anchor=\"end\" fill=\"#253b4c\" font-size=\"15\" font-family=\"Arial,sans-serif\">n = 3</text><line x1=\"97\" y1=\"182\" x2=\"381\" y2=\"182\" stroke=\"#afbfbe\" stroke-width=\"2\"/><text x=\"79\" y=\"187\" text-anchor=\"end\" fill=\"#253b4c\" font-size=\"15\" font-family=\"Arial,sans-serif\">n = 2</text><line x1=\"189\" y1=\"58\" x2=\"189\" y2=\"180\" stroke=\"#37668b\" stroke-width=\"2\"/><path d=\"M 184.5,171 L 189,180 L 193.5,171\" fill=\"none\" stroke=\"#37668b\" stroke-width=\"2\"/><text x=\"176\" y=\"87\" text-anchor=\"middle\" fill=\"#253b4c\" font-size=\"15\" font-family=\"Arial,sans-serif\">P</text><line x1=\"293\" y1=\"110\" x2=\"293\" y2=\"180\" stroke=\"#37668b\" stroke-width=\"2\"/><path d=\"M 288.5,171 L 293,180 L 297.5,171\" fill=\"none\" stroke=\"#37668b\" stroke-width=\"2\"/><text x=\"312\" y=\"145\" text-anchor=\"middle\" fill=\"#253b4c\" font-size=\"15\" font-family=\"Arial,sans-serif\">Q</text><line x1=\"189\" y1=\"58\" x2=\"189\" y2=\"180\" stroke=\"#aa431e\" stroke-width=\"3\"/><path d=\"M 184.5,171 L 189,180 L 193.5,171\" fill=\"none\" stroke=\"#aa431e\" stroke-width=\"3\"/><line x1=\"293\" y1=\"110\" x2=\"293\" y2=\"180\" stroke=\"#aa431e\" stroke-width=\"3\"/><path d=\"M 288.5,171 L 293,180 L 297.5,171\" fill=\"none\" stroke=\"#aa431e\" stroke-width=\"3\"/><circle cx=\"189\" cy=\"56\" r=\"5\" stroke=\"#20564c\" stroke-width=\"1\" fill=\"#20564c\"/><circle cx=\"293\" cy=\"108\" r=\"5\" stroke=\"#20564c\" stroke-width=\"1\" fill=\"#20564c\"/><line x1=\"180\" y1=\"187\" x2=\"301\" y2=\"187\" stroke=\"#aa431e\" stroke-width=\"3\"/>",
+      "alt": "Three horizontal levels are labelled 4, 3 and 2. Arrow P runs down from 4 to 2. Arrow Q runs down from 3 to 2.",
+      "cue": "Both highlighted arrows end at n = 2. Their dots mark different starting levels, which must each be used in the energy difference."
+    },
+    "page": 11
+  },
+  {
+    "id": "AT03",
+    "chapter": "AT",
+    "level": "NEET",
+    "topic": "Closest approach under two changes",
+    "stem": "In a head-on encounter, an alpha particle turns at distance d from a fixed nucleus of charge +Ze. A second alpha particle arrives with twice the initial speed, aimed at a fixed nucleus of charge +3Ze/2. Both start far away. What is the new turning distance? Assume nonrelativistic Coulomb motion.",
+    "options": [
+      "3d/8",
+      "3d/4",
+      "6d",
+      "8d/3"
+    ],
+    "answer": 0,
+    "hint": "At a head-on turning point the entire approach kinetic energy has become electric potential energy.",
+    "steps": [
+      "The turning condition is ½mv² = k(2e)(Ze)/d. For the same incident particle, d is proportional to target charge divided by v².",
+      "The new target charge contributes a factor 3/2. Doubling the speed multiplies the kinetic energy by 4.",
+      "Combining the charge and speed factors gives d′/d = (3/2)/4 = 3/8. The faster particle gets closer despite the larger repulsion."
+    ],
+    "miss": [
+      "",
+      "3d/4 treats kinetic energy as proportional to speed. Doubling speed gives four times the energy.",
+      "6d multiplies by the kinetic-energy increase. Higher initial energy allows a closer approach.",
+      "8d/3 reverses the new-to-original ratio. Write d′/d before inserting factors."
+    ],
+    "transfer": "For a head-on turn, write the charge product over the initial kinetic energy. Change one factor at a time.",
+    "source": "AT",
+    "section": "12.2 · Alpha-particle scattering and Rutherford’s nuclear model",
+    "page": 2
+  },
+  {
+    "id": "AT04",
+    "chapter": "AT",
+    "level": "NEET",
+    "topic": "Kinetic and potential energy in a bound orbit",
+    "stem": "A Bohr hydrogen atom absorbs 10.2 eV in going from its ground state to n = 2. Which pair gives the changes (final minus initial) in its electron’s kinetic energy K and the atom’s electrostatic potential energy U?",
+    "options": [
+      "ΔK = +10.2 eV, ΔU = 0",
+      "ΔK = +10.2 eV, ΔU = −20.4 eV",
+      "ΔK = −10.2 eV, ΔU = +20.4 eV",
+      "ΔK = −5.1 eV, ΔU = +15.3 eV"
+    ],
+    "answer": 2,
+    "hint": "For a circular orbit bound by Coulomb attraction, U = −2K. Apply that relation at both levels.",
+    "steps": [
+      "Here E = K + U = −K and U = 2E. These relations hold in each allowed circular orbit.",
+      "Absorption means ΔE = +10.2 eV. Thus ΔK = −ΔE = −10.2 eV and ΔU = 2ΔE = +20.4 eV.",
+      "Their sum is +10.2 eV. At the larger radius the electron moves more slowly and its potential energy is less negative."
+    ],
+    "miss": [
+      "The electron changes radius on excitation, so its electrical potential energy must change.",
+      "These signs would give a loss of 10.2 eV in total, as in emission.",
+      "",
+      "The two numbers add to 10.2 eV, but violate ΔU = −2ΔK for two Bohr orbits."
+    ],
+    "transfer": "Check an energy split against both rules. The two changes must add to ΔE, and U = −2K must hold in each circular orbit.",
+    "source": "AT",
+    "section": "12.4 · Bohr model of the hydrogen atom",
+    "page": 8
+  },
+  {
+    "id": "AT05",
+    "chapter": "AT",
+    "level": "NEET",
+    "topic": "Impact parameter and outgoing speed",
+    "stem": "Two identical alpha particles of equal initial speed approach the same fixed heavy nucleus separately along the dashed approach lines. Which path is deflected through the larger angle, and how do their final speeds compare far from the nucleus? Assume only Coulomb repulsion.",
+    "options": [
+      "P, and P ends faster",
+      "Q, and Q ends slower",
+      "P, and both end equally fast",
+      "Q, and both end equally fast"
+    ],
+    "answer": 3,
+    "hint": "Extend each incoming line straight past the nucleus in your mind. Which has the smaller sideways offset?",
+    "steps": [
+      "The incoming line Q passes closer to the centre. Its smaller impact parameter gives a larger scattering angle at the same initial energy.",
+      "Far from the nucleus before and after the encounter, the electric potential energy approaches the same value.",
+      "Energy conservation then gives the initial speed back on each path. Q changes direction more, while both final speed magnitudes match."
+    ],
+    "miss": [
+      "P has the larger sideways offset, and neither particle gains net energy between far-away points.",
+      "Q is deflected more, but the kinetic energy it loses on approach is regained on departure.",
+      "The speed comparison is right. Look again at which dashed line passes nearer the centre.",
+      ""
+    ],
+    "transfer": "Distinguish a change in velocity direction from a change in speed. Use energy conservation for the speed.",
+    "source": "AT",
+    "section": "12.2 · Alpha-particle scattering and Rutherford’s nuclear model",
+    "visual": {
+      "plain": "<text x=\"196\" y=\"23\" text-anchor=\"middle\" fill=\"#253b4c\" font-size=\"15\" font-family=\"Arial,sans-serif\">Incoming directions and their straight extensions</text><circle cx=\"334\" cy=\"160\" r=\"10\" stroke=\"#37668b\" stroke-width=\"1\" fill=\"#37668b\"/><text x=\"332\" y=\"196\" text-anchor=\"middle\" fill=\"#253b4c\" font-size=\"14\" font-family=\"Arial,sans-serif\">Target nucleus</text><text x=\"33\" y=\"60\" text-anchor=\"middle\" fill=\"#253b4c\" font-size=\"15\" font-family=\"Arial,sans-serif\">P</text><line x1=\"55\" y1=\"55\" x2=\"155\" y2=\"55\" stroke=\"#20564c\" stroke-width=\"3\"/><path d=\"M 146,59.5 L 155,55 L 146,50.5\" fill=\"none\" stroke=\"#20564c\" stroke-width=\"3\"/><line x1=\"157\" y1=\"55\" x2=\"367\" y2=\"55\" stroke=\"#afbfbe\" stroke-width=\"2\" stroke-dasharray=\"7 5\"/><text x=\"33\" y=\"131\" text-anchor=\"middle\" fill=\"#253b4c\" font-size=\"15\" font-family=\"Arial,sans-serif\">Q</text><line x1=\"55\" y1=\"126\" x2=\"155\" y2=\"126\" stroke=\"#20564c\" stroke-width=\"3\"/><path d=\"M 146,130.5 L 155,126 L 146,121.5\" fill=\"none\" stroke=\"#20564c\" stroke-width=\"3\"/><line x1=\"157\" y1=\"126\" x2=\"367\" y2=\"126\" stroke=\"#afbfbe\" stroke-width=\"2\" stroke-dasharray=\"7 5\"/>",
+      "marked": "<text x=\"196\" y=\"23\" text-anchor=\"middle\" fill=\"#253b4c\" font-size=\"15\" font-family=\"Arial,sans-serif\">Incoming directions and their straight extensions</text><circle cx=\"334\" cy=\"160\" r=\"10\" stroke=\"#37668b\" stroke-width=\"1\" fill=\"#37668b\"/><text x=\"332\" y=\"196\" text-anchor=\"middle\" fill=\"#253b4c\" font-size=\"14\" font-family=\"Arial,sans-serif\">Target nucleus</text><text x=\"33\" y=\"60\" text-anchor=\"middle\" fill=\"#253b4c\" font-size=\"15\" font-family=\"Arial,sans-serif\">P</text><line x1=\"55\" y1=\"55\" x2=\"155\" y2=\"55\" stroke=\"#20564c\" stroke-width=\"3\"/><path d=\"M 146,59.5 L 155,55 L 146,50.5\" fill=\"none\" stroke=\"#20564c\" stroke-width=\"3\"/><line x1=\"157\" y1=\"55\" x2=\"367\" y2=\"55\" stroke=\"#afbfbe\" stroke-width=\"2\" stroke-dasharray=\"7 5\"/><text x=\"33\" y=\"131\" text-anchor=\"middle\" fill=\"#253b4c\" font-size=\"15\" font-family=\"Arial,sans-serif\">Q</text><line x1=\"55\" y1=\"126\" x2=\"155\" y2=\"126\" stroke=\"#20564c\" stroke-width=\"3\"/><path d=\"M 146,130.5 L 155,126 L 146,121.5\" fill=\"none\" stroke=\"#20564c\" stroke-width=\"3\"/><line x1=\"157\" y1=\"126\" x2=\"367\" y2=\"126\" stroke=\"#afbfbe\" stroke-width=\"2\" stroke-dasharray=\"7 5\"/><line x1=\"326\" y1=\"56\" x2=\"326\" y2=\"159\" stroke=\"#aa431e\" stroke-width=\"2\"/><line x1=\"319\" y1=\"56\" x2=\"333\" y2=\"56\" stroke=\"#aa431e\" stroke-width=\"2\"/><line x1=\"319\" y1=\"159\" x2=\"333\" y2=\"159\" stroke=\"#aa431e\" stroke-width=\"2\"/><line x1=\"347\" y1=\"126\" x2=\"347\" y2=\"160\" stroke=\"#aa431e\" stroke-width=\"4\"/><line x1=\"341\" y1=\"126\" x2=\"353\" y2=\"126\" stroke=\"#aa431e\" stroke-width=\"3\"/><line x1=\"341\" y1=\"160\" x2=\"353\" y2=\"160\" stroke=\"#aa431e\" stroke-width=\"3\"/>",
+      "alt": "P and Q approach from the left along parallel lines. The target is below both. Its centre is nearer the straight extension of Q than that of P.",
+      "cue": "The highlighted perpendicular gaps compare impact parameters. The short bracket belongs to Q, so its trajectory bends further."
+    },
+    "page": 2
+  },
+  {
+    "id": "AT06",
+    "chapter": "AT",
+    "level": "NEET",
+    "topic": "Sequential photon absorption",
+    "stem": "A ground-state hydrogen atom absorbs a 10.2 eV photon. Before it emits anything, it absorbs a second photon of 4.0 eV. What is the kinetic energy of the freed electron far from the proton? The ground-state binding energy is 13.6 eV. Neglect recoil.",
+    "options": [
+      "0.6 eV",
+      "3.4 eV",
+      "4.0 eV",
+      "No electron is freed"
+    ],
+    "answer": 0,
+    "hint": "After the first absorption, how much more energy would bring this atom to the zero-energy boundary?",
+    "steps": [
+      "The atom starts at −13.6 eV. Adding 10.2 eV puts it at −3.4 eV, the n = 2 level.",
+      "The second photon first supplies the remaining 3.4 eV needed to reach zero binding.",
+      "Its excess, 4.0 − 3.4 = 0.6 eV, is the electron’s kinetic energy far away."
+    ],
+    "miss": [
+      "",
+      "3.4 eV is the energy still needed to free the electron before the second photon arrives.",
+      "Part of the 4.0 eV must remove the remaining binding. Only the excess becomes kinetic energy.",
+      "The second photon sees the excited atom, whose ionisation threshold is only 3.4 eV."
+    ],
+    "transfer": "After every absorption, update the atom’s energy before judging the next photon.",
+    "source": "AT",
+    "section": "12.4 · Bohr model of the hydrogen atom",
+    "page": 8
+  },
+  {
+    "id": "AT07",
+    "chapter": "AT",
+    "level": "JEE Main",
+    "topic": "Comparing hydrogen-like orbits",
+    "stem": "Compare the n = 4 circular Bohr orbit of He⁺ with the n = 2 orbit of hydrogen. Which gives (rHe/rH, THe/TH), where T is the orbital period? Treat both nuclei as fixed.",
+    "options": [
+      "(2, 1)",
+      "(4, 2)",
+      "(2, 2)",
+      "(1, 1)"
+    ],
+    "answer": 2,
+    "hint": "Keep the nuclear charge Z in the radius and speed before substituting the orbit numbers.",
+    "steps": [
+      "For a one-electron ion, r ∝ n²/Z. Hence rHe/rH = (16/2)/(4/1) = 2.",
+      "Coulomb attraction and angular-momentum quantisation give v ∝ Z/n. Both orbits have the same Z/n = 1/2 and therefore the same speed.",
+      "T = 2πr/v. At the same speed a path twice as long takes twice as long, so both requested ratios are 2."
+    ],
+    "miss": [
+      "The radius ratio is right. With the same speed, the larger orbit has a longer period.",
+      "A ratio of 4 for radius uses n² but misses division by the doubled nuclear charge.",
+      "",
+      "Equal Z/n fixes speed. Radius has a separate factor of n and changes."
+    ],
+    "transfer": "For a hydrogen-like ion, compare n²/Z for length and Z/n for speed before finding the time.",
+    "source": "AT",
+    "section": "12.4 · Bohr model of the hydrogen atom",
+    "page": 8
+  },
+  {
+    "id": "AT08",
+    "chapter": "AT",
+    "level": "JEE Main",
+    "topic": "Combining spectral wavelengths",
+    "stem": "Two lines from an excited hydrogen sample have wavelengths 102.6 nm for 3 → 1 and 121.6 nm for 2 → 1. Using these rounded measurements, what wavelength should 3 → 2 have?",
+    "options": [
+      "19.0 nm",
+      "657 nm",
+      "112 nm",
+      "224.2 nm"
+    ],
+    "answer": 1,
+    "hint": "The first energy drop can be split into the other two steps. Decide which spectral quantity adds.",
+    "steps": [
+      "Energy differences obey E₃ − E₂ = (E₃ − E₁) − (E₂ − E₁). A direct transition releases the same total energy as a cascade.",
+      "Each photon has energy hc/λ, so 1/λ₃₂ = 1/(102.6 nm) − 1/(121.6 nm).",
+      "Taking the reciprocal gives λ₃₂ = 102.6 × 121.6/(121.6 − 102.6) nm ≈ 657 nm."
+    ],
+    "miss": [
+      "19.0 nm subtracts wavelengths. It is the photon energies that subtract.",
+      "",
+      "112 nm is near the average wavelength. The small difference of the two high photon energies requires a much longer wavelength.",
+      "224.2 nm adds the wavelengths. A cascade conserves the sum of photon energies."
+    ],
+    "transfer": "Write a relation between energy gaps first. Frequencies and reciprocal wavelengths follow the same relation.",
+    "source": "AT",
+    "section": "12.5 · Line spectra of hydrogen",
+    "page": 11
+  },
+  {
+    "id": "AT09",
+    "chapter": "AT",
+    "level": "JEE Main",
+    "topic": "Inferring a change from a kinetic-energy plot",
+    "stem": "The graph gives electron kinetic energy K against inverse radius for two allowed circular Bohr orbits of the same hydrogen atom. If it moves from P to Q, what happens to the atom’s total energy and its orbital period?",
+    "options": [
+      "Total energy falls by a factor of four in magnitude and period doubles.",
+      "Total energy becomes more negative and period falls to one eighth.",
+      "Total energy becomes more negative and period halves.",
+      "Total energy moves closer to zero and period increases eightfold."
+    ],
+    "answer": 3,
+    "hint": "Use the graph for both K and 1/r. The period requires the radius and the speed.",
+    "steps": [
+      "P is at (4x, 4k) and Q is at (x, k). Thus the radius grows fourfold and the kinetic energy falls to one quarter.",
+      "Since E = −K, the total energy changes from −4k to −k. It moves closer to zero. From K = ½mv², the speed halves.",
+      "For T = 2πr/v the combined change is 4/(1/2) = 8. The larger orbit also has the slower-moving electron."
+    ],
+    "miss": [
+      "The energy magnitude is one quarter, but the circumference grows fourfold as the speed halves.",
+      "This describes the reverse move Q → P. Read the order in the question.",
+      "Both trends are reversed. P → Q decreases 1/r and K.",
+      ""
+    ],
+    "transfer": "Circle the axis label 1/r before reading a trend. A smaller inverse radius means a larger orbit.",
+    "source": "AT",
+    "section": "12.4 · Bohr model of the hydrogen atom",
+    "visual": {
+      "plain": "<text x=\"17\" y=\"23\" text-anchor=\"start\" fill=\"#253b4c\" font-size=\"14\" font-family=\"Arial,sans-serif\">Kinetic energy K</text><line x1=\"69\" y1=\"183\" x2=\"371\" y2=\"183\" stroke=\"#37668b\" stroke-width=\"2\"/><path d=\"M 362,187.5 L 371,183 L 362,178.5\" fill=\"none\" stroke=\"#37668b\" stroke-width=\"2\"/><line x1=\"69\" y1=\"183\" x2=\"69\" y2=\"33\" stroke=\"#37668b\" stroke-width=\"2\"/><path d=\"M 73.5,42 L 69,33 L 64.5,42\" fill=\"none\" stroke=\"#37668b\" stroke-width=\"2\"/><line x1=\"69\" y1=\"183\" x2=\"338\" y2=\"40\" stroke=\"#20564c\" stroke-width=\"2\"/><line x1=\"132\" y1=\"149.5\" x2=\"132\" y2=\"183\" stroke=\"#afbfbe\" stroke-width=\"1\" stroke-dasharray=\"4 4\"/><line x1=\"69\" y1=\"149.5\" x2=\"132\" y2=\"149.5\" stroke=\"#afbfbe\" stroke-width=\"1\" stroke-dasharray=\"4 4\"/><circle cx=\"132\" cy=\"149.5\" r=\"4\" stroke=\"#253b4c\" stroke-width=\"1\" fill=\"#253b4c\"/><text x=\"144\" y=\"144.5\" text-anchor=\"middle\" fill=\"#253b4c\" font-size=\"15\" font-family=\"Arial,sans-serif\">Q</text><text x=\"132\" y=\"202\" text-anchor=\"middle\" fill=\"#253b4c\" font-size=\"14\" font-family=\"Arial,sans-serif\">x</text><text x=\"57\" y=\"153.5\" text-anchor=\"end\" fill=\"#253b4c\" font-size=\"14\" font-family=\"Arial,sans-serif\">k</text><line x1=\"321\" y1=\"49\" x2=\"321\" y2=\"183\" stroke=\"#afbfbe\" stroke-width=\"1\" stroke-dasharray=\"4 4\"/><line x1=\"69\" y1=\"49\" x2=\"321\" y2=\"49\" stroke=\"#afbfbe\" stroke-width=\"1\" stroke-dasharray=\"4 4\"/><circle cx=\"321\" cy=\"49\" r=\"4\" stroke=\"#253b4c\" stroke-width=\"1\" fill=\"#253b4c\"/><text x=\"333\" y=\"44\" text-anchor=\"middle\" fill=\"#253b4c\" font-size=\"15\" font-family=\"Arial,sans-serif\">P</text><text x=\"321\" y=\"202\" text-anchor=\"middle\" fill=\"#253b4c\" font-size=\"14\" font-family=\"Arial,sans-serif\">4x</text><text x=\"57\" y=\"53\" text-anchor=\"end\" fill=\"#253b4c\" font-size=\"14\" font-family=\"Arial,sans-serif\">4k</text><text x=\"301\" y=\"224\" text-anchor=\"middle\" fill=\"#253b4c\" font-size=\"14\" font-family=\"Arial,sans-serif\">Inverse radius 1/r</text>",
+      "marked": "<text x=\"17\" y=\"23\" text-anchor=\"start\" fill=\"#253b4c\" font-size=\"14\" font-family=\"Arial,sans-serif\">Kinetic energy K</text><line x1=\"69\" y1=\"183\" x2=\"371\" y2=\"183\" stroke=\"#37668b\" stroke-width=\"2\"/><path d=\"M 362,187.5 L 371,183 L 362,178.5\" fill=\"none\" stroke=\"#37668b\" stroke-width=\"2\"/><line x1=\"69\" y1=\"183\" x2=\"69\" y2=\"33\" stroke=\"#37668b\" stroke-width=\"2\"/><path d=\"M 73.5,42 L 69,33 L 64.5,42\" fill=\"none\" stroke=\"#37668b\" stroke-width=\"2\"/><line x1=\"69\" y1=\"183\" x2=\"338\" y2=\"40\" stroke=\"#20564c\" stroke-width=\"2\"/><line x1=\"132\" y1=\"149.5\" x2=\"132\" y2=\"183\" stroke=\"#afbfbe\" stroke-width=\"1\" stroke-dasharray=\"4 4\"/><line x1=\"69\" y1=\"149.5\" x2=\"132\" y2=\"149.5\" stroke=\"#afbfbe\" stroke-width=\"1\" stroke-dasharray=\"4 4\"/><circle cx=\"132\" cy=\"149.5\" r=\"4\" stroke=\"#253b4c\" stroke-width=\"1\" fill=\"#253b4c\"/><text x=\"144\" y=\"144.5\" text-anchor=\"middle\" fill=\"#253b4c\" font-size=\"15\" font-family=\"Arial,sans-serif\">Q</text><text x=\"132\" y=\"202\" text-anchor=\"middle\" fill=\"#253b4c\" font-size=\"14\" font-family=\"Arial,sans-serif\">x</text><text x=\"57\" y=\"153.5\" text-anchor=\"end\" fill=\"#253b4c\" font-size=\"14\" font-family=\"Arial,sans-serif\">k</text><line x1=\"321\" y1=\"49\" x2=\"321\" y2=\"183\" stroke=\"#afbfbe\" stroke-width=\"1\" stroke-dasharray=\"4 4\"/><line x1=\"69\" y1=\"49\" x2=\"321\" y2=\"49\" stroke=\"#afbfbe\" stroke-width=\"1\" stroke-dasharray=\"4 4\"/><circle cx=\"321\" cy=\"49\" r=\"4\" stroke=\"#253b4c\" stroke-width=\"1\" fill=\"#253b4c\"/><text x=\"333\" y=\"44\" text-anchor=\"middle\" fill=\"#253b4c\" font-size=\"15\" font-family=\"Arial,sans-serif\">P</text><text x=\"321\" y=\"202\" text-anchor=\"middle\" fill=\"#253b4c\" font-size=\"14\" font-family=\"Arial,sans-serif\">4x</text><text x=\"57\" y=\"53\" text-anchor=\"end\" fill=\"#253b4c\" font-size=\"14\" font-family=\"Arial,sans-serif\">4k</text><text x=\"301\" y=\"224\" text-anchor=\"middle\" fill=\"#253b4c\" font-size=\"14\" font-family=\"Arial,sans-serif\">Inverse radius 1/r</text><circle cx=\"132\" cy=\"149.5\" r=\"10\" stroke=\"#aa431e\" stroke-width=\"3\" fill=\"none\"/><circle cx=\"321\" cy=\"49\" r=\"10\" stroke=\"#aa431e\" stroke-width=\"3\" fill=\"none\"/><line x1=\"303\" y1=\"69\" x2=\"157\" y2=\"147\" stroke=\"#aa431e\" stroke-width=\"2\"/><path d=\"M 162.8176957587696,138.78998075164287 L 157,147 L 167.05863285394744,146.72814505800142\" fill=\"none\" stroke=\"#aa431e\" stroke-width=\"2\"/>",
+      "alt": "On a straight line through the origin, P is at inverse radius 4x and kinetic energy 4k. Q is at inverse radius x and kinetic energy k.",
+      "cue": "Following the marked direction from P to Q brings both coordinates down by four. Because the horizontal coordinate is inverse radius, the radius itself increases."
+    },
+    "page": 8
+  },
+  {
+    "id": "AT10",
+    "chapter": "AT",
+    "level": "JEE Main",
+    "topic": "Matter waves in an expanding orbit",
+    "stem": "A hydrogen electron starts in the orbit that fits three de Broglie wavelengths around its circumference. On absorption its orbit circumference grows by 16/9. What is the ratio of its new de Broglie wavelength to its original one?",
+    "options": [
+      "4/3",
+      "16/9",
+      "3/4",
+      "1"
+    ],
+    "answer": 0,
+    "hint": "The wave count identifies the initial quantum number. The new wavelength need not be the old one.",
+    "steps": [
+      "A stationary Bohr orbit fits n wavelengths, so the initial orbit has n = 3. For a fixed nucleus the circumference is proportional to n².",
+      "The radius ratio 16/9 gives nnew/nold = 4/3, so the final orbit accommodates four wavelengths.",
+      "New λ divided by old λ is (new circumference/4)/(old circumference/3) = (16/9)(3/4) = 4/3."
+    ],
+    "miss": [
+      "",
+      "16/9 compares circumferences and assumes the wave count stays at three.",
+      "3/4 reverses the requested new-to-old ratio. The slower electron in the wider orbit has a longer wavelength.",
+      "The electron’s momentum changes with its orbit. Its de Broglie wavelength changes too."
+    ],
+    "transfer": "Keep circumference and the number of complete wavelengths as separate quantities.",
+    "source": "AT",
+    "section": "12.6 · Matter waves and Bohr’s quantisation condition",
+    "page": 12
+  },
+  {
+    "id": "AT11",
+    "chapter": "AT",
+    "level": "JEE Main",
+    "topic": "Energy away from a turning point",
+    "stem": "An alpha particle starts far from a fixed nucleus at speed v and turns back at radius d in a head-on Coulomb encounter. During the outward trip, at what radius is its speed 3v/5?",
+    "options": [
+      "25d/9",
+      "16d/25",
+      "25d/16",
+      "5d/3"
+    ],
+    "answer": 2,
+    "hint": "The kinetic-energy fraction is the square of the speed fraction. Find the remaining fraction stored as potential energy.",
+    "steps": [
+      "Let the incident kinetic energy be K₀. At d the speed is zero, so the potential energy there equals K₀. At any radius r the potential energy is K₀d/r.",
+      "At speed 3v/5 the kinetic energy is 9K₀/25. The potential energy is therefore 16K₀/25.",
+      "Set d/r = 16/25. This gives r = 25d/16, outside the turning point as required."
+    ],
+    "miss": [
+      "9/25 belongs to the kinetic-energy fraction, while d/r gives the potential-energy fraction.",
+      "16d/25 lies inside the turning point and cannot be visited on this trajectory.",
+      "",
+      "5d/3 comes from using a speed ratio directly in a Coulomb energy relation."
+    ],
+    "transfer": "Set your energy zero far away. At intermediate distances compare U(r) with its turning-point value.",
+    "source": "AT",
+    "section": "12.2 · Alpha-particle scattering and Rutherford’s nuclear model",
+    "page": 2
+  },
+  {
+    "id": "AT12",
+    "chapter": "AT",
+    "level": "JEE Main",
+    "topic": "Inferring a hydrogen series",
+    "stem": "In one hydrogen emission series, the longest wavelength is 16/7 times its limiting (shortest) wavelength. What fraction of the limiting frequency belongs to the second-longest wavelength?",
+    "options": [
+      "7/16",
+      "16/25",
+      "9/25",
+      "25/16"
+    ],
+    "answer": 1,
+    "hint": "For final level m, the first line starts at m + 1, the second at m + 2, and the limit at infinity.",
+    "steps": [
+      "The limiting photon energy is 13.6/m² eV. For the first line, λfirst/λlimit = 1/[1 − m²/(m + 1)²] = (m + 1)²/(2m + 1).",
+      "Equating this to 16/7 gives the positive integer m = 3. The second-longest line is then 5 → 3.",
+      "Its frequency fraction is (1/9 − 1/25)/(1/9) = 1 − 9/25 = 16/25."
+    ],
+    "miss": [
+      "7/16 is the first line’s frequency fraction. The question asks for the next line.",
+      "",
+      "9/25 is the part of the limiting energy gap still missing at n = 5. Subtract it from one.",
+      "25/16 would put a line above its own limiting frequency. Invert the wavelength ratio for frequency."
+    ],
+    "transfer": "Index the first two lines by their starting levels before using a series-limit formula.",
+    "source": "AT",
+    "section": "12.5 · Line spectra of hydrogen",
+    "page": 11
+  },
+  {
+    "id": "NU01",
+    "chapter": "NU",
+    "level": "NEET",
+    "topic": "Isotope abundance and neutron counts",
+    "stem": "A sample contains only neon-20 and neon-22. Approximate the mass of each atom by its mass number in u. The mean atomic mass is 20.5 u and neon has 10 protons. What fraction of all the neutrons in the sample belong to neon-22?",
+    "options": [
+      "1/4",
+      "3/4",
+      "2/7",
+      "4/7"
+    ],
+    "answer": 2,
+    "hint": "A fraction of atoms becomes a fraction of neutrons only after you weight each isotope by its neutron count.",
+    "steps": [
+      "Let f be the fraction of atoms that are neon-22. The mean is 20(1 − f) + 22f = 20.5, giving f = 1/4.",
+      "Picture a group of four atoms with these abundances. The three neon-20 atoms supply 3 × 10 = 30 neutrons. One neon-22 atom supplies 12 neutrons.",
+      "The required fraction is 12/(30 + 12) = 2/7. The heavier isotope contributes a little more than one quarter of the neutrons."
+    ],
+    "miss": [
+      "1/4 is the fraction of atoms that are neon-22. Each of these carries more neutrons.",
+      "3/4 is the fraction of atoms that are neon-20. The question follows neutrons in neon-22.",
+      "",
+      "4/7 would assign more than half the sample’s neutrons to one atom in four. Count the individual neutrons."
+    ],
+    "transfer": "When a question changes from counting particles to counting their contents, choose a small representative batch.",
+    "source": "NU",
+    "section": "13.2 · Atomic masses and composition of the nucleus",
+    "page": 1
+  },
+  {
+    "id": "NU02",
+    "chapter": "NU",
+    "level": "NEET",
+    "topic": "Reading a nuclide chart",
+    "stem": "In this small region of a nuclide chart, which marked pair has equal neutron counts? Within that pair, which nucleus has the larger radius according to R = R₀ × ∛A?",
+    "options": [
+      "P and Q, with Q larger",
+      "Q and R, with R larger",
+      "P and R, with R larger",
+      "Q and R, with Q larger"
+    ],
+    "answer": 1,
+    "hint": "Check which quantity stays fixed along a horizontal line. Then use A = N + Z.",
+    "steps": [
+      "The vertical axis gives N, the neutron count. Q and R are in the same horizontal row at N = 8.",
+      "Q has Z = 6 and R has Z = 8, giving A = 14 for Q and A = 16 for R.",
+      "Since radius increases with ∛A, R is larger even though the two nuclei have equal neutron counts."
+    ],
+    "miss": [
+      "P and Q have the same Z coordinate. Their neutron counts lie on different rows.",
+      "",
+      "P and R have different values on both axes. The neutron count is read vertically.",
+      "R has two extra protons at the same neutron count. Its mass number is larger."
+    ],
+    "transfer": "Label the fixed axis first, then use the other axis to compare mass numbers.",
+    "source": "NU",
+    "section": "13.2 · Atomic masses and composition of the nucleus and 13.3 · Size of the nucleus",
+    "visual": {
+      "plain": "<text x=\"20\" y=\"20\" text-anchor=\"start\" fill=\"#253b4c\" font-size=\"15\" font-family=\"Arial,sans-serif\">Neutrons N</text><line x1=\"84\" y1=\"177\" x2=\"350\" y2=\"177\" stroke=\"#37668b\" stroke-width=\"2\"/><path d=\"M 341,181.5 L 350,177 L 341,172.5\" fill=\"none\" stroke=\"#37668b\" stroke-width=\"2\"/><line x1=\"84\" y1=\"177\" x2=\"84\" y2=\"34\" stroke=\"#37668b\" stroke-width=\"2\"/><path d=\"M 88.5,43 L 84,34 L 79.5,43\" fill=\"none\" stroke=\"#37668b\" stroke-width=\"2\"/><text x=\"321\" y=\"218\" text-anchor=\"middle\" fill=\"#253b4c\" font-size=\"15\" font-family=\"Arial,sans-serif\">Protons Z</text><line x1=\"146\" y1=\"52\" x2=\"146\" y2=\"177\" stroke=\"#afbfbe\" stroke-width=\"1\"/><text x=\"146\" y=\"197\" text-anchor=\"middle\" fill=\"#253b4c\" font-size=\"14\" font-family=\"Arial,sans-serif\">6</text><line x1=\"218\" y1=\"52\" x2=\"218\" y2=\"177\" stroke=\"#afbfbe\" stroke-width=\"1\"/><text x=\"218\" y=\"197\" text-anchor=\"middle\" fill=\"#253b4c\" font-size=\"14\" font-family=\"Arial,sans-serif\">7</text><line x1=\"290\" y1=\"52\" x2=\"290\" y2=\"177\" stroke=\"#afbfbe\" stroke-width=\"1\"/><text x=\"290\" y=\"197\" text-anchor=\"middle\" fill=\"#253b4c\" font-size=\"14\" font-family=\"Arial,sans-serif\">8</text><line x1=\"84\" y1=\"151\" x2=\"315\" y2=\"151\" stroke=\"#afbfbe\" stroke-width=\"1\"/><text x=\"70\" y=\"156\" text-anchor=\"middle\" fill=\"#253b4c\" font-size=\"14\" font-family=\"Arial,sans-serif\">6</text><line x1=\"84\" y1=\"107\" x2=\"315\" y2=\"107\" stroke=\"#afbfbe\" stroke-width=\"1\"/><text x=\"70\" y=\"112\" text-anchor=\"middle\" fill=\"#253b4c\" font-size=\"14\" font-family=\"Arial,sans-serif\">7</text><line x1=\"84\" y1=\"63\" x2=\"315\" y2=\"63\" stroke=\"#afbfbe\" stroke-width=\"1\"/><text x=\"70\" y=\"68\" text-anchor=\"middle\" fill=\"#253b4c\" font-size=\"14\" font-family=\"Arial,sans-serif\">8</text><circle cx=\"146\" cy=\"151\" r=\"5\" stroke=\"#37668b\" stroke-width=\"1\" fill=\"#37668b\"/><text x=\"160\" y=\"143\" text-anchor=\"middle\" fill=\"#253b4c\" font-size=\"15\" font-family=\"Arial,sans-serif\">P</text><circle cx=\"146\" cy=\"63\" r=\"5\" stroke=\"#37668b\" stroke-width=\"1\" fill=\"#37668b\"/><text x=\"160\" y=\"55\" text-anchor=\"middle\" fill=\"#253b4c\" font-size=\"15\" font-family=\"Arial,sans-serif\">Q</text><circle cx=\"290\" cy=\"63\" r=\"5\" stroke=\"#37668b\" stroke-width=\"1\" fill=\"#37668b\"/><text x=\"304\" y=\"55\" text-anchor=\"middle\" fill=\"#253b4c\" font-size=\"15\" font-family=\"Arial,sans-serif\">R</text>",
+      "marked": "<text x=\"20\" y=\"20\" text-anchor=\"start\" fill=\"#253b4c\" font-size=\"15\" font-family=\"Arial,sans-serif\">Neutrons N</text><line x1=\"84\" y1=\"177\" x2=\"350\" y2=\"177\" stroke=\"#37668b\" stroke-width=\"2\"/><path d=\"M 341,181.5 L 350,177 L 341,172.5\" fill=\"none\" stroke=\"#37668b\" stroke-width=\"2\"/><line x1=\"84\" y1=\"177\" x2=\"84\" y2=\"34\" stroke=\"#37668b\" stroke-width=\"2\"/><path d=\"M 88.5,43 L 84,34 L 79.5,43\" fill=\"none\" stroke=\"#37668b\" stroke-width=\"2\"/><text x=\"321\" y=\"218\" text-anchor=\"middle\" fill=\"#253b4c\" font-size=\"15\" font-family=\"Arial,sans-serif\">Protons Z</text><line x1=\"146\" y1=\"52\" x2=\"146\" y2=\"177\" stroke=\"#afbfbe\" stroke-width=\"1\"/><text x=\"146\" y=\"197\" text-anchor=\"middle\" fill=\"#253b4c\" font-size=\"14\" font-family=\"Arial,sans-serif\">6</text><line x1=\"218\" y1=\"52\" x2=\"218\" y2=\"177\" stroke=\"#afbfbe\" stroke-width=\"1\"/><text x=\"218\" y=\"197\" text-anchor=\"middle\" fill=\"#253b4c\" font-size=\"14\" font-family=\"Arial,sans-serif\">7</text><line x1=\"290\" y1=\"52\" x2=\"290\" y2=\"177\" stroke=\"#afbfbe\" stroke-width=\"1\"/><text x=\"290\" y=\"197\" text-anchor=\"middle\" fill=\"#253b4c\" font-size=\"14\" font-family=\"Arial,sans-serif\">8</text><line x1=\"84\" y1=\"151\" x2=\"315\" y2=\"151\" stroke=\"#afbfbe\" stroke-width=\"1\"/><text x=\"70\" y=\"156\" text-anchor=\"middle\" fill=\"#253b4c\" font-size=\"14\" font-family=\"Arial,sans-serif\">6</text><line x1=\"84\" y1=\"107\" x2=\"315\" y2=\"107\" stroke=\"#afbfbe\" stroke-width=\"1\"/><text x=\"70\" y=\"112\" text-anchor=\"middle\" fill=\"#253b4c\" font-size=\"14\" font-family=\"Arial,sans-serif\">7</text><line x1=\"84\" y1=\"63\" x2=\"315\" y2=\"63\" stroke=\"#afbfbe\" stroke-width=\"1\"/><text x=\"70\" y=\"68\" text-anchor=\"middle\" fill=\"#253b4c\" font-size=\"14\" font-family=\"Arial,sans-serif\">8</text><circle cx=\"146\" cy=\"151\" r=\"5\" stroke=\"#37668b\" stroke-width=\"1\" fill=\"#37668b\"/><text x=\"160\" y=\"143\" text-anchor=\"middle\" fill=\"#253b4c\" font-size=\"15\" font-family=\"Arial,sans-serif\">P</text><circle cx=\"146\" cy=\"63\" r=\"5\" stroke=\"#37668b\" stroke-width=\"1\" fill=\"#37668b\"/><text x=\"160\" y=\"55\" text-anchor=\"middle\" fill=\"#253b4c\" font-size=\"15\" font-family=\"Arial,sans-serif\">Q</text><circle cx=\"290\" cy=\"63\" r=\"5\" stroke=\"#37668b\" stroke-width=\"1\" fill=\"#37668b\"/><text x=\"304\" y=\"55\" text-anchor=\"middle\" fill=\"#253b4c\" font-size=\"15\" font-family=\"Arial,sans-serif\">R</text><line x1=\"146\" y1=\"63\" x2=\"290\" y2=\"63\" stroke=\"#aa431e\" stroke-width=\"3\"/><circle cx=\"146\" cy=\"63\" r=\"8\" stroke=\"#aa431e\" stroke-width=\"3\" fill=\"none\"/><circle cx=\"290\" cy=\"63\" r=\"8\" stroke=\"#aa431e\" stroke-width=\"3\" fill=\"none\"/><line x1=\"290\" y1=\"75\" x2=\"290\" y2=\"176\" stroke=\"#aa431e\" stroke-width=\"2\" stroke-dasharray=\"6 4\"/>",
+      "alt": "P is at Z = 6, N = 6. Q is at Z = 6, N = 8. R is at Z = 8, N = 8.",
+      "cue": "The highlighted horizontal segment connects Q and R at the same neutron count. R is farther right, giving it the larger proton count and mass number."
+    },
+    "page": 1
+  },
+  {
+    "id": "NU03",
+    "chapter": "NU",
+    "level": "NEET",
+    "topic": "Charge density across isotopes",
+    "stem": "Treat the nuclei of calcium-40 and calcium-48 as uniformly charged spheres with the same radius constant R₀. Approximate each nuclear mass as A times a common nucleon mass. What are the ratios (charge density of Ca-48 / charge density of Ca-40, mass density of Ca-48 / mass density of Ca-40)?",
+    "options": [
+      "(1, 1)",
+      "(6/5, 1)",
+      "(5/6, 5/6)",
+      "(5/6, 1)"
+    ],
+    "answer": 3,
+    "hint": "The isotopes have the same charge. Work out what R ∝ ∛A implies about the volume.",
+    "steps": [
+      "The volume scales as R³, hence as A. The volume ratio of Ca-48 to Ca-40 is 48/40 = 6/5.",
+      "Both nuclei carry 20 proton charges. Spreading the same charge through a larger volume gives charge-density ratio 40/48 = 5/6.",
+      "The mass increases by exactly the volume factor in this model. The mass-density ratio is 1."
+    ],
+    "miss": [
+      "The mass-density ratio is right, but an unchanged charge occupies a larger volume.",
+      "6/5 is the volume ratio. For the same total charge, density uses the inverse ratio.",
+      "5/6 applies to charge density. Nuclear mass increases with A and compensates for the larger volume.",
+      ""
+    ],
+    "transfer": "Before cancelling volume in a density ratio, check whether its numerator tracks Z or A.",
+    "source": "NU",
+    "section": "13.3 · Size of the nucleus",
+    "page": 4
+  },
+  {
+    "id": "NU04",
+    "chapter": "NU",
+    "level": "NEET",
+    "topic": "Using neutral atomic masses",
+    "stem": "For helium-4, take neutral atomic masses m(¹H) = 1.007825 u and m(⁴He) = 4.002603 u, neutron mass 1.008665 u, and 1 u c² = 931.5 MeV. Ignoring electronic binding energies, what is the approximate nuclear binding energy per nucleon?",
+    "options": [
+      "7.07 MeV",
+      "28.3 MeV",
+      "6.82 MeV",
+      "7.68 MeV"
+    ],
+    "answer": 0,
+    "hint": "Match the two electrons in the neutral helium mass by using two neutral hydrogen masses on the other side.",
+    "steps": [
+      "The constituent mass with matching electrons is 2(1.007825) + 2(1.008665) = 4.032980 u.",
+      "Subtract the neutral helium mass. The defect is 0.030377 u, giving total binding ≈ 0.030377 × 931.5 = 28.30 MeV.",
+      "There are four nucleons, so the binding per nucleon is 28.30/4 ≈ 7.07 MeV."
+    ],
+    "miss": [
+      "",
+      "28.3 MeV is the binding of the entire nucleus. Divide it among the four nucleons.",
+      "A result near 6.82 MeV subtracts two electron masses a second time. The atomic-mass comparison already cancels them.",
+      "7.68 MeV is what one gets by treating 4.002603 u as exactly 4 u. That rounding changes the small mass defect appreciably."
+    ],
+    "transfer": "In a subtraction of nearly equal masses, keep all supplied digits until the mass defect is known.",
+    "source": "NU",
+    "section": "13.4.2 · Nuclear binding energy",
+    "page": 5
+  },
+  {
+    "id": "NU05",
+    "chapter": "NU",
+    "level": "NEET",
+    "topic": "Energy from a binding-energy graph",
+    "stem": "In the stellar triple-alpha process, three helium-4 nuclei form one carbon-12 nucleus. Using the graph’s rounded readings for these nuclei, what total energy is released per carbon nucleus formed?",
+    "options": [
+      "0.6 MeV",
+      "2.4 MeV",
+      "7.2 MeV",
+      "92.4 MeV"
+    ],
+    "answer": 2,
+    "hint": "The height of a point is binding per nucleon. Count how many nucleons participate before comparing totals.",
+    "steps": [
+      "The initial 12 nucleons have binding 3 × 4 × 7.1 = 85.2 MeV.",
+      "For carbon-12 the graph gives 7.7 MeV per nucleon, giving final binding 12 × 7.7 = 92.4 MeV.",
+      "The greater final binding lowers the rest energy by 92.4 − 85.2 = 7.2 MeV. This is the energy available to release with the rounded readings."
+    ],
+    "miss": [
+      "0.6 MeV is the gain for one nucleon. The product contains twelve.",
+      "2.4 MeV uses four nucleons. There are three helium nuclei in the initial state.",
+      "",
+      "92.4 MeV is the final total binding. Subtract the binding already present in the helium nuclei."
+    ],
+    "transfer": "On a binding-per-nucleon graph, convert each point to total binding before balancing a reaction.",
+    "source": "NU",
+    "section": "13.4.2 · Nuclear binding energy",
+    "visual": {
+      "plain": "<text x=\"18\" y=\"22\" text-anchor=\"start\" fill=\"#253b4c\" font-size=\"15\" font-family=\"Arial,sans-serif\">Binding energy per nucleon (MeV)</text><line x1=\"96\" y1=\"179\" x2=\"361\" y2=\"179\" stroke=\"#37668b\" stroke-width=\"2\"/><path d=\"M 352,183.5 L 361,179 L 352,174.5\" fill=\"none\" stroke=\"#37668b\" stroke-width=\"2\"/><line x1=\"96\" y1=\"179\" x2=\"96\" y2=\"40\" stroke=\"#37668b\" stroke-width=\"2\"/><path d=\"M 100.5,49 L 96,40 L 91.5,49\" fill=\"none\" stroke=\"#37668b\" stroke-width=\"2\"/><text x=\"285\" y=\"220\" text-anchor=\"middle\" fill=\"#253b4c\" font-size=\"15\" font-family=\"Arial,sans-serif\">Mass number A</text><line x1=\"96\" y1=\"143\" x2=\"155\" y2=\"143\" stroke=\"#afbfbe\" stroke-width=\"1\" stroke-dasharray=\"5 4\"/><line x1=\"155\" y1=\"143\" x2=\"155\" y2=\"179\" stroke=\"#afbfbe\" stroke-width=\"1\" stroke-dasharray=\"5 4\"/><circle cx=\"155\" cy=\"143\" r=\"5\" stroke=\"#20564c\" stroke-width=\"1\" fill=\"#20564c\"/><text x=\"155\" y=\"198\" text-anchor=\"middle\" fill=\"#253b4c\" font-size=\"14\" font-family=\"Arial,sans-serif\">4</text><text x=\"84\" y=\"148\" text-anchor=\"end\" fill=\"#253b4c\" font-size=\"14\" font-family=\"Arial,sans-serif\">7.1</text><line x1=\"96\" y1=\"66\" x2=\"300\" y2=\"66\" stroke=\"#afbfbe\" stroke-width=\"1\" stroke-dasharray=\"5 4\"/><line x1=\"300\" y1=\"66\" x2=\"300\" y2=\"179\" stroke=\"#afbfbe\" stroke-width=\"1\" stroke-dasharray=\"5 4\"/><circle cx=\"300\" cy=\"66\" r=\"5\" stroke=\"#20564c\" stroke-width=\"1\" fill=\"#20564c\"/><text x=\"300\" y=\"198\" text-anchor=\"middle\" fill=\"#253b4c\" font-size=\"14\" font-family=\"Arial,sans-serif\">12</text><text x=\"84\" y=\"71\" text-anchor=\"end\" fill=\"#253b4c\" font-size=\"14\" font-family=\"Arial,sans-serif\">7.7</text><path d=\"M90,170 l12,-6 M90,165 l12,-6\" stroke=\"#37668b\" stroke-width=\"1.5\" fill=\"none\"/>",
+      "marked": "<text x=\"18\" y=\"22\" text-anchor=\"start\" fill=\"#253b4c\" font-size=\"15\" font-family=\"Arial,sans-serif\">Binding energy per nucleon (MeV)</text><line x1=\"96\" y1=\"179\" x2=\"361\" y2=\"179\" stroke=\"#37668b\" stroke-width=\"2\"/><path d=\"M 352,183.5 L 361,179 L 352,174.5\" fill=\"none\" stroke=\"#37668b\" stroke-width=\"2\"/><line x1=\"96\" y1=\"179\" x2=\"96\" y2=\"40\" stroke=\"#37668b\" stroke-width=\"2\"/><path d=\"M 100.5,49 L 96,40 L 91.5,49\" fill=\"none\" stroke=\"#37668b\" stroke-width=\"2\"/><text x=\"285\" y=\"220\" text-anchor=\"middle\" fill=\"#253b4c\" font-size=\"15\" font-family=\"Arial,sans-serif\">Mass number A</text><line x1=\"96\" y1=\"143\" x2=\"155\" y2=\"143\" stroke=\"#afbfbe\" stroke-width=\"1\" stroke-dasharray=\"5 4\"/><line x1=\"155\" y1=\"143\" x2=\"155\" y2=\"179\" stroke=\"#afbfbe\" stroke-width=\"1\" stroke-dasharray=\"5 4\"/><circle cx=\"155\" cy=\"143\" r=\"5\" stroke=\"#20564c\" stroke-width=\"1\" fill=\"#20564c\"/><text x=\"155\" y=\"198\" text-anchor=\"middle\" fill=\"#253b4c\" font-size=\"14\" font-family=\"Arial,sans-serif\">4</text><text x=\"84\" y=\"148\" text-anchor=\"end\" fill=\"#253b4c\" font-size=\"14\" font-family=\"Arial,sans-serif\">7.1</text><line x1=\"96\" y1=\"66\" x2=\"300\" y2=\"66\" stroke=\"#afbfbe\" stroke-width=\"1\" stroke-dasharray=\"5 4\"/><line x1=\"300\" y1=\"66\" x2=\"300\" y2=\"179\" stroke=\"#afbfbe\" stroke-width=\"1\" stroke-dasharray=\"5 4\"/><circle cx=\"300\" cy=\"66\" r=\"5\" stroke=\"#20564c\" stroke-width=\"1\" fill=\"#20564c\"/><text x=\"300\" y=\"198\" text-anchor=\"middle\" fill=\"#253b4c\" font-size=\"14\" font-family=\"Arial,sans-serif\">12</text><text x=\"84\" y=\"71\" text-anchor=\"end\" fill=\"#253b4c\" font-size=\"14\" font-family=\"Arial,sans-serif\">7.7</text><path d=\"M90,170 l12,-6 M90,165 l12,-6\" stroke=\"#37668b\" stroke-width=\"1.5\" fill=\"none\"/><line x1=\"155\" y1=\"143\" x2=\"300\" y2=\"143\" stroke=\"#aa431e\" stroke-width=\"1.5\" stroke-dasharray=\"5 4\"/><line x1=\"300\" y1=\"143\" x2=\"300\" y2=\"66\" stroke=\"#aa431e\" stroke-width=\"3\"/><circle cx=\"155\" cy=\"143\" r=\"9\" stroke=\"#aa431e\" stroke-width=\"3\" fill=\"none\"/><circle cx=\"300\" cy=\"66\" r=\"9\" stroke=\"#aa431e\" stroke-width=\"3\" fill=\"none\"/><text x=\"316\" y=\"108\" text-anchor=\"start\" fill=\"#aa431e\" font-size=\"14\" font-family=\"Arial,sans-serif\">0.6</text>",
+      "alt": "Two plotted points give 7.1 MeV per nucleon at A = 4 and 7.7 MeV per nucleon at A = 12.",
+      "cue": "The highlighted rise of 0.6 MeV is labelled per nucleon on the vertical axis. All twelve nucleons contribute to the total increase."
+    },
+    "page": 5
+  },
+  {
+    "id": "NU06",
+    "chapter": "NU",
+    "level": "NEET",
+    "topic": "Excitation and separation energy",
+    "stem": "A ground-state nucleus requires 62 MeV to separate completely into its free protons and neutrons at rest. The same nucleus is in a bound excited state 3 MeV above its ground state. Compared with the ground state, how has its rest mass changed, and how much energy would now completely separate it?",
+    "options": [
+      "It increases by 3 MeV/c², and 65 MeV is needed.",
+      "It increases by 3 MeV/c², and 59 MeV is needed.",
+      "It decreases by 3 MeV/c², and 59 MeV is needed.",
+      "It is the same, and 62 MeV is needed."
+    ],
+    "answer": 1,
+    "hint": "Both routes end at the same free-nucleon energy. Mark the excited state above the ground state on an energy ladder.",
+    "steps": [
+      "Excitation adds 3 MeV of internal energy, raising the rest mass by 3 MeV/c².",
+      "The final separated nucleons have the same numbers of protons and neutrons. Their total rest energy is 62 MeV above the ground state.",
+      "Starting 3 MeV higher leaves 62 − 3 = 59 MeV to reach that endpoint."
+    ],
+    "miss": [
+      "65 MeV moves the endpoint. The separated particles are the same for either initial state.",
+      "",
+      "The 59 MeV gap is correct, but adding internal energy increases the rest mass.",
+      "Fixed proton and neutron counts do not fix the rest mass when the internal energy changes."
+    ],
+    "transfer": "Draw the initial and final levels on one energy scale before choosing the sign of an excitation correction.",
+    "source": "NU",
+    "section": "13.4.1 · Mass–energy equivalence and 13.4.2 · Nuclear binding energy",
+    "page": 5
+  },
+  {
+    "id": "NU07",
+    "chapter": "NU",
+    "level": "JEE Main",
+    "topic": "Neutron separation from average binding",
+    "stem": "Two neighbouring isotopes of the same element have mass numbers 50 and 51. Their binding energies per nucleon are 8.50 and 8.48 MeV respectively. What minimum energy is needed to remove the last neutron from the ground state of the heavier isotope, leaving the lighter nucleus in its ground state?",
+    "options": [
+      "0.02 MeV",
+      "8.48 MeV",
+      "1.02 MeV",
+      "7.48 MeV"
+    ],
+    "answer": 3,
+    "hint": "A removed free neutron has zero nuclear binding. Compare the two nuclei’s total binding energies.",
+    "steps": [
+      "The 51-nucleon nucleus has total binding 51 × 8.48 = 432.48 MeV.",
+      "The remaining nucleus retains 50 × 8.50 = 425.00 MeV of binding. The separated neutron has none.",
+      "Removing the neutron requires the difference in total binding energy, 432.48 − 425.00 = 7.48 MeV. Even though the average falls on adding the neutron, the total binding increases."
+    ],
+    "miss": [
+      "0.02 MeV compares two averages while the number of nucleons also changes.",
+      "8.48 MeV is an average over 51 nucleons. The energy for removing one specified neutron is a difference of totals.",
+      "1.02 MeV multiplies the change of averages by 51 and leaves out the extra bound neutron.",
+      ""
+    ],
+    "transfer": "A separation energy measures a difference between neighbouring nuclei. Multiply each average by its own mass number.",
+    "source": "NU",
+    "section": "13.4.2 · Nuclear binding energy",
+    "page": 5
+  },
+  {
+    "id": "NU08",
+    "chapter": "NU",
+    "level": "JEE Main",
+    "topic": "Energy balance using atomic masses",
+    "stem": "Consider the mass balance for ¹²C + ¹⁴C → ¹³C + ¹³C. The respective neutral atomic masses of carbon-12, carbon-13 and carbon-14 are 12.000000 u, 13.003355 u and 14.003242 u. Using 1 u c² = 931.5 MeV and neglecting electronic binding differences, which statement is correct?",
+    "options": [
+      "The final rest energy exceeds the initial rest energy by about 3.23 MeV.",
+      "The final rest energy is lower by about 3.23 MeV.",
+      "There is no rest-energy change because mass number is conserved.",
+      "The final rest energy exceeds the initial rest energy by about 0.105 MeV."
+    ],
+    "answer": 0,
+    "hint": "Write the sum of both masses on each side. The number of electrons is the same on the two sides.",
+    "steps": [
+      "The reactants have a combined atomic mass of 26.003242 u. Two carbon-13 atoms have a total of 26.006710 u.",
+      "The final mass exceeds the initial mass by 0.003468 u. Each side includes twelve electrons in total, so their rest masses cancel.",
+      "The increase in rest energy is 0.003468 × 931.5 ≈ 3.23 MeV. This amount must come from other energy in the system."
+    ],
+    "miss": [
+      "",
+      "The magnitude is right, but weighing the two sides shows that the products are heavier.",
+      "Mass number counts nucleons. Different arrangements of those nucleons have different binding energies.",
+      "0.105 MeV comes from comparing the fractional mass excess of one carbon-13 atom with carbon-14. The products contain two carbon-13 atoms."
+    ],
+    "transfer": "Balance nucleons and charge, then calculate masses separately. Equal mass number across a reaction need not give equal rest mass.",
+    "source": "NU",
+    "section": "13.4.1 · Mass–energy equivalence",
+    "page": 5
+  },
+  {
+    "id": "NU09",
+    "chapter": "NU",
+    "level": "JEE Main",
+    "topic": "Inferring density from a radius graph",
+    "stem": "The graph models spherical nuclei by a straight line through the origin. Take nuclear mass as A × 1.66 × 10⁻²⁷ kg, and 1 fm = 10⁻¹⁵ m. Which estimate of nuclear mass density follows from this graph?",
+    "options": [
+      "2.9 × 10¹⁶ kg/m³",
+      "9.6 × 10¹⁷ kg/m³",
+      "2.3 × 10¹⁷ kg/m³",
+      "1.9 × 10¹⁸ kg/m³"
+    ],
+    "answer": 2,
+    "hint": "Read the horizontal axis carefully. Its slope with the radius gives the constant in R = R₀ × ∛A.",
+    "steps": [
+      "The marked point has ∛A = 2 and R = 2.4 fm. The slope is R₀ = 1.2 fm = 1.2 × 10⁻¹⁵ m.",
+      "With M ≈ A mₙ and volume 4πR³/3, the factor A cancels. Density is mₙ/[(4π/3)R₀³].",
+      "Insert 1.66 × 10⁻²⁷ kg and R₀ = 1.2 × 10⁻¹⁵ m to obtain approximately 2.3 × 10¹⁷ kg/m³."
+    ],
+    "miss": [
+      "2.9 × 10¹⁶ uses the whole 2.4 fm radius as R₀. Divide by its horizontal coordinate, 2.",
+      "9.6 × 10¹⁷ uses R₀³ alone as the volume. Include the sphere factor 4π/3.",
+      "",
+      "1.9 × 10¹⁸ is about eight times too large. Using half the slope as a radius constant shrinks the model volume eightfold."
+    ],
+    "transfer": "Read the units of the slope. A nuclear radius given on the vertical axis already measures centre to surface.",
+    "source": "NU",
+    "section": "13.3 · Size of the nucleus",
+    "visual": {
+      "plain": "<text x=\"18\" y=\"23\" text-anchor=\"start\" fill=\"#253b4c\" font-size=\"15\" font-family=\"Arial,sans-serif\">Nuclear radius R (fm)</text><line x1=\"76\" y1=\"178\" x2=\"360\" y2=\"178\" stroke=\"#37668b\" stroke-width=\"2\"/><path d=\"M 351,182.5 L 360,178 L 351,173.5\" fill=\"none\" stroke=\"#37668b\" stroke-width=\"2\"/><line x1=\"76\" y1=\"178\" x2=\"76\" y2=\"33\" stroke=\"#37668b\" stroke-width=\"2\"/><path d=\"M 80.5,42 L 76,33 L 71.5,42\" fill=\"none\" stroke=\"#37668b\" stroke-width=\"2\"/><line x1=\"76\" y1=\"178\" x2=\"313\" y2=\"47\" stroke=\"#20564c\" stroke-width=\"2\"/><text x=\"303\" y=\"219\" text-anchor=\"middle\" fill=\"#253b4c\" font-size=\"15\" font-family=\"Arial,sans-serif\">Cube root of A</text><text x=\"63\" y=\"193\" text-anchor=\"middle\" fill=\"#253b4c\" font-size=\"14\" font-family=\"Arial,sans-serif\">0</text><line x1=\"76\" y1=\"115\" x2=\"190\" y2=\"115\" stroke=\"#afbfbe\" stroke-width=\"1\" stroke-dasharray=\"5 4\"/><line x1=\"190\" y1=\"115\" x2=\"190\" y2=\"178\" stroke=\"#afbfbe\" stroke-width=\"1\" stroke-dasharray=\"5 4\"/><circle cx=\"190\" cy=\"115\" r=\"5\" stroke=\"#37668b\" stroke-width=\"1\" fill=\"#37668b\"/><text x=\"190\" y=\"198\" text-anchor=\"middle\" fill=\"#253b4c\" font-size=\"14\" font-family=\"Arial,sans-serif\">2</text><text x=\"65\" y=\"120\" text-anchor=\"end\" fill=\"#253b4c\" font-size=\"14\" font-family=\"Arial,sans-serif\">2.4</text><line x1=\"76\" y1=\"52\" x2=\"304\" y2=\"52\" stroke=\"#afbfbe\" stroke-width=\"1\" stroke-dasharray=\"5 4\"/><line x1=\"304\" y1=\"52\" x2=\"304\" y2=\"178\" stroke=\"#afbfbe\" stroke-width=\"1\" stroke-dasharray=\"5 4\"/><circle cx=\"304\" cy=\"52\" r=\"5\" stroke=\"#37668b\" stroke-width=\"1\" fill=\"#37668b\"/><text x=\"304\" y=\"198\" text-anchor=\"middle\" fill=\"#253b4c\" font-size=\"14\" font-family=\"Arial,sans-serif\">4</text><text x=\"65\" y=\"57\" text-anchor=\"end\" fill=\"#253b4c\" font-size=\"14\" font-family=\"Arial,sans-serif\">4.8</text>",
+      "marked": "<text x=\"18\" y=\"23\" text-anchor=\"start\" fill=\"#253b4c\" font-size=\"15\" font-family=\"Arial,sans-serif\">Nuclear radius R (fm)</text><line x1=\"76\" y1=\"178\" x2=\"360\" y2=\"178\" stroke=\"#37668b\" stroke-width=\"2\"/><path d=\"M 351,182.5 L 360,178 L 351,173.5\" fill=\"none\" stroke=\"#37668b\" stroke-width=\"2\"/><line x1=\"76\" y1=\"178\" x2=\"76\" y2=\"33\" stroke=\"#37668b\" stroke-width=\"2\"/><path d=\"M 80.5,42 L 76,33 L 71.5,42\" fill=\"none\" stroke=\"#37668b\" stroke-width=\"2\"/><line x1=\"76\" y1=\"178\" x2=\"313\" y2=\"47\" stroke=\"#20564c\" stroke-width=\"2\"/><text x=\"303\" y=\"219\" text-anchor=\"middle\" fill=\"#253b4c\" font-size=\"15\" font-family=\"Arial,sans-serif\">Cube root of A</text><text x=\"63\" y=\"193\" text-anchor=\"middle\" fill=\"#253b4c\" font-size=\"14\" font-family=\"Arial,sans-serif\">0</text><line x1=\"76\" y1=\"115\" x2=\"190\" y2=\"115\" stroke=\"#afbfbe\" stroke-width=\"1\" stroke-dasharray=\"5 4\"/><line x1=\"190\" y1=\"115\" x2=\"190\" y2=\"178\" stroke=\"#afbfbe\" stroke-width=\"1\" stroke-dasharray=\"5 4\"/><circle cx=\"190\" cy=\"115\" r=\"5\" stroke=\"#37668b\" stroke-width=\"1\" fill=\"#37668b\"/><text x=\"190\" y=\"198\" text-anchor=\"middle\" fill=\"#253b4c\" font-size=\"14\" font-family=\"Arial,sans-serif\">2</text><text x=\"65\" y=\"120\" text-anchor=\"end\" fill=\"#253b4c\" font-size=\"14\" font-family=\"Arial,sans-serif\">2.4</text><line x1=\"76\" y1=\"52\" x2=\"304\" y2=\"52\" stroke=\"#afbfbe\" stroke-width=\"1\" stroke-dasharray=\"5 4\"/><line x1=\"304\" y1=\"52\" x2=\"304\" y2=\"178\" stroke=\"#afbfbe\" stroke-width=\"1\" stroke-dasharray=\"5 4\"/><circle cx=\"304\" cy=\"52\" r=\"5\" stroke=\"#37668b\" stroke-width=\"1\" fill=\"#37668b\"/><text x=\"304\" y=\"198\" text-anchor=\"middle\" fill=\"#253b4c\" font-size=\"14\" font-family=\"Arial,sans-serif\">4</text><text x=\"65\" y=\"57\" text-anchor=\"end\" fill=\"#253b4c\" font-size=\"14\" font-family=\"Arial,sans-serif\">4.8</text><line x1=\"80\" y1=\"176\" x2=\"190\" y2=\"176\" stroke=\"#aa431e\" stroke-width=\"3\"/><path d=\"M 181,180.5 L 190,176 L 181,171.5\" fill=\"none\" stroke=\"#aa431e\" stroke-width=\"3\"/><line x1=\"190\" y1=\"172\" x2=\"190\" y2=\"116\" stroke=\"#aa431e\" stroke-width=\"3\"/><path d=\"M 194.5,125 L 190,116 L 185.5,125\" fill=\"none\" stroke=\"#aa431e\" stroke-width=\"3\"/><circle cx=\"190\" cy=\"115\" r=\"9\" stroke=\"#aa431e\" stroke-width=\"3\" fill=\"none\"/>",
+      "alt": "Radius in femtometres is plotted against the cube root of A. The line goes through the origin, (2, 2.4 fm) and (4, 4.8 fm).",
+      "cue": "The highlighted run of 2 and rise of 2.4 fm give a slope of 1.2 fm. Cubing this radius constant supplies the volume factor per nucleon."
+    },
+    "page": 4
+  },
+  {
+    "id": "NU10",
+    "chapter": "NU",
+    "level": "JEE Main",
+    "topic": "Stellar luminosity and mass conversion",
+    "stem": "A model star radiates 3.6 × 10²⁶ J each second. Assume this all comes from fusion that releases 0.70% of the reacting material’s initial rest energy, with all released energy emerging as radiation. At what rate is material participating in fusion? Take c = 3.0 × 10⁸ m/s.",
+    "options": [
+      "4.0 × 10⁹ kg/s",
+      "2.8 × 10⁷ kg/s",
+      "5.7 × 10⁹ kg/s",
+      "5.7 × 10¹¹ kg/s"
+    ],
+    "answer": 3,
+    "hint": "Separate the mass equivalent carried by the light from the total mass of material reacting in that second.",
+    "steps": [
+      "The emitted energy each second has mass equivalent L/c² = (3.6 × 10²⁶)/(9.0 × 10¹⁶) = 4.0 × 10⁹ kg/s.",
+      "That mass loss is 0.0070 times the rate at which material participates. For each kilogram participating, only 0.0070 kg is converted to radiated energy.",
+      "Divide by 0.0070 to find a reacting mass rate of about 5.7 × 10¹¹ kg/s."
+    ],
+    "miss": [
+      "4.0 × 10⁹ kg/s is the mass converted to light each second. The question asks for the larger mass participating.",
+      "2.8 × 10⁷ multiplies by the fraction a second time. Recover the starting mass by dividing by the fraction.",
+      "5.7 × 10⁹ uses 0.70 as the fraction. Writing 0.70% as a decimal gives 0.0070.",
+      ""
+    ],
+    "transfer": "Give the two mass rates different names before using a percentage efficiency.",
+    "source": "NU",
+    "section": "13.4.1 · Mass–energy equivalence and 13.7.2 · Nuclear fusion in stars",
+    "page": 5
+  },
+  {
+    "id": "NU11",
+    "chapter": "NU",
+    "level": "JEE Main",
+    "topic": "Unequal fragments and mean binding",
+    "stem": "In a model fission event, a nucleus of mass number 200 and binding energy 7.90 MeV per nucleon divides into fragments of mass numbers 80 and 120. Their binding energies are 8.60 and 8.40 MeV per nucleon respectively. No nucleons are left free. What energy does this change in binding release?",
+    "options": [
+      "116 MeV",
+      "120 MeV",
+      "0.60 MeV",
+      "1,696 MeV"
+    ],
+    "answer": 0,
+    "hint": "Each fragment contributes a different number of nucleons to the final total.",
+    "steps": [
+      "The initial total binding is 200 × 7.90 = 1,580 MeV.",
+      "The lighter fragment contributes 80 × 8.60 = 688 MeV and the heavier fragment contributes 120 × 8.40 = 1,008 MeV.",
+      "The final binding totals 1,696 MeV. Its increase of 1,696 − 1,580 = 116 MeV is available as released energy."
+    ],
+    "miss": [
+      "",
+      "120 MeV weights the two fragment averages equally. Their mass numbers are different.",
+      "0.60 MeV is the difference between an unweighted mean and the initial binding per nucleon. The question asks for a total.",
+      "1,696 MeV is all the final binding, including the amount already present in the parent."
+    ],
+    "transfer": "Add A × (binding per nucleon) for each product. A simple mean works only for equal fragment sizes.",
+    "source": "NU",
+    "section": "13.4.2 · Nuclear binding energy and 13.7.1 · Fission",
+    "page": 5
+  },
+  {
+    "id": "NU12",
+    "chapter": "NU",
+    "level": "JEE Main",
+    "topic": "Equal masses of different elements",
+    "stem": "Two 1.00 g samples consist respectively of a single isotope X (A = 16, binding 8.0 MeV per nucleon) and a single isotope Y (A = 40, binding 8.5 MeV per nucleon). Approximate molar masses by A g/mol. What is the ratio of the total energy needed to separate every nucleus into its free nucleons, EY/EX?",
+    "options": [
+      "85/32",
+      "17/16",
+      "16/17",
+      "2/5"
+    ],
+    "answer": 1,
+    "hint": "How does the number of nuclei per gram change when each nucleus contains more nucleons?",
+    "steps": [
+      "In a 1 g sample the number of nuclei is approximately Nₐ/A, where Nₐ is the Avogadro constant.",
+      "Each nucleus contains A nucleons, so each 1 g sample contains approximately Nₐ nucleons. Their different mass numbers cancel in the total.",
+      "The energy ratio then equals the ratio of the per-nucleon bindings, 8.5/8.0 = 17/16."
+    ],
+    "miss": [
+      "85/32 is the ratio for one nucleus of each isotope. Equal sample masses contain different numbers of nuclei.",
+      "",
+      "16/17 gives EX/EY. Y has the greater average binding at the same total nucleon count.",
+      "2/5 counts nuclei per gram but omits the different binding per nucleus."
+    ],
+    "transfer": "Always distinguish one nucleus, one mole and one gram before comparing total binding energies.",
+    "source": "NU",
+    "section": "13.4.2 · Nuclear binding energy",
+    "page": 5
+  },
+  {
+    "id": "SC01",
+    "chapter": "SC",
+    "level": "NEET",
+    "topic": "Equilibrium carriers",
+    "stem": "Two silicon samples are at the same temperature. In sample P, the equilibrium electron-to-hole density ratio is 100. In sample Q, it is 10,000. If the hole density in P is h, what is the hole density in Q?",
+    "options": [
+      "h/100",
+      "h/10",
+      "10h",
+      "100h"
+    ],
+    "answer": 1,
+    "hint": "Use the fact that both samples have the same intrinsic carrier density. Write n in terms of p before comparing them.",
+    "steps": [
+      "At equilibrium, np = nᵢ². The material and temperature fix nᵢ, so the product is the same in both samples.",
+      "If n/p = k, then n = kp. Substitution gives kp² = nᵢ², so p varies as 1/√k.",
+      "The ratio n/p increases by 10,000/100 = 100. The hole density therefore falls by √100 = 10, giving h/10."
+    ],
+    "miss": [
+      "Dividing by 100 treats the electron density as fixed. Both carrier densities change.",
+      "",
+      "Increasing the electron-to-hole ratio at fixed np reduces the hole density.",
+      "The ratio changes by 100, but the hole density varies with the inverse square root of that ratio."
+    ],
+    "transfer": "When you know both the product and the ratio of two densities, solve for a density before comparing samples.",
+    "source": "SC",
+    "section": "14.4 Extrinsic Semiconductor",
+    "page": 7
+  },
+  {
+    "id": "SC02",
+    "chapter": "SC",
+    "level": "NEET",
+    "topic": "Junction field and charge",
+    "stem": "A p-n junction starts at equilibrium. A battery then pulls the n side to a higher potential than the p side. Before breakdown, which change occurs, and which fixed charge is exposed farther into the n side?",
+    "options": [
+      "The depletion layer narrows and exposes positive donors.",
+      "The depletion layer widens and exposes negative acceptors.",
+      "The depletion layer narrows and exposes negative acceptors.",
+      "The depletion layer widens and exposes positive donors."
+    ],
+    "answer": 3,
+    "hint": "Locate the higher-potential terminal and ask where the majority electrons on the n side move.",
+    "steps": [
+      "A positive terminal on n and a negative terminal on p reverse-bias the junction. The applied field reinforces the built-in field.",
+      "Electrons on the n side move towards the positive contact, away from the junction. The edge of the depleted region moves farther into n.",
+      "A donor that has given up its electron remains a fixed positive ion. A wider layer therefore exposes additional positive donors on the n side."
+    ],
+    "miss": [
+      "You identified the donors correctly. Reverse bias withdraws majority carriers and widens the layer.",
+      "Acceptor ions belong to the p side. The exposed fixed ions on the n side are donors.",
+      "This combines the forward-bias width change with the ionic charge from the p side.",
+      ""
+    ],
+    "transfer": "On a junction sketch, label the battery polarity, draw arrows for the mobile carriers, then mark the charge on the ions left behind.",
+    "source": "SC",
+    "section": "14.5 p-n Junction and 14.6.2 Reverse Bias",
+    "page": 11
+  },
+  {
+    "id": "SC03",
+    "chapter": "SC",
+    "level": "NEET",
+    "topic": "Two sources at one node",
+    "stem": "Use the circuit in the drawing. The two diodes have constant forward drops of 0.7 V for Si and 0.3 V for Ge. Which diode supplies the load, and what is the load current? The voltage labels are relative to ground.",
+    "options": [
+      "Ge alone, 3.9 mA",
+      "Si alone, 3.8 mA",
+      "Both diodes, 7.7 mA",
+      "Ge alone, 4.2 mA"
+    ],
+    "answer": 0,
+    "hint": "Try letting each diode feed the node on its own. Then check whether the other diode could turn on at that node voltage.",
+    "steps": [
+      "The Si branch could hold the node at 4.5 − 0.7 = 3.8 V. The Ge branch could hold it at 4.2 − 0.3 = 3.9 V.",
+      "At 3.9 V the Si diode has only 4.5 − 3.9 = 0.6 V forward, below its modelled turn-on drop. The Ge branch alone is consistent.",
+      "The 1.0 kΩ resistor has 3.9 V across it, so the current through the load is 3.9 V / 1.0 kΩ = 3.9 mA."
+    ],
+    "miss": [
+      "",
+      "The Si supply is higher, but its larger forward drop leaves its candidate node voltage lower.",
+      "The branches share one node, so their proposed node voltages cannot be added. At 3.9 V Si is off.",
+      "The Ge branch feeds the load through its diode. Subtract the 0.3 V drop before using Ohm’s law."
+    ],
+    "transfer": "For diodes feeding a common node, compare the supply voltages after allowing for each diode’s forward drop.",
+    "source": "SC",
+    "section": "14.6.1 p-n Junction Diode under Forward Bias",
+    "visual": {
+      "plain": "<text x=\"82\" y=\"59\" font-family=\"Segoe UI, Arial, sans-serif\" font-size=\"15\" text-anchor=\"end\" fill=\"#214b5a\">+4.5 V</text><text x=\"82\" y=\"134\" font-family=\"Segoe UI, Arial, sans-serif\" font-size=\"15\" text-anchor=\"end\" fill=\"#214b5a\">+4.2 V</text><circle cx=\"92\" cy=\"54\" r=\"3\" fill=\"#214b5a\"/><circle cx=\"92\" cy=\"129\" r=\"3\" fill=\"#214b5a\"/><path d=\"M92 54 H145\" stroke=\"#214b5a\" stroke-width=\"2.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" /><path d=\"M145 42 V66 L162 54 Z\" stroke=\"#214b5a\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"#e8f1ee\" /><path d=\"M165 41 V67 M165 54 H257\" stroke=\"#214b5a\" stroke-width=\"2.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" /><path d=\"M92 129 H145\" stroke=\"#214b5a\" stroke-width=\"2.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" /><path d=\"M145 117 V141 L162 129 Z\" stroke=\"#214b5a\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"#e8f1ee\" /><path d=\"M165 116 V142 M165 129 H257\" stroke=\"#214b5a\" stroke-width=\"2.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" /><text x=\"153\" y=\"28\" font-family=\"Segoe UI, Arial, sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#214b5a\">Si</text><text x=\"153\" y=\"106\" font-family=\"Segoe UI, Arial, sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#214b5a\">Ge</text><path d=\"M257 54 V129 M257 90 H350 V107\" stroke=\"#214b5a\" stroke-width=\"2.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" /><circle cx=\"257\" cy=\"90\" r=\"3\" fill=\"#214b5a\"/><text x=\"300\" y=\"73\" font-family=\"Segoe UI, Arial, sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#214b5a\">Load node</text><path d=\"M350 107 v5 l-7 5 14 8 -14 8 14 8 -14 8 7 5 v15 M350 169 V187 M336 187 H364 M341 192 H359 M347 197 H353\" stroke=\"#214b5a\" stroke-width=\"2.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" /><text x=\"370\" y=\"144\" font-family=\"Segoe UI, Arial, sans-serif\" font-size=\"15\" text-anchor=\"start\" fill=\"#214b5a\">1.0 kΩ</text>",
+      "marked": "<text x=\"82\" y=\"59\" font-family=\"Segoe UI, Arial, sans-serif\" font-size=\"15\" text-anchor=\"end\" fill=\"#214b5a\">+4.5 V</text><text x=\"82\" y=\"134\" font-family=\"Segoe UI, Arial, sans-serif\" font-size=\"15\" text-anchor=\"end\" fill=\"#214b5a\">+4.2 V</text><circle cx=\"92\" cy=\"54\" r=\"3\" fill=\"#214b5a\"/><circle cx=\"92\" cy=\"129\" r=\"3\" fill=\"#214b5a\"/><path d=\"M92 54 H145\" stroke=\"#214b5a\" stroke-width=\"2.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" /><path d=\"M145 42 V66 L162 54 Z\" stroke=\"#214b5a\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"#e8f1ee\" /><path d=\"M165 41 V67 M165 54 H257\" stroke=\"#214b5a\" stroke-width=\"2.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" /><path d=\"M92 129 H145\" stroke=\"#9c411c\" stroke-width=\"2.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" /><path d=\"M145 117 V141 L162 129 Z\" stroke=\"#9c411c\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"#fff2d7\" /><path d=\"M165 116 V142 M165 129 H257\" stroke=\"#9c411c\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" /><text x=\"153\" y=\"28\" font-family=\"Segoe UI, Arial, sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#214b5a\">Si</text><text x=\"153\" y=\"106\" font-family=\"Segoe UI, Arial, sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#214b5a\">Ge</text><path d=\"M257 54 V129 M257 90 H350 V107\" stroke=\"#214b5a\" stroke-width=\"2.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" /><circle cx=\"257\" cy=\"90\" r=\"3\" fill=\"#214b5a\"/><text x=\"300\" y=\"73\" font-family=\"Segoe UI, Arial, sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#214b5a\">Load node</text><path d=\"M350 107 v5 l-7 5 14 8 -14 8 14 8 -14 8 7 5 v15 M350 169 V187 M336 187 H364 M341 192 H359 M347 197 H353\" stroke=\"#214b5a\" stroke-width=\"2.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" /><text x=\"370\" y=\"144\" font-family=\"Segoe UI, Arial, sans-serif\" font-size=\"15\" text-anchor=\"start\" fill=\"#214b5a\">1.0 kΩ</text><circle cx=\"155\" cy=\"129\" r=\"20\" fill=\"none\" stroke=\"#9c411c\" stroke-width=\"3\"/><path d=\"M201 121 h28 m-8 -4 8 4 -8 4\" stroke=\"#9c411c\" stroke-width=\"2.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" /><text x=\"251\" y=\"186\" font-family=\"Segoe UI, Arial, sans-serif\" font-size=\"15\" text-anchor=\"end\" fill=\"#9c411c\">Ge conducts</text>",
+      "alt": "Two voltage rails feed a common load node through separate diodes. The 4.5 V rail feeds the Si anode and the 4.2 V rail feeds the Ge anode. Both cathodes face the node, which returns to ground through 1.0 kΩ.",
+      "cue": "Both cathode bars meet the load node. After allowing for each diode drop, the lower Ge branch can hold that node 0.1 V higher."
+    },
+    "page": 12
+  },
+  {
+    "id": "SC04",
+    "chapter": "SC",
+    "level": "NEET",
+    "topic": "A missing rectifier pulse",
+    "stem": "A two-diode centre-tapped full-wave rectifier feeds a resistor from a 50 Hz sinusoidal source. The diodes are ideal, the two halves of the secondary are identical and there is no filter. One diode fails open. How do the time between successive output peaks and the mean heating power in the resistor change?",
+    "options": [
+      "The interval is 10 ms and the power halves.",
+      "The interval is 20 ms and the power falls to one quarter.",
+      "The interval is 20 ms and the power halves.",
+      "The interval is 10 ms and the power is unchanged."
+    ],
+    "answer": 2,
+    "hint": "Draw two complete input cycles. Cross out the pulses supplied by the failed diode, then count the pulses that still heat the resistor.",
+    "steps": [
+      "One source cycle lasts 1/50 s = 20 ms. With both diodes working there is a peak every half-cycle, or 10 ms.",
+      "After one diode opens, its half-cycle supplies no current. The other pulse has its original shape and returns every 20 ms.",
+      "Heating follows v²/R. Exactly one of two equal contributions per cycle disappears, so the mean power is halved."
+    ],
+    "miss": [
+      "A 10 ms gap requires both halves of the secondary to keep supplying separate peaks.",
+      "Squaring a halved average voltage gives the wrong heating power. Each surviving pulse has its original amplitude.",
+      "",
+      "The open diode removes every alternate pulse. That changes both peak spacing and the energy delivered per cycle."
+    ],
+    "transfer": "For a pulsed output, average v²/R over a complete cycle to find heating.",
+    "source": "SC",
+    "section": "14.7 Application of Junction Diode as a Rectifier",
+    "page": 16
+  },
+  {
+    "id": "SC05",
+    "chapter": "SC",
+    "level": "NEET",
+    "topic": "Photocurrent and dark current",
+    "stem": "With fixed reverse bias, a photodiode draws 0.40 µA in darkness and 2.40 µA under a certain beam. The photon flux of the same colour is tripled. The additional current due to light is proportional to flux. What is the voltage magnitude across a 50 kΩ sensing resistor carrying the total current now?",
+    "options": [
+      "0.30 V",
+      "0.36 V",
+      "0.10 V",
+      "0.32 V"
+    ],
+    "answer": 3,
+    "hint": "Separate the current that would flow in darkness before scaling the response to the light.",
+    "steps": [
+      "The first beam contributes 2.40 − 0.40 = 2.00 µA of photocurrent.",
+      "Tripling the flux gives 6.00 µA of photocurrent. The same dark current still flows, bringing the total to 6.40 µA.",
+      "The resistor voltage is (6.40 × 10⁻⁶ A)(50 × 10³ Ω) = 0.32 V."
+    ],
+    "miss": [
+      "This uses the light-generated 6.00 µA alone. The resistor also carries the dark current.",
+      "Tripling the measured 2.40 µA also triples the dark current. Only the light-generated part scales.",
+      "0.10 V is the resistor drop due to the original light-generated current. The question changes the flux and asks for total current.",
+      ""
+    ],
+    "transfer": "When a sensor gives a nonzero reading in darkness, subtract that baseline, scale the signal, then restore the baseline.",
+    "source": "SD28",
+    "section": "28.6.3 Photodiode Characteristics",
+    "page": 17
+  },
+  {
+    "id": "SC06",
+    "chapter": "SC",
+    "level": "NEET",
+    "topic": "Power from a solar cell",
+    "stem": "The graph gives current delivered by a solar cell to a load. Of the four labelled operating points, which delivers the greatest power, and what load resistance would select it?",
+    "options": [
+      "P, 4 Ω",
+      "Q, 10 Ω",
+      "R, 25 Ω",
+      "S, infinite resistance"
+    ],
+    "answer": 1,
+    "hint": "Read voltage and current together at each point. The best point must keep both reasonably large.",
+    "steps": [
+      "At P the power is 0.2 V × 50 mA = 10 mW. At Q it is 0.4 V × 40 mA = 16 mW.",
+      "R gives 0.5 V × 20 mA = 10 mW. At S the current is zero, so the power is zero. Q delivers the largest of the four powers.",
+      "At Q the load sees 0.4 V and 0.040 A. Its resistance is R = V/I = 10 Ω."
+    ],
+    "miss": [
+      "P has the largest current of the four, but its smaller voltage limits its power to 10 mW.",
+      "",
+      "R has more voltage than Q but only half its current. Its power is 10 mW.",
+      "An open circuit has the highest voltage here. With zero current it receives no power."
+    ],
+    "transfer": "On a current-voltage graph, the power is the area of the rectangle from the origin to the operating point.",
+    "source": "SD28",
+    "section": "28.6.4 Solar Cell Characteristics",
+    "visual": {
+      "plain": "<text x=\"30\" y=\"18\" font-family=\"Segoe UI, Arial, sans-serif\" font-size=\"15\" text-anchor=\"start\" fill=\"#214b5a\">Delivered I (mA)</text><path d=\"M56 29 V183 H397\" stroke=\"#214b5a\" stroke-width=\"2.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" /><text x=\"303\" y=\"218\" font-family=\"Segoe UI, Arial, sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#214b5a\">Cell voltage (V)</text><text x=\"48\" y=\"188\" font-family=\"Segoe UI, Arial, sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#214b5a\">0</text><path d=\"M56 131 H355\" stroke=\"#b6c3bd\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" stroke-dasharray=\"4 4\"/><text x=\"48\" y=\"135\" font-family=\"Segoe UI, Arial, sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#214b5a\">20</text><path d=\"M56 79 H355\" stroke=\"#b6c3bd\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" stroke-dasharray=\"4 4\"/><text x=\"48\" y=\"83\" font-family=\"Segoe UI, Arial, sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#214b5a\">40</text><path d=\"M56 53 H355\" stroke=\"#b6c3bd\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" stroke-dasharray=\"4 4\"/><text x=\"48\" y=\"57\" font-family=\"Segoe UI, Arial, sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#214b5a\">50</text><path d=\"M156 183 V44\" stroke=\"#b6c3bd\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" stroke-dasharray=\"4 4\"/><text x=\"156\" y=\"201\" font-family=\"Segoe UI, Arial, sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#214b5a\">0.2</text><path d=\"M256 183 V44\" stroke=\"#b6c3bd\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" stroke-dasharray=\"4 4\"/><text x=\"256\" y=\"201\" font-family=\"Segoe UI, Arial, sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#214b5a\">0.4</text><path d=\"M306 183 V44\" stroke=\"#b6c3bd\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" stroke-dasharray=\"4 4\"/><text x=\"306\" y=\"201\" font-family=\"Segoe UI, Arial, sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#214b5a\">0.5</text><path d=\"M356 183 V44\" stroke=\"#b6c3bd\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" stroke-dasharray=\"4 4\"/><text x=\"356\" y=\"201\" font-family=\"Segoe UI, Arial, sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#214b5a\">0.6</text><path d=\"M56 47 Q119 47 156 53 Q223 59 256 79 Q284 100 306 131 Q335 165 356 183\" stroke=\"#214b5a\" stroke-width=\"2.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" /><circle cx=\"156\" cy=\"53\" r=\"3.8\" fill=\"#214b5a\"/><text x=\"165\" y=\"45\" font-family=\"Segoe UI, Arial, sans-serif\" font-size=\"15\" text-anchor=\"start\" fill=\"#214b5a\">P</text><circle cx=\"256\" cy=\"79\" r=\"3.8\" fill=\"#214b5a\"/><text x=\"265\" y=\"71\" font-family=\"Segoe UI, Arial, sans-serif\" font-size=\"15\" text-anchor=\"start\" fill=\"#214b5a\">Q</text><circle cx=\"306\" cy=\"131\" r=\"3.8\" fill=\"#214b5a\"/><text x=\"315\" y=\"123\" font-family=\"Segoe UI, Arial, sans-serif\" font-size=\"15\" text-anchor=\"start\" fill=\"#214b5a\">R</text><circle cx=\"356\" cy=\"183\" r=\"3.8\" fill=\"#214b5a\"/><text x=\"365\" y=\"175\" font-family=\"Segoe UI, Arial, sans-serif\" font-size=\"15\" text-anchor=\"start\" fill=\"#214b5a\">S</text>",
+      "marked": "<text x=\"30\" y=\"18\" font-family=\"Segoe UI, Arial, sans-serif\" font-size=\"15\" text-anchor=\"start\" fill=\"#214b5a\">Delivered I (mA)</text><path d=\"M56 29 V183 H397\" stroke=\"#214b5a\" stroke-width=\"2.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" /><text x=\"303\" y=\"218\" font-family=\"Segoe UI, Arial, sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#214b5a\">Cell voltage (V)</text><text x=\"48\" y=\"188\" font-family=\"Segoe UI, Arial, sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#214b5a\">0</text><path d=\"M56 131 H355\" stroke=\"#b6c3bd\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" stroke-dasharray=\"4 4\"/><text x=\"48\" y=\"135\" font-family=\"Segoe UI, Arial, sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#214b5a\">20</text><path d=\"M56 79 H355\" stroke=\"#b6c3bd\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" stroke-dasharray=\"4 4\"/><text x=\"48\" y=\"83\" font-family=\"Segoe UI, Arial, sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#214b5a\">40</text><path d=\"M56 53 H355\" stroke=\"#b6c3bd\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" stroke-dasharray=\"4 4\"/><text x=\"48\" y=\"57\" font-family=\"Segoe UI, Arial, sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#214b5a\">50</text><path d=\"M156 183 V44\" stroke=\"#b6c3bd\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" stroke-dasharray=\"4 4\"/><text x=\"156\" y=\"201\" font-family=\"Segoe UI, Arial, sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#214b5a\">0.2</text><path d=\"M256 183 V44\" stroke=\"#b6c3bd\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" stroke-dasharray=\"4 4\"/><text x=\"256\" y=\"201\" font-family=\"Segoe UI, Arial, sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#214b5a\">0.4</text><path d=\"M306 183 V44\" stroke=\"#b6c3bd\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" stroke-dasharray=\"4 4\"/><text x=\"306\" y=\"201\" font-family=\"Segoe UI, Arial, sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#214b5a\">0.5</text><path d=\"M356 183 V44\" stroke=\"#b6c3bd\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" stroke-dasharray=\"4 4\"/><text x=\"356\" y=\"201\" font-family=\"Segoe UI, Arial, sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#214b5a\">0.6</text><path d=\"M56 183 V79 H256 V183 Z\" stroke=\"#9c411c\" stroke-width=\"2.1\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"#f7edd7\" fill-opacity=\".75\"/><path d=\"M56 47 Q119 47 156 53 Q223 59 256 79 Q284 100 306 131 Q335 165 356 183\" stroke=\"#214b5a\" stroke-width=\"2.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" /><circle cx=\"156\" cy=\"53\" r=\"3.8\" fill=\"#214b5a\"/><text x=\"165\" y=\"45\" font-family=\"Segoe UI, Arial, sans-serif\" font-size=\"15\" text-anchor=\"start\" fill=\"#214b5a\">P</text><circle cx=\"256\" cy=\"79\" r=\"3.8\" fill=\"#214b5a\"/><text x=\"265\" y=\"71\" font-family=\"Segoe UI, Arial, sans-serif\" font-size=\"15\" text-anchor=\"start\" fill=\"#214b5a\">Q</text><circle cx=\"306\" cy=\"131\" r=\"3.8\" fill=\"#214b5a\"/><text x=\"315\" y=\"123\" font-family=\"Segoe UI, Arial, sans-serif\" font-size=\"15\" text-anchor=\"start\" fill=\"#214b5a\">R</text><circle cx=\"356\" cy=\"183\" r=\"3.8\" fill=\"#214b5a\"/><text x=\"365\" y=\"175\" font-family=\"Segoe UI, Arial, sans-serif\" font-size=\"15\" text-anchor=\"start\" fill=\"#214b5a\">S</text><circle cx=\"256\" cy=\"79\" r=\"10\" fill=\"none\" stroke=\"#9c411c\" stroke-width=\"3\"/><text x=\"143\" y=\"156\" font-family=\"Segoe UI, Arial, sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#9c411c\">0.4 V × 40 mA</text>",
+      "alt": "Delivered current against cell voltage. P is at 0.2 V, 50 mA. Q is at 0.4 V, 40 mA. R is at 0.5 V, 20 mA. S is at 0.6 V, 0 mA.",
+      "cue": "The highlighted rectangle spans 0.4 V across and 40 mA up. Its area is the electrical power at Q."
+    },
+    "page": 18
+  },
+  {
+    "id": "SC07",
+    "chapter": "SC",
+    "level": "NEET",
+    "topic": "Minimum load for regulation",
+    "stem": "A 10 V ideal supply feeds a 6.0 V Zener regulator through 200 Ω. The load is in parallel with the Zener. The Zener needs at least 5.0 mA to hold 6.0 V. What is the smallest load resistance that preserves regulation?",
+    "options": [
+      "300 Ω",
+      "200 Ω",
+      "400 Ω",
+      "1.2 kΩ"
+    ],
+    "answer": 2,
+    "hint": "Start with the current through the series resistor. How much of it can the load take after reserving the minimum Zener current?",
+    "steps": [
+      "While regulated, the series resistor drops 10 − 6 = 4 V. The supply branch therefore carries 4/200 = 0.020 A.",
+      "Reserve 5.0 mA for the Zener out of that 20 mA. The load can draw at most 15 mA.",
+      "At 6.0 V, the smallest allowed load resistance is 6.0/0.015 = 400 Ω. A smaller load would demand more current."
+    ],
+    "miss": [
+      "300 Ω would take all 20 mA, leaving none for the Zener.",
+      "200 Ω would demand 30 mA at 6 V, more than the series resistor can supply.",
+      "",
+      "1.2 kΩ corresponds to 5 mA through the load. The given 5 mA minimum is for the Zener branch."
+    ],
+    "transfer": "At the edge of regulation, sketch the series current splitting into load current and Zener current.",
+    "source": "SD29",
+    "section": "29.1.2 Zener Diode as a Voltage Regulator",
+    "page": 6
+  },
+  {
+    "id": "SC08",
+    "chapter": "SC",
+    "level": "NEET",
+    "topic": "LED photon output",
+    "stem": "A 6.0 V source drives a 620 nm LED through 200 Ω. The forward LED drop is 2.0 V. On average, one photon escapes for every four electrons passing through the LED. Taking hc = 1240 eV·nm, what optical power escapes?",
+    "options": [
+      "10 mW",
+      "40 mW",
+      "15 mW",
+      "30 mW"
+    ],
+    "answer": 0,
+    "hint": "Use the resistor to find the current, then count electrons per second and photons per electron.",
+    "steps": [
+      "The resistor gets 6.0 − 2.0 = 4.0 V, so I = 4.0/200 = 0.020 A. The electron rate is I/e.",
+      "Each photon carries hc/λ = 1240/620 = 2.0 eV. Only a quarter of the electron rate contributes escaping photons.",
+      "In joules, each photon carries 2.0 × e, where e is the elementary charge in coulombs. Optical power = (I/4e)(2.0e J) = 0.010 W."
+    ],
+    "miss": [
+      "",
+      "40 mW would follow if every passing electron produced an escaping photon.",
+      "15 mW uses 6.0/200 for the current and leaves out the LED voltage drop.",
+      "30 mW is one quarter of the total source power. The resistor dissipates part of that power before it reaches the LED."
+    ],
+    "transfer": "Follow the chain from circuit current to electron rate, to photon rate, to optical power.",
+    "source": "SD28",
+    "section": "28.6.2 Light-Emitting Diode",
+    "page": 17
+  },
+  {
+    "id": "SC09",
+    "chapter": "SC",
+    "level": "NEET",
+    "topic": "Logic levels over time",
+    "stem": "A enters a NOT gate. Its output and a second signal B enter a NOR gate. Over a 10 ms observation, A is high only from 1 to 6 ms and B is high only from 3 to 4 ms. Treat all gates as ideal. For how long is the final output high?",
+    "options": [
+      "1 ms",
+      "5 ms",
+      "6 ms",
+      "4 ms"
+    ],
+    "answer": 3,
+    "hint": "Write down the two input levels that will make the last NOR gate high, then translate them back to A and B.",
+    "steps": [
+      "A NOR gate goes high when both its inputs are low. Its first input is NOT A, so the required conditions are A high and B low.",
+      "A is high for 5 ms. Within that window, B is also high for the 1 ms from 3 to 4 ms, which blocks the output.",
+      "The output is high from 1 to 3 ms and again from 4 to 6 ms. The total is 2 + 2 = 4 ms."
+    ],
+    "miss": [
+      "1 ms is the overlap when A and B are both high. B blocks the NOR output during that interval.",
+      "5 ms counts the complete A pulse and overlooks the blocking pulse on B.",
+      "6 ms adds the two pulse widths. The final NOR gate requires B to be low.",
+      ""
+    ],
+    "transfer": "Begin at the output gate and work backwards to the required input conditions.",
+    "source": "SD29",
+    "section": "29.3 Logic Gates",
+    "page": 15
+  },
+  {
+    "id": "SC10",
+    "chapter": "SC",
+    "level": "JEE Main",
+    "topic": "Compensated semiconductors",
+    "stem": "Sample S contains donor and acceptor densities of 6N and 2N. Sample T contains donor and acceptor densities of N and 3N. All dopants are ionised and minority conduction is negligible. In each sample the electron mobility is three times the hole mobility, with the same mobilities in both. S is twice as long as T and has half its cross-sectional area. What is Rₛ/Rₜ?",
+    "options": [
+      "1/6",
+      "3/2",
+      "2/3",
+      "6"
+    ],
+    "answer": 2,
+    "hint": "Identify the mobile majority carriers from the excess of donors or acceptors. Then keep conductivity and specimen geometry separate.",
+    "steps": [
+      "S has about 6N − 2N = 4N free electrons per unit volume. T has about 3N − N = 2N holes per unit volume.",
+      "With one dominant carrier, conductivity is σ = e × carrier density × mobility. Thus σₛ/σₜ = (4N × 3μ)/(2N × μ) = 6.",
+      "R = L/(σA). The geometry multiplies Rₛ/Rₜ by 2 × 2 = 4, while conductivity divides it by 6. The ratio is 4/6 = 2/3."
+    ],
+    "miss": [
+      "1/6 is the resistivity ratio. The samples have different lengths and cross sections.",
+      "3/2 is Rₜ/Rₛ. S has greater conductivity, which more than compensates for its geometry.",
+      "",
+      "6 is the conductivity ratio. The question also requires its inverse in the resistance formula and the two geometry factors."
+    ],
+    "transfer": "Separate material conductivity from the geometry factor L/A before comparing two resistors.",
+    "source": "SC",
+    "section": "14.4 Extrinsic Semiconductor",
+    "page": 7
+  },
+  {
+    "id": "SC11",
+    "chapter": "SC",
+    "level": "JEE Main",
+    "topic": "A diode with a sloping I–V curve",
+    "stem": "A 1.00 V source drives the diode shown through a 60 Ω series resistor in the forward direction. Use the straight segment of the plotted diode characteristic. What is the operating current?",
+    "options": [
+      "5.0 mA",
+      "6.7 mA",
+      "12.5 mA",
+      "16.7 mA"
+    ],
+    "answer": 0,
+    "hint": "Read the voltage needed to begin conduction and the change in voltage for a 10 mA rise. The series resistor and the diode both use part of the source voltage.",
+    "steps": [
+      "The rising segment goes from 0.60 V at 0 mA to 0.80 V at 10 mA. Its slope in voltage per ampere is 0.20/0.010 = 20 Ω.",
+      "On this segment Vᴅ = 0.60 V + I × 20 Ω. The loop gives 1.00 V = 0.60 V + I × (20 Ω + 60 Ω).",
+      "I = 0.40/80 = 0.0050 A. The diode then has 0.70 V and the resistor 0.30 V, consistent with the source."
+    ],
+    "miss": [
+      "",
+      "6.7 mA treats the diode as a fixed 0.60 V drop. The plotted forward voltage rises with current.",
+      "12.5 mA uses the combined 80 Ω but allocates the entire 1.00 V to it. The graph has a 0.60 V intercept.",
+      "16.7 mA puts the entire source voltage across the 60 Ω resistor and gives the conducting diode zero voltage."
+    ],
+    "transfer": "For a straight sloping diode characteristic, read both its intercept and its slope.",
+    "source": "SC",
+    "section": "14.6 Semiconductor Diode and Forward Characteristics",
+    "visual": {
+      "plain": "<text x=\"33\" y=\"20\" font-family=\"Segoe UI, Arial, sans-serif\" font-size=\"15\" text-anchor=\"start\" fill=\"#214b5a\">Diode current (mA)</text><path d=\"M54 34 V183 H398\" stroke=\"#214b5a\" stroke-width=\"2.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" /><text x=\"296\" y=\"220\" font-family=\"Segoe UI, Arial, sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#214b5a\">Diode voltage (V)</text><text x=\"44\" y=\"187\" font-family=\"Segoe UI, Arial, sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#214b5a\">0</text><path d=\"M178 183 V37\" stroke=\"#b6c3bd\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" stroke-dasharray=\"4 4\"/><text x=\"178\" y=\"202\" font-family=\"Segoe UI, Arial, sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#214b5a\">0.4</text><path d=\"M240 183 V37\" stroke=\"#b6c3bd\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" stroke-dasharray=\"4 4\"/><text x=\"240\" y=\"202\" font-family=\"Segoe UI, Arial, sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#214b5a\">0.6</text><path d=\"M271 183 V37\" stroke=\"#b6c3bd\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" stroke-dasharray=\"4 4\"/><text x=\"271\" y=\"202\" font-family=\"Segoe UI, Arial, sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#214b5a\">0.7</text><path d=\"M302 183 V37\" stroke=\"#b6c3bd\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" stroke-dasharray=\"4 4\"/><text x=\"302\" y=\"202\" font-family=\"Segoe UI, Arial, sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#214b5a\">0.8</text><path d=\"M364 183 V37\" stroke=\"#b6c3bd\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" stroke-dasharray=\"4 4\"/><text x=\"364\" y=\"202\" font-family=\"Segoe UI, Arial, sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#214b5a\">1.0</text><path d=\"M54 122 H376\" stroke=\"#b6c3bd\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" stroke-dasharray=\"4 4\"/><text x=\"46\" y=\"127\" font-family=\"Segoe UI, Arial, sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#214b5a\">5</text><path d=\"M54 61 H376\" stroke=\"#b6c3bd\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" stroke-dasharray=\"4 4\"/><text x=\"46\" y=\"66\" font-family=\"Segoe UI, Arial, sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#214b5a\">10</text><path d=\"M57 183 H240 L315 36\" stroke=\"#214b5a\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" /><circle cx=\"240\" cy=\"183\" r=\"3\" fill=\"#214b5a\"/><circle cx=\"302\" cy=\"61\" r=\"3\" fill=\"#214b5a\"/>",
+      "marked": "<text x=\"33\" y=\"20\" font-family=\"Segoe UI, Arial, sans-serif\" font-size=\"15\" text-anchor=\"start\" fill=\"#214b5a\">Diode current (mA)</text><path d=\"M54 34 V183 H398\" stroke=\"#214b5a\" stroke-width=\"2.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" /><text x=\"296\" y=\"220\" font-family=\"Segoe UI, Arial, sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#214b5a\">Diode voltage (V)</text><text x=\"44\" y=\"187\" font-family=\"Segoe UI, Arial, sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#214b5a\">0</text><path d=\"M178 183 V37\" stroke=\"#b6c3bd\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" stroke-dasharray=\"4 4\"/><text x=\"178\" y=\"202\" font-family=\"Segoe UI, Arial, sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#214b5a\">0.4</text><path d=\"M240 183 V37\" stroke=\"#b6c3bd\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" stroke-dasharray=\"4 4\"/><text x=\"240\" y=\"202\" font-family=\"Segoe UI, Arial, sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#214b5a\">0.6</text><path d=\"M271 183 V37\" stroke=\"#b6c3bd\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" stroke-dasharray=\"4 4\"/><text x=\"271\" y=\"202\" font-family=\"Segoe UI, Arial, sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#214b5a\">0.7</text><path d=\"M302 183 V37\" stroke=\"#b6c3bd\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" stroke-dasharray=\"4 4\"/><text x=\"302\" y=\"202\" font-family=\"Segoe UI, Arial, sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#214b5a\">0.8</text><path d=\"M364 183 V37\" stroke=\"#b6c3bd\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" stroke-dasharray=\"4 4\"/><text x=\"364\" y=\"202\" font-family=\"Segoe UI, Arial, sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#214b5a\">1.0</text><path d=\"M54 122 H376\" stroke=\"#b6c3bd\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" stroke-dasharray=\"4 4\"/><text x=\"46\" y=\"127\" font-family=\"Segoe UI, Arial, sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#214b5a\">5</text><path d=\"M54 61 H376\" stroke=\"#b6c3bd\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" stroke-dasharray=\"4 4\"/><text x=\"46\" y=\"66\" font-family=\"Segoe UI, Arial, sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#214b5a\">10</text><path d=\"M57 183 H240 L315 36\" stroke=\"#214b5a\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" /><circle cx=\"240\" cy=\"183\" r=\"3\" fill=\"#214b5a\"/><circle cx=\"302\" cy=\"61\" r=\"3\" fill=\"#214b5a\"/><path d=\"M240 183 H302 V61\" stroke=\"#9c411c\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" stroke-dasharray=\"6 4\"/><circle cx=\"271\" cy=\"122\" r=\"8\" fill=\"none\" stroke=\"#9c411c\" stroke-width=\"3\"/><text x=\"193\" y=\"103\" font-family=\"Segoe UI, Arial, sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#9c411c\">Operating point</text><path d=\"M244 104 L265 118\" stroke=\"#9c411c\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" />",
+      "alt": "Diode current stays zero up to 0.60 V. The rising straight segment passes through 0.80 V at 10 mA.",
+      "cue": "The dashed triangle gives 0.20 V for a 10 mA rise. The circled point satisfies the source voltage and resistor drop together."
+    },
+    "page": 12
+  },
+  {
+    "id": "SC12",
+    "chapter": "SC",
+    "level": "JEE Main",
+    "topic": "Reverse stress in a centre-tapped rectifier",
+    "stem": "The full secondary of a centre-tapped transformer has an end-to-end sinusoidal voltage of 20√2 V rms. A two-diode full-wave rectifier with common cathodes feeds a 965 Ω load from this secondary. Each conducting diode drops 0.70 V. With no filter, what are the peak load current and the peak reverse voltage across the idle diode?",
+    "options": [
+      "40.7 mA and 39.3 V",
+      "20.0 mA and 19.3 V",
+      "20.0 mA and 40.0 V",
+      "20.0 mA and 39.3 V"
+    ],
+    "answer": 3,
+    "hint": "At an instant of peak output, write both secondary end potentials relative to the centre tap. Then find the common cathode potential.",
+    "steps": [
+      "The full winding has peak voltage √2 × 20√2 = 40 V. At that instant its two ends are +20 V and −20 V relative to the centre tap.",
+      "The conducting diode puts the common cathodes at +19.3 V. The load current there is 19.3/965 = 0.0200 A.",
+      "The idle diode has anode at −20 V and cathode at +19.3 V, a reverse voltage of 19.3 − (−20) = 39.3 V."
+    ],
+    "miss": [
+      "40.7 mA uses 39.3 V across the load. The load is connected to the centre tap and receives voltage from only one half-winding at a time.",
+      "19.3 V is the peak load voltage. The other end of the secondary is simultaneously at −20 V.",
+      "40.0 V would be the reverse voltage for ideal diodes. The conducting diode lowers the common cathode by 0.70 V.",
+      ""
+    ],
+    "transfer": "In centre-tapped circuits, locate both ends and the output on the same voltage reference.",
+    "source": "SD29",
+    "section": "29.1.1 Full-Wave Rectification",
+    "page": 2
+  },
+  {
+    "id": "SC13",
+    "chapter": "SC",
+    "level": "JEE Main",
+    "topic": "A regulator across two operating extremes",
+    "stem": "A 6.0 V Zener must stay between 2.0 and 30 mA to regulate within its rating. The supply may vary independently from 12 to 16 V and the parallel load current from 10 to 20 mA. Which series resistor satisfies both limits for every combination?",
+    "options": [
+      "220 Ω",
+      "260 Ω",
+      "300 Ω",
+      "470 Ω"
+    ],
+    "answer": 1,
+    "hint": "Test the weakest supply with the heaviest load, then the strongest supply with the lightest load.",
+    "steps": [
+      "At 12 V with a 20 mA load, the series resistor must pass at least 22 mA. Hence R ≤ (12 − 6)/0.022 ≈ 273 Ω.",
+      "At 16 V with a 10 mA load, it must pass at most 40 mA. Hence R ≥ (16 − 6)/0.040 = 250 Ω.",
+      "Only 260 Ω is in that interval. It leaves about 3.1 mA for the Zener at the first extreme and 28.5 mA at the second."
+    ],
+    "miss": [
+      "At high supply and light load, 220 Ω gives about 45.5 mA total and 35.5 mA through the Zener, above its rating.",
+      "",
+      "At low supply and heavy load, 300 Ω gives exactly 20 mA total. The load takes all of it.",
+      "At low supply, 470 Ω supplies only about 12.8 mA at a 6 V output, too little even for the heavy load."
+    ],
+    "transfer": "An independent supply range and load range create two opposite limiting cases for a shunt regulator.",
+    "source": "SD29",
+    "section": "29.1.2 Zener Diode as a Voltage Regulator",
+    "page": 6
+  },
+  {
+    "id": "SC14",
+    "chapter": "SC",
+    "level": "JEE Main",
+    "topic": "Two-sided clipping",
+    "stem": "A triangular input sweeps uniformly from −4 V to +4 V and back. It feeds an otherwise unloaded node through a resistor. One diode has its anode at the node and cathode at +1.5 V. The other has its anode at −0.5 V and cathode at the node. Both have a fixed 0.5 V forward drop and zero reverse current. For what fraction of a complete cycle does the resistor carry nonzero current?",
+    "options": [
+      "3/8",
+      "1/4",
+      "5/8",
+      "3/4"
+    ],
+    "answer": 2,
+    "hint": "Find the upper and lower node voltages at which a diode first conducts. The triangular ramp spends equal time in equal voltage intervals.",
+    "steps": [
+      "The upper diode conducts above +1.5 + 0.5 = +2 V. The lower diode conducts below −0.5 − 0.5 = −1 V.",
+      "Between −1 V and +2 V both diodes are off. The unloaded node follows the input, so there is no voltage across the resistor.",
+      "The conducting portions span 3 V at the bottom and 2 V at the top, out of the total 8 V range. On both ramp directions the time fraction is (3 + 2)/8 = 5/8."
+    ],
+    "miss": [
+      "3/8 is the fraction between the two clipping levels, when the resistor carries zero current.",
+      "1/4 counts only the part from +2 to +4 V. The lower diode also conducts during part of the cycle.",
+      "",
+      "3/4 uses the two reference voltages directly as clipping levels. Each diode requires a 0.5 V forward drop."
+    ],
+    "transfer": "For a uniform triangular sweep, compare voltage spans after finding the actual conduction thresholds.",
+    "source": "SC",
+    "section": "14.6.1 Forward Bias and 14.6.2 Reverse Bias",
+    "page": 12
+  },
+  {
+    "id": "SC15",
+    "chapter": "SC",
+    "level": "JEE Main",
+    "topic": "Two colours on a photodiode",
+    "stem": "Equal optical powers of 620 nm and 400 nm light illuminate the same reverse-biased photodiode in separate measurements. Both photon energies exceed the band gap. The fractions of incident photons producing a collected electron are 0.40 at 620 nm and 0.62 at 400 nm. After subtracting dark current, what is I₆₂₀/I₄₀₀?",
+    "options": [
+      "1.00",
+      "0.645",
+      "1.55",
+      "0.416"
+    ],
+    "answer": 0,
+    "hint": "At equal optical power, compare how many photons arrive each second before applying the collection fraction.",
+    "steps": [
+      "A photon carries hc/λ. At the same optical power P the photon arrival rate is Pλ/(hc), so the longer-wavelength beam supplies more photons per second.",
+      "The collected current is e × collection fraction × photon arrival rate. Common factors cancel in the ratio.",
+      "I₆₂₀/I₄₀₀ = (0.40 × 620)/(0.62 × 400) = 248/248 = 1.00. The photon-count advantage exactly offsets the smaller collection fraction."
+    ],
+    "miss": [
+      "",
+      "0.645 is the ratio of collection fractions. Equal power gives different photon arrival rates at different wavelengths.",
+      "1.55 is the photon-rate ratio. The beams have different probabilities of yielding a collected electron.",
+      "0.416 multiplies the collection ratio by the inverse photon-rate ratio. At fixed power, a longer wavelength supplies more photons."
+    ],
+    "transfer": "Distinguish equal incident power from equal photon flux whenever the colours differ.",
+    "source": "SD28",
+    "section": "28.6.3 Photodiode Characteristics",
+    "page": 17
+  },
+  {
+    "id": "SC16",
+    "chapter": "SC",
+    "level": "JEE Main",
+    "topic": "Testing a biased voltage divider",
+    "stem": "A source Vₛ feeds node X through 4.0 kΩ. A 2.0 kΩ resistor connects X to ground. A silicon diode has its anode at X and its cathode held at +3.5 V by an ideal source. Use a 0.70 V forward drop. What currents flow through the diode when Vₛ is first 12 V and then 18 V?",
+    "options": [
+      "0 mA and 3.45 mA",
+      "0.375 mA and 1.875 mA",
+      "0 mA and 0.45 mA",
+      "0 mA and 1.35 mA"
+    ],
+    "answer": 3,
+    "hint": "First remove the diode mentally and calculate X from the divider. Only impose a diode drop if that trial voltage can turn it on.",
+    "steps": [
+      "The diode starts conducting at X = 3.5 + 0.70 = 4.20 V. With the diode open, X would equal Vₛ × 2/(4 + 2) = Vₛ/3.",
+      "At 12 V the trial node is 4 V, below turn-on, so diode current is zero. At 18 V the trial node is 6 V, so the diode conducts and fixes X at 4.20 V.",
+      "At 18 V the upper resistor supplies (18 − 4.20)/4.0 kΩ = 3.45 mA. The lower one draws 4.20/2.0 kΩ = 2.10 mA. The remaining 1.35 mA goes through the diode."
+    ],
+    "miss": [
+      "3.45 mA is the total current entering X from the 18 V source. The lower resistor takes part of it.",
+      "These currents would result if X were fixed at 3.5 V. The diode begins to conduct only when its anode reaches 3.5 + 0.70 = 4.20 V.",
+      "0.45 mA comes from dividing the 6.0 − 4.2 V difference by 4 kΩ alone. Lowering X also reduces the current drawn by the 2 kΩ branch. Both changes feed the diode.",
+      ""
+    ],
+    "transfer": "Test a diode’s assumed state against the open-circuit node voltage, then check current balance.",
+    "source": "SC",
+    "section": "14.6 Semiconductor Diode and Forward Bias",
+    "page": 12
+  },
+  {
+    "id": "SC17",
+    "chapter": "SC",
+    "level": "JEE Main",
+    "topic": "Counting logic input words",
+    "stem": "In the gate network shown, inputs A, B and C take all eight possible binary combinations once. The three gates are ideal. For how many combinations is output Y high?",
+    "options": [
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "answer": 1,
+    "hint": "Read both inputs to each of the first two gates. Which signal appears in both branches?",
+    "steps": [
+      "The upper NAND gives NOT(A AND B). The lower NAND gives NOT(B AND C). Both outputs enter the final NAND.",
+      "Y is high if either first-gate output is low. That happens when A AND B is high or B AND C is high. Thus B must be 1 and at least one of A and C must be 1.",
+      "With B fixed at 1, the possible (A,C) pairs are (0,1), (1,0) and (1,1). This gives three input combinations."
+    ],
+    "miss": [
+      "Counting only cases with A and C different misses the all-high input, which also produces a high output.",
+      "",
+      "With B = 1 there are four possible (A,C) pairs, but (0,0) leaves the final output low.",
+      "Five is the number of input words giving low output. The last NAND reverses the AND of its inputs."
+    ],
+    "transfer": "For reconverging logic paths, write an intermediate expression for each branch and keep shared inputs visible.",
+    "source": "SD29",
+    "section": "29.3.2 Combination Logic Gates",
+    "visual": {
+      "plain": "<text x=\"55\" y=\"43\" font-family=\"Segoe UI, Arial, sans-serif\" font-size=\"15\" text-anchor=\"end\" fill=\"#214b5a\">A</text><text x=\"55\" y=\"116\" font-family=\"Segoe UI, Arial, sans-serif\" font-size=\"15\" text-anchor=\"end\" fill=\"#214b5a\">B</text><text x=\"55\" y=\"180\" font-family=\"Segoe UI, Arial, sans-serif\" font-size=\"15\" text-anchor=\"end\" fill=\"#214b5a\">C</text><path d=\"M63 38 H128 M63 111 H93 M93 111 V68 H128 M93 111 V145 H128 M63 175 H128\" stroke=\"#214b5a\" stroke-width=\"2.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" /><circle cx=\"93\" cy=\"111\" r=\"3\" fill=\"#214b5a\"/><rect x=\"128\" y=\"27\" width=\"85\" height=\"56\" rx=\"7\" fill=\"#e8f1ee\" stroke=\"#214b5a\" stroke-width=\"2\"/><text x=\"170.5\" y=\"60\" font-family=\"Segoe UI, Arial, sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#214b5a\">NAND</text><rect x=\"128\" y=\"132\" width=\"85\" height=\"56\" rx=\"7\" fill=\"#e8f1ee\" stroke=\"#214b5a\" stroke-width=\"2\"/><text x=\"170.5\" y=\"165\" font-family=\"Segoe UI, Arial, sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#214b5a\">NAND</text><path d=\"M213 55 H244 V92 H280 M213 160 H244 V124 H280\" stroke=\"#214b5a\" stroke-width=\"2.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" /><rect x=\"280\" y=\"80\" width=\"78\" height=\"58\" rx=\"7\" fill=\"#e8f1ee\" stroke=\"#214b5a\" stroke-width=\"2\"/><text x=\"319\" y=\"114\" font-family=\"Segoe UI, Arial, sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#214b5a\">NAND</text><path d=\"M358 109 H389\" stroke=\"#214b5a\" stroke-width=\"2.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" /><text x=\"401\" y=\"115\" font-family=\"Segoe UI, Arial, sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#214b5a\">Y</text>",
+      "marked": "<text x=\"55\" y=\"43\" font-family=\"Segoe UI, Arial, sans-serif\" font-size=\"15\" text-anchor=\"end\" fill=\"#214b5a\">A</text><text x=\"55\" y=\"116\" font-family=\"Segoe UI, Arial, sans-serif\" font-size=\"15\" text-anchor=\"end\" fill=\"#214b5a\">B</text><text x=\"55\" y=\"180\" font-family=\"Segoe UI, Arial, sans-serif\" font-size=\"15\" text-anchor=\"end\" fill=\"#214b5a\">C</text><path d=\"M63 38 H128 M63 111 H93 M93 111 V68 H128 M93 111 V145 H128 M63 175 H128\" stroke=\"#214b5a\" stroke-width=\"2.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" /><circle cx=\"93\" cy=\"111\" r=\"3\" fill=\"#214b5a\"/><rect x=\"128\" y=\"27\" width=\"85\" height=\"56\" rx=\"7\" fill=\"#e8f1ee\" stroke=\"#214b5a\" stroke-width=\"2\"/><text x=\"170.5\" y=\"60\" font-family=\"Segoe UI, Arial, sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#214b5a\">NAND</text><rect x=\"128\" y=\"132\" width=\"85\" height=\"56\" rx=\"7\" fill=\"#e8f1ee\" stroke=\"#214b5a\" stroke-width=\"2\"/><text x=\"170.5\" y=\"165\" font-family=\"Segoe UI, Arial, sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#214b5a\">NAND</text><path d=\"M213 55 H244 V92 H280 M213 160 H244 V124 H280\" stroke=\"#214b5a\" stroke-width=\"2.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" /><rect x=\"280\" y=\"80\" width=\"78\" height=\"58\" rx=\"7\" fill=\"#e8f1ee\" stroke=\"#214b5a\" stroke-width=\"2\"/><text x=\"319\" y=\"114\" font-family=\"Segoe UI, Arial, sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#214b5a\">NAND</text><path d=\"M358 109 H389\" stroke=\"#214b5a\" stroke-width=\"2.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" /><text x=\"401\" y=\"115\" font-family=\"Segoe UI, Arial, sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#214b5a\">Y</text><path d=\"M64 111 H93 V68 H127 M93 111 V145 H127\" stroke=\"#9c411c\" stroke-width=\"3.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" /><circle cx=\"93\" cy=\"111\" r=\"9\" fill=\"none\" stroke=\"#9c411c\" stroke-width=\"3\"/><text x=\"194\" y=\"217\" font-family=\"Segoe UI, Arial, sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#9c411c\">B reaches both first-stage gates</text>",
+      "alt": "Upper NAND inputs are A and B. Lower NAND inputs are B and C. The outputs of these two gates feed a third NAND whose output is Y.",
+      "cue": "The highlighted wire splits at B. A zero on B prevents either of the first two NAND outputs from going low."
+    },
+    "page": 19
+  },
+  {
+    "id": "SC18",
+    "chapter": "SC",
+    "level": "JEE Main",
+    "topic": "Charge through unequal diode paths",
+    "stem": "A source drives a 1.0 kΩ resistor in series with two antiparallel diodes. The Si diode carries positive current with a 0.70 V drop, and the Ge diode carries negative current with a 0.30 V drop. Each cycle applies +2.0 V for 3.0 ms and −2.0 V for 2.0 ms. What is the signed mean current over one cycle?",
+    "options": [
+      "−0.20 mA",
+      "+1.46 mA",
+      "+0.10 mA",
+      "+0.50 mA"
+    ],
+    "answer": 2,
+    "hint": "Find the signed charge transported during each part of the period. The two intervals have different lengths.",
+    "steps": [
+      "During the positive interval the Si path carries +(2.0 − 0.70)/1.0 kΩ = +1.30 mA. During the negative interval the Ge path carries −(2.0 − 0.30)/1.0 kΩ = −1.70 mA.",
+      "The two charge contributions are (+1.30 mA)(3.0 ms) = +3.90 µC and (−1.70 mA)(2.0 ms) = −3.40 µC.",
+      "The net charge is +0.50 µC per 5.0 ms. Mean current = net charge / period = +0.10 mA."
+    ],
+    "miss": [
+      "An unweighted average of the two currents gives −0.20 mA. Their durations are unequal.",
+      "1.46 mA averages current magnitudes, so it counts reverse charge as positive.",
+      "",
+      "0.50 is the net charge in microcoulombs. Divide it by the 5.0 ms period to get milliamperes."
+    ],
+    "transfer": "For a signed average, multiply each current by its duration with its direction intact.",
+    "source": "SC",
+    "section": "14.6 Semiconductor Diode and Bias",
+    "page": 12
+  }
+]

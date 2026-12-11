@@ -1,4 +1,6 @@
+import { lazy, Suspense } from 'react'
 import { Routes, Route } from 'react-router-dom'
+import { modernChapters } from './data/modern/chapters.js'
 import Navbar from './components/layout/Navbar.jsx'
 import Footer from './components/layout/Footer.jsx'
 import Home from './pages/Home.jsx'
@@ -66,6 +68,8 @@ import GaussLaw from './pages/topics/electrostatics/GaussLaw.jsx'
 import GaussianSurfaces from './pages/topics/electrostatics/GaussianSurfaces.jsx'
 import ElectrostaticsPYQ from './pages/topics/electrostatics/ElectrostaticsPYQ.jsx'
 
+const ModernPhysicsChapter = lazy(() => import('./pages/ModernPhysicsChapter.jsx'))
+
 export default function App() {
   return (
     <div className="min-h-full flex flex-col">
@@ -73,6 +77,13 @@ export default function App() {
       <main className="flex-1">
         <Routes>
           <Route path="/" element={<Home />} />
+          {modernChapters.map(chapter => (
+            <Route key={chapter.code} path={chapter.path} element={
+              <Suspense fallback={<p className="container-page" role="status">Opening chapter…</p>}>
+                <ModernPhysicsChapter key={chapter.code} chapter={chapter.code} />
+              </Suspense>
+            } />
+          ))}
 
           <Route path="/laws" element={<ChapterLaws />} />
           <Route path="/laws/newtons-laws" element={<NewtonsLaws />} />

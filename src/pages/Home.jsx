@@ -1,8 +1,10 @@
 import { Link, useSearchParams } from 'react-router-dom'
 import { useEffect, useRef } from 'react'
 import { revision } from '../lib/practice-revision.js'
+import { modernProgressKeys, clearModernProgress } from '../lib/modern-progress.js'
+import { modernChapters } from '../data/modern/chapters.js'
 import { motion } from 'framer-motion'
-import { Rocket, Zap, ArrowRight, Sparkles, Target, Thermometer, Hand, Glasses, Atom } from 'lucide-react'
+import { Rocket, Zap, ArrowRight, Sparkles, Target, Thermometer, Hand, Glasses, Atom, Activity, Orbit, CircleDot, Cpu } from 'lucide-react'
 import { useLocalProgress } from '../hooks/useLocalProgress.js'
 
 const chapters = [
@@ -64,15 +66,34 @@ const chapters = [
   },
 ]
 
+const modernIcons = {
+  AC: [Activity, 'from-sky-600 to-blue-700'],
+  AT: [Orbit, 'from-indigo-600 to-violet-700'],
+  NU: [CircleDot, 'from-teal-600 to-emerald-700'],
+  SC: [Cpu, 'from-amber-600 to-orange-700']
+}
+const chapterCards = [...chapters, ...modernChapters.map(chapter => ({
+  to: chapter.path,
+  title: chapter.name,
+  blurb: chapter.blurb,
+  icon: modernIcons[chapter.code][0],
+  color: modernIcons[chapter.code][1],
+  detail: chapter.questionCount + ' MCQs · ' + chapter.diagramCount + ' diagrams'
+}))]
+
 export default function Home() {
   const { stats, resetAll } = useLocalProgress()
   const revisionPanel = useRef(null)
+  const chapterHeading = useRef(null)
   const [params] = useSearchParams()
   useEffect(() => {
     revision.mount(revisionPanel.current)
     if (params.get('practice') === 'clues') {
       revisionPanel.current.scrollIntoView({ block: 'start' })
       revisionPanel.current.querySelector('[data-cr="start"]:not(:disabled)')?.focus({ preventScroll: true })
+    } else if (params.get('browse') === 'chapters') {
+      chapterHeading.current.scrollIntoView({ block: 'start' })
+      chapterHeading.current.focus({ preventScroll: true })
     }
   }, [params])
   const totalAttempted = stats.totalAttempted || 0
@@ -101,17 +122,17 @@ export default function Home() {
             <p className="text-xs uppercase tracking-wider text-brand-100">Your progress</p>
             <p className="text-3xl font-extrabold mt-1">{accuracy}%</p>
             <p className="text-xs text-brand-100">{totalCorrect} / {totalAttempted} correct</p>
-            {totalAttempted > 0 && (
-              <button onClick={() => { resetAll(); revision.reset() }} className="text-[11px] underline text-brand-100 mt-2">Reset progress</button>
+            {(totalAttempted > 0 || modernProgressKeys().length > 0) && (
+              <button onClick={() => { clearModernProgress(); revision.reset(); resetAll() }} className="text-[11px] underline text-brand-100 mt-2">Reset progress</button>
             )}
           </div>
         </div>
       </motion.section>
 
       <div ref={revisionPanel} className="scroll-mt-20" />
-      <h2 className="text-xl font-bold mb-3">Chapters</h2>
+      <h2 ref={chapterHeading} tabIndex={-1} className="text-xl font-bold mb-3 scroll-mt-20">Chapters</h2>
       <div className="grid sm:grid-cols-2 gap-4">
-        {chapters.map((c, i) => {
+        {chapterCards.map((c, i) => {
           const Icon = c.icon
           return (
             <motion.div
@@ -127,7 +148,7 @@ export default function Home() {
                 <h3 className="text-lg font-bold mb-1">{c.title}</h3>
                 <p className="text-sm text-slate-500">{c.blurb}</p>
                 <div className="mt-4 flex items-center justify-between">
-                  <span className="chip">{c.topics} topics</span>
+                  <span className="chip">{c.detail || c.topics + ' topics'}</span>
                   <span className="text-brand-700 font-semibold text-sm inline-flex items-center gap-1">
                     Start <ArrowRight size={16}/>
                   </span>
@@ -140,8 +161,7 @@ export default function Home() {
 
       <div className="mt-8 card p-5 bg-amber-50 border-amber-200">
         <p className="text-sm text-amber-900">
-          <b>Tip:</b> Each topic begins with an everyday <i>analogy</i>, then the formula, then a
-          live simulation you can play with, and finally MCQs & NEET PYQs. Don't rush — understand first, then practice. 🎯
+          For a diagram experiment, choose a setting and predict the result before testing it. Then try the follow-up question on your own.
         </p>
       </div>
     </div>
