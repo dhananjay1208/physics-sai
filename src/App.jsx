@@ -1,5 +1,5 @@
 import { lazy, Suspense } from 'react'
-import { Routes, Route } from 'react-router-dom'
+import { Routes, Route, useMatch } from 'react-router-dom'
 import { modernChapters } from './data/modern/chapters.js'
 import Navbar from './components/layout/Navbar.jsx'
 import Footer from './components/layout/Footer.jsx'
@@ -69,8 +69,14 @@ import GaussianSurfaces from './pages/topics/electrostatics/GaussianSurfaces.jsx
 import ElectrostaticsPYQ from './pages/topics/electrostatics/ElectrostaticsPYQ.jsx'
 
 const ModernPhysicsChapter = lazy(() => import('./pages/ModernPhysicsChapter.jsx'))
+const ApmaPaper = lazy(() => import('./pages/ApmaPaper.jsx'))
 
 export default function App() {
+  if (useMatch('/apma')) return (
+    <Suspense fallback={<p className="container-page" role="status">Opening the APMA paper…</p>}>
+      <ApmaPaper />
+    </Suspense>
+  )
   return (
     <div className="min-h-full flex flex-col">
       <Navbar />

@@ -1,0 +1,857 @@
+[
+  {
+    "id": 1,
+    "twist": "When the applied stresses differ, compare stress divided by stiffness for each wire.",
+    "stem": "Two wires stay within their straight-line elastic range. Wire P has three times the Young’s modulus of wire Q. P is subjected to twice the stress on Q. What is the ratio of their strains, P : Q?",
+    "options": [
+      "3 : 2",
+      "1 : 3",
+      "2 : 3",
+      "6 : 1"
+    ],
+    "answer": 2,
+    "why": "Strain = stress / Young’s modulus. The double stress gives P a factor of 2 in strain. Its threefold stiffness divides that strain by 3. P therefore stretches through 2/3 of the fraction that Q does.",
+    "feedback": [
+      "3 : 2 reverses the requested order. Write strain of P over strain of Q, with the stress factor 2 on top and the stiffness factor 3 below.",
+      "1 : 3 would apply if both wires felt the same stress. The stem gives P twice the stress, so include that extra factor of 2.",
+      "",
+      "6 : 1 multiplies the two factors. Check the meaning of stiffness: for a given stress a stiffer wire has less strain. The factor of 3 belongs underneath."
+    ]
+  },
+  {
+    "id": 2,
+    "twist": "For a cooling process, add the heat released in every stage traversed.",
+    "stem": "At ordinary atmospheric pressure, 3 g of steam at 100°C condenses completely and the water then cools to 40°C. How much heat is released in all? Use 540 cal/g for condensation and 1 cal/(g·°C) for water.",
+    "options": [
+      "1,620 cal",
+      "1,800 cal",
+      "180 cal",
+      "1,440 cal"
+    ],
+    "answer": 1,
+    "why": "Condensing the steam releases 3 × 540 = 1,620 cal. The new liquid cools through 100 − 40 = 60°C, releasing another 3 × 1 × 60 = 180 cal. Both amounts leave the sample, so the total is 1,800 cal.",
+    "feedback": [
+      "1,620 cal covers condensation at 100°C. The words “then cools to 40°C” add a second stage for the liquid.",
+      "",
+      "180 cal covers cooling water through 60°C. The sample begins as steam, so first count the heat it releases while becoming liquid.",
+      "1,440 cal comes from subtracting the cooling term from the condensation term. Follow the heat in each stage: both condensation and cooling release heat to the surroundings."
+    ]
+  },
+  {
+    "id": 3,
+    "twist": "When a wire is reshaped, use its unchanged volume to find its new area first.",
+    "stem": "A uniform wire is reshaped to twice its original length using the same volume of material. Its Young’s modulus stays the same. The same small pulling force is then applied as before. How does the new extension compare with the old extension?",
+    "options": [
+      "Twice as large",
+      "Unchanged",
+      "Half as large",
+      "Four times as large"
+    ],
+    "answer": 3,
+    "why": "For the same amount of material, area × length stays fixed. Doubling length halves the area. In extension = force × length / (area × Young’s modulus), double length gives one factor of 2 and half the area gives another. The extension becomes four times as large.",
+    "feedback": [
+      "Doubling the length alone would double the extension. The phrase “same volume” also makes the new wire thinner, which increases its extension again.",
+      "An unchanged result can come from multiplying length by area. That product gives volume. In the stretching formula area divides the force × length term.",
+      "Half is the new area as a fraction of the old one. The question asks for extra length under a pull. The thinner wire experiences more stress and the longer wire accumulates more extension.",
+      ""
+    ]
+  },
+  {
+    "id": 4,
+    "twist": "Cancel opposing reactive branch currents before including the resistor current.",
+    "stem": "Three ideal branches are in parallel across a sinusoidal AC supply. The coil and capacitor each carry 3 A rms at resonance. A resistor in the third branch carries 4 A rms. What is the supply current?",
+    "options": [
+      "4 A rms",
+      "0 A rms",
+      "10 A rms",
+      "5 A rms"
+    ],
+    "answer": 0,
+    "why": "The coil and capacitor currents are equal in size and opposite in phase. Their sum is zero throughout the cycle. The supply therefore delivers exactly the resistor’s current, 4 A rms.",
+    "feedback": [
+      "",
+      "Zero would be the supply reading with only the coil and capacitor present. Trace the third branch too: its resistor draws 4 A that still has to come from the supply.",
+      "10 A is 3 + 3 + 4. The meters give sizes, while the coil and capacitor currents flow in opposite directions at the same instant. Combine those two with their signs first.",
+      "5 A uses a right triangle with 3 A and 4 A. Its reactive side must use the net coil–capacitor current. Here that side is 3 − 3 = 0 A."
+    ]
+  },
+  {
+    "id": 5,
+    "twist": "Raising both terminals by the same voltage preserves the voltage difference across a junction.",
+    "stem": "Initially, the p-side of a diode is at −1.0 V and the n-side is at −1.2 V. Both potentials are then raised by 2.0 V, with temperature unchanged. What happens to the bias and to the depletion width compared with their initial values?",
+    "options": [
+      "Forward bias, the layer narrows",
+      "Reverse bias, the layer widens",
+      "Forward bias, the width stays the same",
+      "Zero bias, the layer returns to its zero-bias width"
+    ],
+    "answer": 2,
+    "why": "Initially p is 0.2 V above n. Afterwards the p-side is at +1.0 V and the n-side at +0.8 V, so p is still 0.2 V higher. The same forward voltage is acting across the junction and its depletion width stays the same.",
+    "feedback": [
+      "The p-side did rise, but the n-side rose equally. To see whether the layer narrows further, compare p minus n before and after the change.",
+      "A positive reading on the n-side alone cannot decide the bias. After the change the p-side is +1.0 V, still higher than the n-side at +0.8 V.",
+      "",
+      "The change in the difference is zero. The difference itself started at +0.2 V and remains +0.2 V, so the diode still has forward bias."
+    ]
+  },
+  {
+    "id": 6,
+    "twist": "Use the force direction on both sides, even if the graph is flat exactly at the balance point.",
+    "stem": "A particle can move along the x-axis. Its force is F = −kx³ with k positive, and positive F points towards increasing x. Which statement about x = 0 is correct?",
+    "options": [
+      "It is neutral equilibrium because the slope of the force graph is zero there.",
+      "It is stable equilibrium because a small displacement produces a force towards zero.",
+      "It is unstable equilibrium because the force changes sign there.",
+      "It is not equilibrium because a displaced particle feels a force."
+    ],
+    "answer": 1,
+    "why": "At x = 0 the force vanishes. For any small positive x the force is negative, towards the left. For any small negative x it is positive, towards the right. Both pushes point back to zero, making the equilibrium stable.",
+    "feedback": [
+      "The tangent is flat exactly at zero, so that single slope is inconclusive. Try a small positive x and a small negative x to see whether either position has a restoring force.",
+      "",
+      "A force can change sign at a stable or an unstable point. The minus sign in −kx³ makes the arrows point inward on both sides of zero.",
+      "Equilibrium is tested at the specified position, where F = 0. The force after a displacement is the information you use next to decide stability."
+    ]
+  },
+  {
+    "id": 7,
+    "twist": "For a hollow wire, only the metal left in the cross-section carries the pull.",
+    "stem": "A solid wire of diameter 4 mm breaks under an axial pull of 160 N. A hollow wire of the same material has outer diameter 4 mm and inner diameter 2 mm. Assuming the same breaking stress, what is its breaking load?",
+    "options": [
+      "40 N",
+      "80 N",
+      "160 N",
+      "120 N"
+    ],
+    "answer": 3,
+    "why": "The empty core has half the outer diameter, so it occupies (2/4)² = 1/4 of the solid wire’s area. The remaining metal has 3/4 of the original area and carries 160 × 3/4 = 120 N at the same breaking stress.",
+    "feedback": [
+      "40 N is the load the removed core could have carried. The question asks for the remaining metal. Subtract that core contribution from 160 N.",
+      "80 N treats a hole half the diameter as a loss of half the area. The area of a circle uses the square of its diameter, so this hole removes a quarter.",
+      "160 N uses the full outer circle. The word “hollow” means the central circle contains no material to carry tensile stress.",
+      ""
+    ]
+  },
+  {
+    "id": 8,
+    "twist": "Use the change in depth between the two measurements to find the extra pressure.",
+    "stem": "A ball with bulk modulus 2.0 × 10⁸ Pa is lowered from 20 m to 60 m below the same lake surface. What is its approximate additional percentage decrease in volume, relative to its volume at 20 m? Use water density 1,000 kg/m³ and g = 10 m/s².",
+    "options": [
+      "0.20%",
+      "0.30%",
+      "0.002%",
+      "0.40%"
+    ],
+    "answer": 0,
+    "why": "The descent is 60 − 20 = 40 m. The extra pressure is 1,000 × 10 × 40 = 4.0 × 10⁵ Pa. The fractional volume loss is this pressure divided by the bulk modulus, or 0.002. Multiply by 100 to get 0.20%.",
+    "feedback": [
+      "",
+      "0.30% uses all 60 m measured from the surface. The word “additional” sets the first measurement at 20 m, so only the next 40 m contributes.",
+      "0.002 is the fractional loss. The question asks for a percentage, so convert that fraction by multiplying it by 100.",
+      "0.40% follows from adding the two depths and using 80 m. Pressure is already acting at the first reading. Subtract its depth to find the extra pressure."
+    ]
+  },
+  {
+    "id": 9,
+    "twist": "In a series AC loop, decide which reactive drop is larger before recovering an unknown drop.",
+    "stem": "A series RLC circuit has a 13 V rms supply and a 12 V rms drop across its resistor. The inductor drop is 9 V rms and the current lags the supply voltage. What is the capacitor drop?",
+    "options": [
+      "5 V rms",
+      "14 V rms",
+      "4 V rms",
+      "8 V rms"
+    ],
+    "answer": 2,
+    "why": "The resistor drop and net reactive drop form a right triangle. The reactive side is √(13² − 12²) = 5 V. Lagging current means the inductor drop exceeds the capacitor drop, so 9 − capacitor drop = 5. The capacitor drop is 4 V rms.",
+    "feedback": [
+      "5 V is the difference between the coil and capacitor drops. Use the separate 9 V coil reading to find the capacitor’s own drop.",
+      "14 V would put the capacitor 5 V above the inductor. The clue “current lags” requires the coil to be the larger of the two drops.",
+      "",
+      "8 V comes from treating the net reactive drop as 13 − 12 = 1 V. The resistor and net reactive voltages peak a quarter-cycle apart, so first find the missing side of a right triangle."
+    ]
+  },
+  {
+    "id": 10,
+    "twist": "A load on the free end uses part of the pull that the top of the wire can support.",
+    "stem": "A uniform wire weighing 3 N per metre can just support 12 m of its own length when hung vertically. If a 9 N object is attached at the bottom, what is the greatest length of this same wire that can hang without exceeding its breaking stress?",
+    "options": [
+      "3 m",
+      "9 m",
+      "12 m",
+      "15 m"
+    ],
+    "answer": 1,
+    "why": "The top can carry 12 × 3 = 36 N in all. The object takes up 9 N of this capacity, leaving 27 N for the wire itself. Since every metre weighs 3 N, the remaining length can be 27/3 = 9 m.",
+    "feedback": [
+      "Three metres is the wire length whose weight equals the object’s 9 N. That is the length you must remove from the original 12 m.",
+      "",
+      "12 m already takes the top to its limit with no attached object. Add the bottom object’s weight to the wire’s own weight before comparing with 36 N.",
+      "15 m adds the object’s equivalent length to the old limit. The object adds to the pull at the top, so the available wire length must shrink."
+    ]
+  },
+  {
+    "id": 11,
+    "twist": "For a temperature rise, compare intervals directly. The offset cancels when you subtract two readings.",
+    "stem": "An evenly spaced faulty thermometer reads 10 at the ice point and 90 at the steam point. Its reading rises from 30 to 50 during heating. What is the true rise in Celsius temperature?",
+    "options": [
+      "16°C",
+      "50°C",
+      "20°C",
+      "25°C"
+    ],
+    "answer": 3,
+    "why": "The full faulty span is 90 − 10 = 80 divisions for a 100°C rise. This heating covers 50 − 30 = 20 divisions, or a quarter of that span. The true rise is 100/4 = 25°C.",
+    "feedback": [
+      "16°C multiplies the rise by 80/100. One faulty division is larger than one Celsius degree here, so use 100/80 Celsius degrees per division.",
+      "50°C is the true final temperature corresponding to the final reading of 50. The question asks how much the temperature rose from the earlier reading of 30.",
+      "20 is the rise on the faulty scale. Its 80 divisions cover 100 Celsius degrees, so the Celsius rise needs a scale conversion.",
+      ""
+    ]
+  },
+  {
+    "id": 12,
+    "twist": "After finding the melted ice, add it to the liquid and subtract it from the original ice.",
+    "stem": "In an insulated cup, 250 g of water at 20°C is mixed with 100 g of ice already at 0°C. Ignore the cup’s heat capacity. Use 1 cal/(g·°C) for water and 80 cal/g to melt ice. Which final pair gives the mass of liquid water followed by the mass of ice?",
+    "options": [
+      "312.5 g, 37.5 g",
+      "287.5 g, 62.5 g",
+      "350 g, 0 g",
+      "250 g, 100 g"
+    ],
+    "answer": 0,
+    "why": "The warm water releases 250 × 1 × 20 = 5,000 cal on cooling to 0°C. The ice already starts at 0°C, so this melts 5,000/80 = 62.5 g. Liquid water becomes 250 + 62.5 = 312.5 g. The remaining ice is 100 − 62.5 = 37.5 g.",
+    "feedback": [
+      "",
+      "62.5 g is the ice that melted, so it belongs in the liquid amount. The ice still left is the original 100 g minus those 62.5 g.",
+      "Melting every gram would need 100 × 80 = 8,000 cal. Compare that with the 5,000 cal the warm water can release before it reaches 0°C.",
+      "These are the starting masses. In the insulated cup the warm water’s lost heat must go somewhere, and the ice already at 0°C can use it for melting."
+    ]
+  },
+  {
+    "id": 13,
+    "twist": "If the required melt mass also changes, find the new melting rate before comparing times.",
+    "stem": "At steady state, heat through a cylindrical rod melts 6 g of ice in 20 s. A replacement rod has twice the radius, with the same length, material and end temperatures. How long will it take to melt 12 g of ice?",
+    "options": [
+      "5 s",
+      "10 s",
+      "20 s",
+      "40 s"
+    ],
+    "answer": 1,
+    "why": "The old rate is 6/20 = 0.3 g/s. Doubling the radius gives four times the area, so heat delivery and melting rate rise fourfold to 1.2 g/s. The time to melt the requested 12 g is 12/1.2 = 10 s.",
+    "feedback": [
+      "5 s is the new time for the original 6 g. The target in the last sentence has doubled to 12 g, so allow twice that time.",
+      "",
+      "20 s would follow if doubling radius only doubled the heat rate. Use the area of the rod’s circular end. Its area grows by a factor of four.",
+      "40 s doubles the old time for twice the ice while keeping the old rate. The wider replacement rod delivers more heat each second."
+    ]
+  },
+  {
+    "id": 14,
+    "twist": "Branches between the same two points share a temperature drop. Compare the reciprocals of their thermal resistances to split the heat flow.",
+    "stem": "At steady state, heat reaching P can go straight to Q through a rod of thermal resistance 2 K/W or through a bent rod of thermal resistance 6 K/W. These are the only paths. If 8 W in total reaches P, what heat flow goes through the bent rod?",
+    "options": [
+      "6 W",
+      "4 W",
+      "8 W",
+      "2 W"
+    ],
+    "answer": 3,
+    "why": "Both paths start at P and end at Q, so both have the same temperature drop. Heat flow equals drop divided by thermal resistance. The 2 K/W straight path therefore carries three times as much as the 6 K/W bent path. Split 8 W in a 3 : 1 ratio: the bent path carries 8/4 = 2 W.",
+    "feedback": [
+      "6 W is the share of the easier straight path. Look at which branch the question names: the bent rod has the larger resistance and carries the smaller share.",
+      "Equal sharing would require equal thermal resistances. Both paths have the same temperature drop, but the stated resistances are 2 and 6 K/W.",
+      "8 W reaches the fork before the heat splits. Each path has a finite resistance, so some heat travels along the straight rod as well.",
+      ""
+    ]
+  },
+  {
+    "id": 15,
+    "twist": "At a series limit the starting level becomes very large, while the ending level stays fixed.",
+    "stem": "In hydrogen the first Balmer line, 3 → 2, has wavelength 656 nm. At the Balmer series limit the electron drops from a very high level to level 2. Use 1/λ = R(1/f² − 1/i²), where i and f are the starting and ending level numbers and R is the same for both lines. Approximately what is the limiting wavelength?",
+    "options": [
+      "1,181 nm",
+      "656 nm",
+      "364 nm",
+      "0 nm"
+    ],
+    "answer": 2,
+    "why": "For 3 → 2 the bracket is 1/4 − 1/9 = 5/36. At the limit only the starting-level term approaches zero, leaving 1/4. Wavelength varies inversely with the bracket, so the limiting wavelength is 656 × (5/36)/(1/4) ≈ 364 nm.",
+    "feedback": [
+      "1,181 nm uses the energy-gap ratio in the same direction for wavelength. The larger gap at the limit gives a shorter wavelength, so reverse that ratio.",
+      "Both jumps end at level 2, but the upper level changes. Recalculate the second term of the bracket for a very high starting level.",
+      "",
+      "Only the starting-level term 1/i² tends to zero. The ending-level term stays at 1/4, so the gap and its corresponding wavelength both stay finite."
+    ]
+  },
+  {
+    "id": 16,
+    "twist": "For an OR gate, mark every interval in which at least one input is high. Count an overlap once.",
+    "stem": "An ideal OR gate receives two pulses. A is high from 1 ms to 5 ms. B is high from 3 ms to 9 ms. Each input is low outside its own high interval. For how long in total is the output high?",
+    "options": [
+      "2 ms",
+      "6 ms",
+      "8 ms",
+      "10 ms"
+    ],
+    "answer": 2,
+    "why": "A turns the output on at 1 ms. B is already high when A falls at 5 ms, so the output stays on until B falls at 9 ms. The resulting pulse lasts 9 − 1 = 8 ms.",
+    "feedback": [
+      "The 2 ms from 3 to 5 ms is the overlap. An AND gate would count just that interval. The word OR means the intervals with only A high or only B high count as well.",
+      "6 ms is the length of the B pulse alone. A rises at 1 ms, two milliseconds before B starts. Include that earlier high interval.",
+      "",
+      "Adding A’s 4 ms to B’s 6 ms counts the interval from 3 to 5 ms twice. Subtract that shared interval once."
+    ]
+  },
+  {
+    "id": 17,
+    "twist": "When the data are component voltages, subtract the coil and capacitor voltages first. Use the supply voltage as the diagonal of the voltage triangle.",
+    "stem": "In a sinusoidally driven series LCR circuit, the supply voltage has a peak of 50 V. The peak voltages across the ideal coil and capacitor are 50 V and 20 V respectively. The resistance is 10 Ω. What is the peak current?",
+    "options": [
+      "4 A",
+      "5 A",
+      "3 A",
+      "2 A"
+    ],
+    "answer": 0,
+    "why": "The coil and capacitor voltages oppose each other, leaving a net reactive voltage of 50 − 20 = 30 V. That voltage is a quarter-cycle out of step with the resistor voltage. The voltage triangle gives Vᵣ = √(50² − 30²) = 40 V. The peak current is 40/10 = 4 A.",
+    "feedback": [
+      "",
+      "50/10 would work if the resistor had the full supply voltage. The coil and capacitor voltages in this question are unequal. Find the resistor’s share of the 50 V supply using the voltage triangle.",
+      "The 30 V difference belongs to the coil and capacitor together. Ohm’s law for the 10 Ω resistor uses the voltage across the resistor. Find that voltage from the remaining side of the triangle.",
+      "Subtracting the 30 V reactive voltage directly from 50 V treats both voltages as pointing in the same direction. The resistor and net reactive voltages form a right angle, so subtract their squares to find the missing side."
+    ]
+  },
+  {
+    "id": 18,
+    "twist": "Use coil voltage divided by resistor voltage for the tangent. In a series RL circuit, current peaks later than the supply voltage.",
+    "stem": "In a series circuit containing a resistor and an ideal inductor, AC voltmeters read 18 V across the resistor and 24 V across the inductor. Approximately how is the current phased relative to the supply voltage?",
+    "options": [
+      "It leads by 53°.",
+      "It lags by 37°.",
+      "It leads by 37°.",
+      "It lags by 53°."
+    ],
+    "answer": 3,
+    "why": "The resistor voltage is in step with current, so it forms the base of the voltage triangle. The coil voltage forms the height. Thus tan φ = 24/18 = 4/3 and φ ≈ 53°. The coil makes the supply voltage peak first, so current lags.",
+    "feedback": [
+      "24/18 does give tan 53°. Now check the components: the second component is an inductor. Its voltage leads current, so the current peaks later.",
+      "Lag is the right direction. The 37° angle comes from 18/24. Measure the angle from the current direction, which is the direction of the resistor voltage, so the 18 V side belongs in the denominator.",
+      "18/24 gives the angle measured from the coil-voltage side. Measure from the resistor-voltage side using 24/18, then use the inductor to determine which waveform peaks later.",
+      ""
+    ]
+  },
+  {
+    "id": 19,
+    "twist": "Energy supplied by the force adds to the kinetic energy the particle already had. Recover speed from the final kinetic energy.",
+    "stem": "A 2 kg particle is moving at 3 m/s. Its only force acts along its motion and has magnitude F = K/v, where v is the instantaneous speed and K = 8 W. What is its speed 2 s later?",
+    "options": [
+      "4 m/s",
+      "5 m/s",
+      "7 m/s",
+      "25 m/s"
+    ],
+    "answer": 1,
+    "why": "The power is Fv = K = 8 W. In 2 s the force adds 16 J. The particle started with ½ × 2 × 3² = 9 J, so its final kinetic energy is 25 J. For this 2 kg mass, ½mv² = 25 J gives v = 5 m/s.",
+    "feedback": [
+      "A 2 kg mass has 16 J of kinetic energy at 4 m/s. Here 16 J is the gain. The phrase “moving at 3 m/s” gives another 9 J that was already present.",
+      "",
+      "Adding 4 m/s to the initial 3 m/s treats a gain in energy as a separate speed that can be added. Add 16 J to the initial kinetic energy first, then take the square root to find the final speed.",
+      "25 is the final kinetic energy in joules. For a 2 kg particle its numerical value equals the square of the speed in SI units. Take the square root before choosing a speed."
+    ]
+  },
+  {
+    "id": 20,
+    "twist": "When the wires are made of different materials, compare both breaking stress and area. A diameter ratio must be squared to give an area ratio.",
+    "stem": "Wire A of circular cross-section breaks under a pull of W. Wire B has twice its diameter but is made of a material with half its breaking stress. Ignoring the wires’ own weights, what pull breaks wire B?",
+    "options": [
+      "2W",
+      "W",
+      "4W",
+      "8W"
+    ],
+    "answer": 0,
+    "why": "Doubling diameter multiplies cross-sectional area by four. Breaking load is breaking stress times area. Wire B can carry half as much force per unit area, but has four times the area. Its breaking load is ½ × 4W = 2W.",
+    "feedback": [
+      "",
+      "This follows if doubling the diameter is treated as doubling the area. A circular cross-section has area proportional to diameter squared. Apply the fourfold area change and the stated stress change.",
+      "4W accounts for the larger cross-section only. The words “half its breaking stress” mean each unit of that larger area carries only half as much force at failure.",
+      "Dividing the fourfold area factor by one half gives 8. Breaking stress multiplies area in F = σA, so halving that stress reduces the load from the value for equally strong material."
+    ]
+  },
+  {
+    "id": 21,
+    "twist": "A temperature drop across a layer is a difference. Add or subtract it from the appropriate outer-face reading to find the junction temperature.",
+    "stem": "Two slabs of equal thickness and area are in perfect thermal contact. Their conductivities are k and 2k. The outer face of the k slab is held at 80°C and the outer face of the 2k slab at 20°C. In steady state with no side losses, what is the temperature of their common face?",
+    "options": [
+      "60°C",
+      "50°C",
+      "40°C",
+      "20°C"
+    ],
+    "answer": 2,
+    "why": "The same heat per second crosses both slabs. The k slab has twice the thermal resistance of the 2k slab, so it takes twice the temperature drop. Split the total 60°C drop into 40°C across k and 20°C across 2k. From the hot face the junction is 80 − 40 = 40°C.",
+    "feedback": [
+      "This puts the smaller 20°C drop across the hot k slab. Compare the stated conductivities: the poorer conductor k needs the larger drop to pass the same heat.",
+      "50°C is the mean of the two outer temperatures. Equal thickness and area alone do not give equal drops. Here the thermal resistances differ because one slab has twice the conductivity.",
+      "",
+      "20°C is the cold outer face and is also the size of the drop across the better conductor. The common face is warmer than the cold outer face by that drop."
+    ]
+  },
+  {
+    "id": 22,
+    "twist": "If both ice and water remain at the end, the mixture is at 0°C. The condensed steam can cool all the way to that temperature.",
+    "stem": "In an insulated vessel at normal pressure, 1 g of steam at 100°C is mixed with 10 g of ice at 0°C. The latent heats of condensation and fusion are 540 cal/g and 80 cal/g respectively. Water’s specific heat is 1 cal/(g·°C). How much ice remains when equilibrium is reached?",
+    "options": [
+      "8 g",
+      "3.25 g",
+      "0 g",
+      "2 g"
+    ],
+    "answer": 3,
+    "why": "To melt all the ice would require 10 × 80 = 800 cal. Even if the steam condenses and its water cools to 0°C, it supplies only 540 + 100 = 640 cal, so some ice remains. That heat melts 640/80 = 8 g. The remaining ice is 10 − 8 = 2 g.",
+    "feedback": [
+      "8 g is the amount melted by 640 cal. The question asks for the ice that remains. Subtract the melted mass from the initial 10 g.",
+      "Using 540 cal alone melts 6.75 g and leaves 3.25 g. Since ice remains, the liquid formed from steam also cools from 100°C to 0°C and releases another 100 cal.",
+      "Test whether the single gram of steam can melt all 10 g of ice. Even after cooling to 0°C, its 640 cal falls short of the 800 cal needed.",
+      ""
+    ]
+  },
+  {
+    "id": 23,
+    "twist": "For a signed temperature gradient, keep the earlier and later positions in the same order in numerator and denominator. Convert the distance to the unit requested.",
+    "stem": "Along a uniform rod, x increases from the hot end towards the cold end. In steady state the temperature is 100°C at x = 0 and 60°C at x = 0.40 m. The temperature profile between these points is linear. What is the signed temperature gradient in °C/cm?",
+    "options": [
+      "+1°C/cm",
+      "−1°C/cm",
+      "−100°C/cm",
+      "−0.01°C/cm"
+    ],
+    "answer": 1,
+    "why": "Temperature changes by 60 − 100 = −40°C as x increases by 0.40 m = 40 cm. The signed gradient is therefore −40/40 = −1°C/cm. The negative sign records that temperature falls as x increases.",
+    "feedback": [
+      "+1°C/cm is the magnitude. The word “signed” and the direction of increasing x mean a drop along the rod must carry a negative sign.",
+      "",
+      "−40/0.40 gives −100°C per metre. The requested unit is per centimetre. A centimetre is one hundredth of a metre, so the change per centimetre is one hundredth as large.",
+      "Once 0.40 m is converted to 40 cm, −40°C divided by 40 cm already has the requested unit. Dividing by 100 again converts the distance twice."
+    ]
+  },
+  {
+    "id": 24,
+    "twist": "After changing a circuit component, check resonance again at the driving frequency. The old resonant frequency need not be the new one.",
+    "stem": "A series LCR circuit is initially at resonance. An identical capacitor is then connected in parallel with the original capacitor. This capacitor pair remains in series with the same coil and resistor, and the supply frequency stays fixed. Which statement is correct?",
+    "options": [
+      "The coil reactance is twice the pair’s reactance. Current lags the supply voltage.",
+      "The coil reactance is twice the pair’s reactance. Current leads the supply voltage.",
+      "The pair’s reactance is twice the coil reactance. Current leads the supply voltage.",
+      "The reactances are equal. Current is in phase with the supply voltage."
+    ],
+    "answer": 0,
+    "why": "The parallel pair has twice the original capacitance. At fixed frequency, capacitive reactance is inversely proportional to capacitance, so the pair has half the original reactance. The coil keeps its old value, twice the pair’s reactance. The circuit is now inductive, so current lags.",
+    "feedback": [
+      "",
+      "The size comparison is correct. Once the coil has the larger reactance, the circuit is inductive. Current reaches its peak later than the supply voltage.",
+      "A pair of identical capacitors in series would have half the original capacitance. Here the connection is parallel, so capacitance doubles and the capacitor reactance halves.",
+      "The original circuit was at resonance before the change. The supply frequency stays fixed while capacitance doubles. Compute the new capacitor reactance and compare it with the unchanged coil reactance."
+    ]
+  },
+  {
+    "id": 25,
+    "twist": "Equal increases in length do not require equal starting lengths. The metal with the larger expansion coefficient needs a shorter piece to give the same increase.",
+    "stem": "A freely expanding 40 cm rod consists of two pieces, A and B, joined end to end. A’s coefficient of linear expansion is three times B’s. Both undergo the same uniform temperature rise, and the two pieces increase in length by equal amounts. What was the original length of A?",
+    "options": [
+      "20 cm",
+      "30 cm",
+      "40/3 cm",
+      "10 cm"
+    ],
+    "answer": 3,
+    "why": "Each centimetre of A expands three times as much as a centimetre of B. For their total increases to match, B must start three times as long as A. Divide the full 40 cm into four equal parts. A accounts for one part, or 10 cm.",
+    "feedback": [
+      "Equal original lengths would give A three times B’s extension for this temperature rise. The stem makes the extensions equal instead, so the lengths must compensate for the different coefficients.",
+      "30 cm makes A the longer part even though it expands more per centimetre. To keep the increases equal, the metal with the larger coefficient must occupy the shorter length.",
+      "40/3 gives one third of the whole rod. The relation from equal expansion is that A is one third as long as B. Add A and B to get the whole length before dividing.",
+      ""
+    ]
+  },
+  {
+    "id": 26,
+    "twist": "Bulk modulus uses fractional volume change. For a tiny uniform change of a sphere’s diameter, the fractional volume change is about three times the fractional diameter change.",
+    "stem": "A uniform pressure increase of 6.0 × 10⁶ Pa reduces the diameter of a solid sphere by 0.10%. The compression is small and uniform. What is the approximate bulk modulus of the material?",
+    "options": [
+      "6 × 10⁹ Pa",
+      "2 × 10⁹ Pa",
+      "2 × 10⁷ Pa",
+      "6 × 10¹⁵ Pa"
+    ],
+    "answer": 1,
+    "why": "Diameter becomes 0.999 of its initial value. Because V is proportional to diameter cubed, the volume becomes (0.999)³ ≈ 0.997 of its initial value. The fractional volume decrease is about 0.003, so B ≈ (6.0 × 10⁶)/0.003 = 2 × 10⁹ Pa.",
+    "feedback": [
+      "Dividing pressure by 0.001 uses the diameter strain directly. The question asks for bulk modulus, so use volume strain. For a small uniform compression it is about three times the diameter strain.",
+      "",
+      "This treats a 0.30% volume decrease as a fraction of 0.30. Divide by 100 to turn that percentage into 0.003 before dividing the pressure by it.",
+      "Cubing the small fractional decrease 0.001 gives 10⁻⁹. The quantity to cube is the diameter ratio that remains, 0.999. Subtract its cube from 1 to find the volume fraction lost."
+    ]
+  },
+  {
+    "id": 27,
+    "twist": "When an input wire has an inverter before a split, both downstream branches receive the inverted bit. Keep the external B and the internal bit distinct.",
+    "stem": "A digital circuit forms D = NOT B. The inputs A and D then feed an OR gate and also a NAND gate. The two gate outputs feed a final AND gate. For which external inputs A and B is the final output 1?",
+    "options": [
+      "Whenever A and B differ",
+      "Only when A = 1 and B = 1",
+      "Whenever A and B are equal",
+      "Only when A = 0 and B = 0"
+    ],
+    "answer": 2,
+    "why": "The two branches together demand at least one high input (OR) but reject two high inputs (NAND). Thus A and D must differ. Since D is the opposite of B, A and D differ precisely when A equals B. Both external pairs 00 and 11 work.",
+    "feedback": [
+      "The OR-and-NAND combination does accept different inputs at its two internal terminals. Its second terminal receives D = NOT B. Convert the internal condition back to the external inputs.",
+      "The pair 11 does work: D becomes 0 and the internal inputs are 1 and 0. Test external 00 too. Then D becomes 1 and the internal inputs are 0 and 1, which also works.",
+      "",
+      "The pair 00 works, but the word “only” rules out other pairs. For external 11, D becomes 0, so the internal inputs are 1 and 0. Both the OR and the NAND outputs are then high."
+    ]
+  },
+  {
+    "id": 28,
+    "twist": "If the strain gauge was reset after preloading, use the rise between two data points divided by the run. A stress reading divided by its plotted strain can mislead.",
+    "stem": "A wire is already stretched when its strain gauge is set to zero, subtracting a constant offset from the displayed strain. Two points read from the straight part of its stress–strain graph are (strain 1.0 × 10⁻⁴, stress 30 MPa) and (strain 3.0 × 10⁻⁴, stress 50 MPa). What is Young’s modulus?",
+    "options": [
+      "3.0 × 10¹¹ Pa",
+      "1.67 × 10¹¹ Pa",
+      "1.0 × 10⁷ Pa",
+      "1.0 × 10¹¹ Pa"
+    ],
+    "answer": 3,
+    "why": "The gauge reset shifts the horizontal zero, but the slope stays the same. Use the stress rise of 20 MPa = 20 × 10⁶ Pa and the additional strain difference of 2 × 10⁻⁴. The slope is (20 × 10⁶)/(2 × 10⁻⁴) = 1.0 × 10¹¹ Pa.",
+    "feedback": [
+      "30 MPa divided by 1.0 × 10⁻⁴ gives this value. The wording says the plotted strain is additional strain after preloading. Use the change from the first point to the second.",
+      "50 MPa divided by 3.0 × 10⁻⁴ uses only the second plotted point. The graph has an offset because the gauge was reset, so find its slope with two points.",
+      "The difference in the tick numbers is 2, but the difference in actual strain is 2 × 10⁻⁴. Include the multiplier when you divide the stress increase by the strain increase.",
+      ""
+    ]
+  },
+  {
+    "id": 29,
+    "twist": "For a temperature change, divide by the scale’s interval ratio. Subtract final minus initial if the sign of the change is requested.",
+    "stem": "On a linear scale X, water freezes at 50°X and boils at 200°X at normal pressure. A sample cools from 95°X to 65°X. What is its Celsius temperature change, defined as final minus initial?",
+    "options": [
+      "−20°C",
+      "+20°C",
+      "−45°C",
+      "−30°C"
+    ],
+    "answer": 0,
+    "why": "A 150-degree interval on the X scale corresponds to 100 Celsius degrees. The observed X-scale change is 65 − 95 = −30 degrees. The Celsius change is −30 × (100/150) = −20°C. The 50°X offset cancels when taking a difference.",
+    "feedback": [
+      "",
+      "The magnitude of 20 degrees is right. The sample cools, and the question specifies final minus initial, so the signed change must be negative.",
+      "Multiplying by 150/100 converts a Celsius interval into an X interval. The given interval is in X degrees, so use the inverse factor, 100/150.",
+      "−30 is the change read on the X scale. Because its freezing-to-boiling interval covers 150 marks, each X degree corresponds to only 100/150 of a Celsius degree."
+    ]
+  },
+  {
+    "id": 30,
+    "twist": "Look for a specified forward voltage before treating a conducting diode as a wire. Only the remaining voltage appears across its series resistor.",
+    "stem": "A 6.0 V battery is connected across two parallel branches. Each branch contains a 3.0 Ω resistor in series with a diode. One diode faces the conducting direction and the other is reverse-biased. A conducting diode drops a constant 0.60 V and reverse current is negligible. What current does the battery supply?",
+    "options": [
+      "2.0 A",
+      "1.8 A",
+      "3.6 A",
+      "0.9 A"
+    ],
+    "answer": 1,
+    "why": "The reverse-biased branch carries negligible current. In the conducting branch, the resistor has 6.0 − 0.60 = 5.40 V across it. Its current is 5.40/3.0 = 1.8 A. Since this is the only conducting branch, the battery supplies 1.8 A.",
+    "feedback": [
+      "6.0/3.0 would give 2.0 A for an ideal diode with zero forward drop. This question specifies a 0.60 V drop, so subtract that voltage before dividing by 3.0 Ω.",
+      "",
+      "This counts two branches of 1.8 A each. The diodes face opposite directions. With the battery polarity given, only the forward-biased branch carries appreciable current.",
+      "Using 3.0 + 3.0 Ω would require both resistors in the same current path. The branches are in parallel, and the reverse-biased diode opens its branch. Only a single 3.0 Ω resistor limits the current."
+    ]
+  },
+  {
+    "id": 31,
+    "twist": "At a fixed frequency, equal coil and capacitor voltage readings mean their reactances match.",
+    "stem": "An ideal coil, capacitor and resistor are in series. An AC ammeter reads 2 A RMS. The voltages across the coil and capacitor are 24 V RMS and 40 V RMS respectively. The frequency and capacitor stay fixed. How should the coil reactance change to make the supply voltage and current peak together?",
+    "options": [
+      "Decrease it by 8 Ω",
+      "Increase it by 16 Ω",
+      "Increase it by 8 Ω",
+      "Increase it by 20 Ω"
+    ],
+    "answer": 2,
+    "why": "The same 2 A flows through both parts. Their reactances are 24/2 = 12 Ω and 40/2 = 20 Ω. For the peaks to line up they must be equal, so the coil needs another 20 − 12 = 8 Ω.",
+    "feedback": [
+      "Dividing the 16 V gap by 2 A gives 8 Ω, but check its direction. The coil has the smaller voltage at the same current, so its reactance must rise.",
+      "Subtracting the two meter readings gives 16 V. The question asks for a change in ohms. Divide that voltage gap by the shared 2 A.",
+      "",
+      "The capacitor sets a target of 40/2 = 20 Ω. The question asks for the change in the coil, which already has 24/2 = 12 Ω."
+    ]
+  },
+  {
+    "id": 32,
+    "twist": "When counting logic states, apply every gate condition before counting the successful rows.",
+    "stem": "In a logic circuit, A and B feed an OR gate. Its output and a third input C feed the final AND gate. Each of the eight combinations of A, B and C is applied once. What fraction of the combinations makes the final output 1?",
+    "options": [
+      "3/4",
+      "3/8",
+      "1/2",
+      "1/8"
+    ],
+    "answer": 1,
+    "why": "C must be 1. Among the four rows with C = 1, the upper pair can be 01, 10 or 11 to make the OR output 1. These are three successful rows among eight.",
+    "feedback": [
+      "Three of the four A,B pairs switch on the OR gate. Each pair occurs twice, once for each value of C. Only the row with C = 1 passes the final AND gate.",
+      "",
+      "Four of the eight rows have C = 1. In the row A = 0, B = 0, C = 1, the upper gate still gives 0, so one of those four fails.",
+      "This counts only the all-ones row. The upper gate is OR, so the rows with exactly one upper input high also work when C = 1."
+    ]
+  },
+  {
+    "id": 33,
+    "twist": "For the same heat, a lower heating rate needs a longer time. Calculate the rate ratio before using the times.",
+    "stem": "A steady 2 A current passes through a resistor for 4 s. An identical resistor carries a 50 Hz sinusoidal current with a peak of 2 A. For how long must the sinusoidal current run to produce the same heat?",
+    "options": [
+      "2 s",
+      "4 s",
+      "4√2 s",
+      "8 s"
+    ],
+    "answer": 3,
+    "why": "The DC heating rate is 2²R = 4R. For the sine wave the effective current is 2/√2 A and its average heating rate is 2R. The AC resistor heats half as fast, so it takes twice the time, or 8 s.",
+    "feedback": [
+      "Halving 4 s uses the rate ratio in the same direction as time. The question holds the heat fixed, so half the heating rate requires twice as long.",
+      "Equal times would work for equal effective currents. The 2 A AC value is marked “peak”, while the DC current stays at 2 A.",
+      "This multiplies time by the ratio of effective currents, √2. The heating rate depends on current squared, so square that ratio before comparing times.",
+      ""
+    ]
+  },
+  {
+    "id": 34,
+    "twist": "Parallel wires with different areas can share the same strain while carrying different forces.",
+    "stem": "Two equally long wires of the same material, one with area A and the other with area 2A, hang side by side between rigid horizontal plates. The plates stay parallel as they are pulled apart, so the wires stretch equally. A wire of area A breaks at force F. What total force brings this pair to the breaking stress?",
+    "options": [
+      "3F",
+      "2F",
+      "F",
+      "5F"
+    ],
+    "answer": 0,
+    "why": "Equal length and equal stretch give the two wires the same strain. At their common breaking stress the narrow wire carries F and the wire with twice the area carries 2F. The plates support their sum, 3F.",
+    "feedback": [
+      "",
+      "Counting two wires as F + F assumes identical cross-sectional areas. The second wire has area 2A, so at the same stress it carries 2F.",
+      "F is the limit of the narrow wire alone. The plates pull on two side-by-side wires at the same time, so include the force in the thicker wire as well.",
+      "F + 4F would follow if the second wire’s diameter were doubled. Here the stated factor of two already describes area."
+    ]
+  },
+  {
+    "id": 35,
+    "twist": "Match the force direction to the displacement. A sideways shift divided by block height is a shear strain.",
+    "stem": "A rubber block is 4.0 cm tall, and its lower face is fixed. A force along its upper face shifts that face sideways by 2.0 mm. The shear stress is 0.20 MPa. In the small elastic deformation approximation, what is its shear modulus?",
+    "options": [
+      "0.010 MPa",
+      "0.40 MPa",
+      "4.0 MPa",
+      "0.20 MPa"
+    ],
+    "answer": 2,
+    "why": "Write the height as 40 mm. The sideways shift is 2/40 = 0.05 of that height, so the shear strain is 0.05. Shear modulus = shear stress / shear strain = 0.20/0.05 = 4.0 MPa.",
+    "feedback": [
+      "0.20 × 0.05 = 0.010. The modulus tells how much stress is needed per unit strain, so divide by the strain.",
+      "Using 2/4 for strain gives 0.5, and 0.20/0.5 gives 0.40. The stem mixes millimetres and centimetres. Convert the 4.0 cm height to 40 mm.",
+      "",
+      "0.20 MPa is the applied shear stress. To find the material’s modulus, use how far the top moves relative to the block’s height."
+    ]
+  },
+  {
+    "id": 36,
+    "twist": "Identify the pair of components inside the voltmeter leads before deciding how their voltages add.",
+    "stem": "A series RLC circuit is at resonance with R = 6 Ω and coil and capacitor reactances of 8 Ω each. The current is 2 A RMS. An ideal voltmeter is connected across only the resistor and coil together. What does it read?",
+    "options": [
+      "0 V",
+      "20 V",
+      "28 V",
+      "4 V"
+    ],
+    "answer": 1,
+    "why": "The resistor voltage is 2 × 6 = 12 V RMS. The coil voltage is 2 × 8 = 16 V RMS. These are a quarter-cycle apart, so their combined reading is √(12² + 16²) = 20 V RMS.",
+    "feedback": [
+      "A zero reading applies across the coil and capacitor together at resonance. The stated meter spans the resistor and coil.",
+      "",
+      "12 + 16 = 28 assumes both voltage peaks occur together. Across a resistor and coil the peaks are a quarter-cycle apart, so use the right-triangle sum.",
+      "16 − 12 = 4 assumes the two voltage waves are opposite. Opposite voltages occur for a coil and capacitor. This pair includes a resistor."
+    ]
+  },
+  {
+    "id": 37,
+    "twist": "Count one hole and one conduction electron for each new electron–hole pair.",
+    "stem": "An electrically neutral, pure semiconductor initially contains 1.5 × 10¹² conduction electrons. A light pulse creates 5.0 × 10¹¹ additional electron–hole pairs. No carriers escape or recombine. Immediately afterwards, how many holes are present, and how has the net charge of the sample changed?",
+    "options": [
+      "1.0 × 10¹² holes, net charge unchanged",
+      "2.0 × 10¹² holes, net charge becomes positive",
+      "2.5 × 10¹² holes, net charge unchanged",
+      "2.0 × 10¹² holes, net charge unchanged"
+    ],
+    "answer": 3,
+    "why": "The pure sample starts with one hole for each conduction electron, so it has 1.5 × 10¹² holes. Each new pair adds one hole. The total is 1.5 × 10¹² + 0.5 × 10¹² = 2.0 × 10¹² holes. Each added positive hole is balanced by a negative electron.",
+    "feedback": [
+      "Subtracting 0.5 × 10¹² holes would describe recombination. The pulse creates pairs, so the hole count rises.",
+      "The hole count is right. The words “electron–hole pairs” mean an electron is created as a mobile carrier alongside each hole, keeping the total charge unchanged.",
+      "This adds both members of each pair to the hole count. Each pair contributes just one hole. The other member is a conduction electron.",
+      ""
+    ]
+  },
+  {
+    "id": 38,
+    "twist": "An insulated end carries zero steady heat current. Remove its branch from the heat balance.",
+    "stem": "Four identical arms meet at a junction and their sides are insulated. Initially their far ends are held at 100°C, 0°C, 50°C and 50°C. The 0°C bath is removed and that far end is perfectly insulated. The other three end temperatures stay fixed. What is the new steady junction temperature?",
+    "options": [
+      "50°C",
+      "75°C",
+      "About 66.7°C",
+      "100°C"
+    ],
+    "answer": 2,
+    "why": "In the new steady state the arm with an insulated end takes no heat from the junction. The remaining three arms conduct equally well. Their temperatures therefore enter with equal weights: (100 + 50 + 50)/3 ≈ 66.7°C.",
+    "feedback": [
+      "This retains 0°C as a fixed end and averages all four original temperatures. The bath was removed, so that arm can no longer carry heat away.",
+      "Averaging 100°C and 50°C gives 75°C. There are two separate arms held at 50°C, each carrying heat away from the centre.",
+      "",
+      "Removing the coldest bath still leaves two ends held at 50°C. At a 100°C junction those arms would carry heat away while the 100°C arm supplied none."
+    ]
+  },
+  {
+    "id": 39,
+    "twist": "For a rectifier with an RMS input, find the sine-wave peak before using the formula for average output.",
+    "stem": "A 12 V RMS sinusoidal source feeds an ideal half-wave rectifier with no filter. The diode passes the positive pulses. What is the average output voltage over complete cycles?",
+    "options": [
+      "About 5.4 V",
+      "About 3.8 V",
+      "About 10.8 V",
+      "About 8.5 V"
+    ],
+    "answer": 0,
+    "why": "The source peak is 12√2 V. One positive sine lobe and a zero half-cycle have whole-cycle mean peak/π, giving 12√2/π ≈ 5.4 V.",
+    "feedback": [
+      "",
+      "12/π ≈ 3.8 treats 12 V as a peak. The input is marked RMS, so multiply by √2 first.",
+      "2 × 12√2/π ≈ 10.8 would be the average for positive full-wave output. A half-wave rectifier has a zero interval for half of every cycle.",
+      "12√2/2 ≈ 8.5 is the RMS value of the half-wave output. The word “average” asks for its DC component."
+    ]
+  },
+  {
+    "id": 40,
+    "twist": "Reserve the Zener’s required minimum current before working out how much the load can draw.",
+    "stem": "A 12 V supply feeds a 5 V Zener and a parallel load through a 350 Ω series resistor. The Zener will maintain 5 V only while its own current is at least 4 mA. What is the smallest load resistance for which regulation is possible?",
+    "options": [
+      "250 Ω",
+      "1,250 Ω",
+      "750 Ω",
+      "312.5 Ω"
+    ],
+    "answer": 3,
+    "why": "With 5 V across the load, the series resistor drops 7 V and supplies 7/350 = 20 mA. Reserve 4 mA for the Zener, leaving at most 16 mA for the load. The smallest load resistance is 5/0.016 = 312.5 Ω.",
+    "feedback": [
+      "5/0.020 = 250 Ω lets the load take all 20 mA. The stem requires at least 4 mA to remain in the Zener.",
+      "5/0.004 = 1,250 Ω uses the Zener’s minimum branch current as the load current. The two branches share voltage but have separate currents.",
+      "12/0.016 = 750 Ω uses the supply voltage across the load. The load is in parallel with a regulated 5 V Zener, so its voltage is 5 V.",
+      ""
+    ]
+  },
+  {
+    "id": 41,
+    "twist": "Check whether the source is retuned. At the new series resonance the current peak still depends on peak voltage and resistance.",
+    "stem": "A series RLC circuit has a 20 Ω resistance and a 100 V peak source. It is initially at resonance at frequency f. Its inductance is multiplied by four and the source is retuned to the new resonance. Capacitance, resistance and peak voltage stay fixed. What are the new frequency and peak current?",
+    "options": [
+      "2f and 5 A",
+      "f/2 and 5 A",
+      "f/4 and 5 A",
+      "f/2 and 2.5 A"
+    ],
+    "answer": 1,
+    "why": "The resonant frequency is proportional to 1/√L when C stays fixed. Four times the inductance therefore gives f/2. At the retuned resonance the coil and capacitor again cancel, leaving peak current 100/20 = 5 A.",
+    "feedback": [
+      "This multiplies frequency by √4. Resonance frequency varies inversely with √L when capacitance stays fixed.",
+      "",
+      "Dividing f by four would follow from a direct inverse dependence on L. The resonance formula contains the square root of L.",
+      "The frequency is right. The source is explicitly retuned, so the two reactances cancel again. The unchanged 100 V peak and 20 Ω determine the same 5 A peak."
+    ]
+  },
+  {
+    "id": 42,
+    "twist": "Read which length each percentage uses. After a first stretch, the same percentage of the new length is a larger extension.",
+    "stem": "A wire is initially 60 cm long. Its length is increased by 1% of its original length. It is then increased by another 1% of the length it has after the first stretch. What is the total extension from its original length?",
+    "options": [
+      "1.200 cm",
+      "61.206 cm",
+      "1.206 cm",
+      "0.606 cm"
+    ],
+    "answer": 2,
+    "why": "The first extension is 0.01 × 60 = 0.600 cm, leaving 60.600 cm. The second is 0.01 × 60.600 = 0.606 cm. The total extension is 0.600 + 0.606 = 1.206 cm.",
+    "feedback": [
+      "Adding two extensions of 0.600 cm uses 60 cm twice. The second 1% applies to the already stretched 60.600 cm.",
+      "61.206 cm is the final length. The question asks for the increase from the original 60 cm.",
+      "",
+      "0.606 cm is the second increase alone. The total includes the 0.600 cm already added in the first stretch."
+    ]
+  },
+  {
+    "id": 43,
+    "twist": "Subtract the phase already reached from the phase of the desired crest before converting that interval to time.",
+    "stem": "A sinusoidal current is i = I₀ sin(100πt + π/6), with t in seconds and I₀ positive. Starting at t = 0, how much time elapses before the first positive peak?",
+    "options": [
+      "1/300 s",
+      "1/200 s",
+      "1/600 s",
+      "1/150 s"
+    ],
+    "answer": 0,
+    "why": "At t = 0 the sine already has phase π/6 and is rising. Its first positive peak is at π/2. The remaining phase is π/2 − π/6 = π/3, reached after (π/3)/(100π) = 1/300 s.",
+    "feedback": [
+      "",
+      "A quarter of the full period is 1/200 s. That starts the clock at a rising zero crossing. Here the positive π/6 starting phase has already used part of that time.",
+      "(π/6)/(100π) = 1/600 s is the time since the last rising zero crossing. The question asks for time still needed to reach the crest.",
+      "1/150 s comes from adding π/6 to π/2. The positive starting phase puts the wave closer to the crest, so subtract the phase already reached."
+    ]
+  },
+  {
+    "id": 44,
+    "twist": "At a fixed end-temperature difference, disconnecting one parallel path leaves the rate through the surviving path unchanged.",
+    "stem": "Two blocks of identical length and cross-sectional area, with conductivities K and 2K, are side by side between the same hot and cold plates. In steady flow they carry a total of 360 J in 6 s. The 2K block is disconnected and both plate temperatures are held fixed. How much heat flows through the K block alone in the next 6 s of steady flow?",
+    "options": [
+      "180 J",
+      "240 J",
+      "360 J",
+      "120 J"
+    ],
+    "answer": 3,
+    "why": "With equal dimensions and the same temperature difference, their heat rates are in the ratio K : 2K = 1 : 2. The K path originally carried one third of 360 J, or 120 J. Its dimensions and end temperatures stay the same, so it still carries 120 J in 6 s.",
+    "feedback": [
+      "Splitting 360 J equally assumes equal conductivities. The 2K path originally carried twice as much as the K path.",
+      "240 J is the original share of the better-conducting 2K block. That is the path disconnected in the question.",
+      "The plates hold a temperature difference, not a fixed total heat rate. Removing a path reduces total heat flow while the K path keeps its own original rate.",
+      ""
+    ]
+  },
+  {
+    "id": 45,
+    "twist": "When the stem gives joules collected over a time, convert that energy to watts before using the steady heat-flow law.",
+    "stem": "In steady conduction, 100 J passes through a metal rod in 5.0 s. It is 10 cm long, has a cross-sectional area of 2.0 cm² and has thermal conductivity 200 W/(m·K). Heat loss through its sides is negligible. What temperature difference is maintained between the ends?",
+    "options": [
+      "250 K",
+      "50 K",
+      "0.50 K",
+      "5.0 K"
+    ],
+    "answer": 1,
+    "why": "The total heat rate is 100/5 = 20 W. Convert 10 cm to 0.10 m and 2.0 cm² to 0.00020 m². Then ΔT = (heat rate × length)/(conductivity × area) = (20 × 0.10)/(200 × 0.00020) = 50 K.",
+    "feedback": [
+      "This uses 100 as the number of watts. The stem gives 100 joules over 5.0 seconds, so first divide by the time.",
+      "",
+      "Taking 2.0 cm² as 0.020 m² gives 0.50 K. Square the centimetre-to-metre factor to convert area: 1 cm² = 0.0001 m².",
+      "This is ten times too small. It follows from using 0.010 m for a 10 cm rod. Ten centimetres is 0.10 m."
+    ]
+  }
+]

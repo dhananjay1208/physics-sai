@@ -1,0 +1,1185 @@
+{
+  "clues": [
+    {
+      "id": "apma.b.current-bound",
+      "title": "Use resistance to bound the current in a series LCR circuit"
+    },
+    {
+      "id": "apma.b.phase-ratio",
+      "title": "Read the phase angle from the resistive and reactive sides"
+    },
+    {
+      "id": "apma.b.gradient-length",
+      "title": "Read a signed temperature change per unit length"
+    },
+    {
+      "id": "apma.b.expansion-length",
+      "title": "Weight each expansion by its own original length"
+    }
+  ],
+  "questions": [
+    {
+      "id": "apma.b.rev.quiet-window",
+      "clue": "physics.gate-output",
+      "stem": "A NOR gate observes two sensors for 12 s. A is high from 2 s to 6 s and B is high from 5 s to 9 s. Both are low at other times. For how long is the gate output high?",
+      "options": [
+        "1 s",
+        "7 s",
+        "5 s",
+        "4 s"
+      ],
+      "answer": 2,
+      "miss": [
+        "One second is how long both sensors are high. Check what NOR does when both are low.",
+        "Seven seconds is the duration with at least one high input. The output of NOR is low throughout that duration.",
+        "",
+        "Adding the two high durations counts 5 s to 6 s twice. Mark their overlap on a time axis."
+      ],
+      "steps": [
+        "NOR is high only when both inputs are low.",
+        "From 2 s to 9 s at least one sensor is high. That occupies 7 s.",
+        "Both are low during the remaining 12 − 7 = 5 s."
+      ],
+      "transfer": "Mark the intervals where either input is high, then apply the output inversion.",
+      "reference": "NIOS Senior Secondary Physics, Lesson 29 · Digital electronics and logic gates",
+      "url": "https://nios.ac.in/media/documents/SrSec312NEW/312_Physics_Eng/312_Physics_Eng_Lesson29.pdf"
+    },
+    {
+      "id": "apma.b.rev.unknown-gate",
+      "clue": "physics.gate-output",
+      "stem": "An unknown gate is either XOR or NAND. At inputs 01 its output is 1. Which further observation would establish that the gate is XOR?",
+      "options": [
+        "At 00 the output is 0.",
+        "At 10 the output is 1.",
+        "At 11 the output is 0.",
+        "At 00 the output is 1."
+      ],
+      "answer": 0,
+      "miss": [
+        "",
+        "With one high input both candidate gates give 1. That row cannot distinguish them.",
+        "At 11, XOR sees equal inputs and NAND sees two high inputs. Both produce 0.",
+        "This is the NAND result at 00. Equal inputs give zero for XOR."
+      ],
+      "steps": [
+        "Compare the candidate outputs for the same pair of inputs.",
+        "At 00, XOR gives 0 because its inputs match. NAND gives 1 because its AND result is 0 and the output is inverted.",
+        "A zero at 00 therefore singles out XOR."
+      ],
+      "transfer": "In a gate-identification question, test a row where the possible gates give different answers.",
+      "reference": "NIOS Senior Secondary Physics, Lesson 29 · Digital electronics and logic gates",
+      "url": "https://nios.ac.in/media/documents/SrSec312NEW/312_Physics_Eng/312_Physics_Eng_Lesson29.pdf"
+    },
+    {
+      "id": "apma.b.rev.current-ceiling",
+      "clue": "apma.b.current-bound",
+      "stem": "A series circuit contains a 40 Ω resistor and an ideal adjustable L and C. A sinusoidal supply maintains 24 V rms. What is the largest peak current possible as the reactances are varied?",
+      "options": [
+        "0.60 A",
+        "1.20 A",
+        "There is no upper limit at resonance.",
+        "0.60√2 A"
+      ],
+      "answer": 3,
+      "miss": [
+        "This is the maximum rms current. The question asks for a sinusoidal peak.",
+        "From rms to peak the multiplier is √2. Doubling the rms value gives too large a peak.",
+        "At resonance the reactances cancel, but the 40 Ω resistance still limits the current.",
+        ""
+      ],
+      "steps": [
+        "The smallest possible impedance is 40 Ω, reached when the two reactances cancel.",
+        "The largest rms current is 24/40 = 0.60 A.",
+        "For a sinusoidal current, multiply by √2 to get the peak."
+      ],
+      "transfer": "Bound the rms current using the resistance, then check whether the question asks for rms or peak.",
+      "reference": "NCERT Class XII Physics · Alternating Current, series LCR circuits",
+      "url": "https://ncert.nic.in/textbook/pdf/leph107.pdf"
+    },
+    {
+      "id": "apma.b.rev.near-resonance-bound",
+      "clue": "apma.b.current-bound",
+      "stem": "An ideal series LCR circuit draws a peak current of 2.0 A at resonance. The supply peak voltage stays fixed. At another finite frequency the net reactance has magnitude equal to the circuit resistance. What is the new peak current?",
+      "options": [
+        "2.0 A",
+        "√2 A",
+        "1.0 A",
+        "2√2 A"
+      ],
+      "answer": 1,
+      "miss": [
+        "At this frequency the net reactance is as large as R. The impedance has increased from its resonant value.",
+        "",
+        "This uses 2R for the impedance. Resistance and net reactance form perpendicular sides of the impedance triangle.",
+        "This would exceed the resonant peak current, even though the same source now sees more impedance."
+      ],
+      "steps": [
+        "At resonance Z = R and the peak current is 2.0 A.",
+        "At the new frequency Z = √(R² + R²) = √2 R.",
+        "With the same voltage, current is divided by √2, giving 2/√2 = √2 A."
+      ],
+      "transfer": "Measure changes in impedance against R, the smallest impedance a series circuit can reach.",
+      "reference": "NCERT Class XII Physics · Alternating Current, series LCR circuits",
+      "url": "https://ncert.nic.in/textbook/pdf/leph107.pdf"
+    },
+    {
+      "id": "apma.b.rev.opposite-side",
+      "clue": "physics.series-phasors",
+      "stem": "At one frequency a series circuit has R = 12 Ω, Xₗ = 16 Ω and X꜀ = 7 Ω. The source is 30 V rms. Only C is changed until X꜀ = 25 Ω. What happens to the rms current?",
+      "options": [
+        "It rises to 2.5 A.",
+        "It falls below 2 A because the capacitor reactance is larger.",
+        "It becomes zero when the net reactance changes sign.",
+        "It remains 2 A."
+      ],
+      "answer": 3,
+      "miss": [
+        "2.5 A would require exact cancellation. A capacitive reactance of 25 Ω exceeds the coil reactance by 9 Ω.",
+        "Impedance depends on the difference between reactances. Calculate that difference before and after.",
+        "A negative net reactance changes the phase. The source can still drive a current.",
+        ""
+      ],
+      "steps": [
+        "Initially the net reactance is 16 − 7 = +9 Ω. Afterwards it is 16 − 25 = −9 Ω.",
+        "The magnitude is 9 Ω in both cases. Both impedances are √(12² + 9²) = 15 Ω.",
+        "The rms current remains 30/15 = 2 A."
+      ],
+      "transfer": "A sign change can switch lead to lag while leaving the current magnitude unchanged.",
+      "reference": "NCERT Class XII Physics · Alternating Current, series LCR circuits",
+      "url": "https://ncert.nic.in/textbook/pdf/leph107.pdf"
+    },
+    {
+      "id": "apma.b.rev.wattmeter",
+      "clue": "physics.series-phasors",
+      "stem": "A series LCR circuit draws 2 A rms from a 50 V rms supply. A wattmeter reads 60 W. The coil and capacitor are ideal. What is the magnitude of the net reactance?",
+      "options": [
+        "20 Ω",
+        "10 Ω",
+        "15 Ω",
+        "25 Ω"
+      ],
+      "answer": 0,
+      "miss": [
+        "",
+        "Subtracting R from Z directly gives 10 Ω. They belong to a right triangle.",
+        "This is the resistance from the wattmeter reading. The requested quantity is the reactive side.",
+        "This is the total impedance, which includes the resistance."
+      ],
+      "steps": [
+        "Divide supply voltage by current to get Z = 50/2 = 25 Ω.",
+        "Only the resistor consumes average power, so R = 60/(2²) = 15 Ω.",
+        "The magnitude of the reactive side is √(25² − 15²) = 20 Ω."
+      ],
+      "transfer": "Use power to find the resistive side and the voltage/current ratio to find the hypotenuse.",
+      "reference": "NCERT Class XII Physics · Alternating Current, series LCR circuits",
+      "url": "https://ncert.nic.in/textbook/pdf/leph107.pdf"
+    },
+    {
+      "id": "apma.b.rev.replace-coil",
+      "clue": "apma.b.phase-ratio",
+      "stem": "A series RL circuit has a 60° phase angle. The ideal coil is replaced by an ideal capacitor whose reactance equals the old inductive reactance. R and frequency are unchanged. How is the new current phased relative to the supply voltage?",
+      "options": [
+        "It lags by 60°.",
+        "It leads by 30°.",
+        "It leads by 60°.",
+        "It is in phase."
+      ],
+      "answer": 2,
+      "miss": [
+        "That was the old coil response. A capacitor reverses which waveform leads.",
+        "Changing the sign of the reactive side leaves its size relative to R unchanged. There is no need to take the complementary angle.",
+        "",
+        "The coil was removed. A capacitor alone cannot cancel its own reactance."
+      ],
+      "steps": [
+        "In the RL circuit the phase angle satisfies tan 60° = Xₗ/R.",
+        "The new magnitude X꜀/R has the same value, so the angle still has magnitude 60°.",
+        "A capacitive circuit draws a current that leads the supply voltage."
+      ],
+      "transfer": "Use the reactance-to-resistance ratio to find the angle size, then use the component to assign lead or lag.",
+      "reference": "NCERT Class XII Physics · Alternating Current, series LCR circuits",
+      "url": "https://ncert.nic.in/textbook/pdf/leph107.pdf"
+    },
+    {
+      "id": "apma.b.rev.phase-two-coils",
+      "clue": "apma.b.phase-ratio",
+      "stem": "An ideal inductor and a resistor are in series. Initially current lags the supply voltage by 45°. An identical ideal inductor is then placed in series with the first, with negligible mutual coupling. The frequency stays fixed. What is tan φ for the new lag angle?",
+      "options": [
+        "1/2",
+        "2",
+        "1",
+        "Undefined, since φ becomes 90°."
+      ],
+      "answer": 1,
+      "miss": [
+        "This inverts the ratio. The reactive side of the triangle has doubled while its resistive base is unchanged.",
+        "",
+        "One more series inductor doubles the inductance, so the two sides of the triangle are no longer equal.",
+        "Adding a coil adds reactance. It does not add 45° directly to the old phase angle."
+      ],
+      "steps": [
+        "At 45°, tan φ = Xₗ/R = 1, so initially Xₗ = R.",
+        "The two inductors in series give 2L, hence reactance 2Xₗ.",
+        "The new tangent is 2Xₗ/R = 2."
+      ],
+      "transfer": "Add series reactances first. Compute the angle only after forming their ratio to resistance.",
+      "reference": "NCERT Class XII Physics · Alternating Current, series LCR circuits",
+      "url": "https://ncert.nic.in/textbook/pdf/leph107.pdf"
+    },
+    {
+      "id": "apma.b.rev.two-stage-drive",
+      "clue": "phy.power-rate",
+      "stem": "A motor delivers 30 W of mechanical power to a cart for 2 s and then 10 W for 6 s. What constant mechanical power would deliver the same total work in the same 8 s?",
+      "options": [
+        "20 W",
+        "40 W",
+        "15 W",
+        "120 W"
+      ],
+      "answer": 2,
+      "miss": [
+        "The simple mean gives both power settings equal weight, although the lower setting lasts three times as long.",
+        "The motor runs at those settings consecutively. Adding the powers would describe simultaneous contributions.",
+        "",
+        "120 is the total work in joules. Divide it by the full duration to get watts."
+      ],
+      "steps": [
+        "The first interval contributes 30 × 2 = 60 J. The next contributes 10 × 6 = 60 J.",
+        "The total work is 120 J over 8 s.",
+        "The equivalent constant power is 120/8 = 15 W."
+      ],
+      "transfer": "A power-time graph gives work by its area. Add areas before taking the time average.",
+      "reference": "NCERT Class XI Physics · Work, Energy and Power",
+      "url": "https://ncert.nic.in/textbook/pdf/keph105.pdf"
+    },
+    {
+      "id": "apma.b.rev.steady-pull",
+      "clue": "phy.power-rate",
+      "stem": "A cyclist’s wheel receives a constant mechanical power of 180 W from the rider. Ignoring losses, assume the effective driving force is along the motion. As the speed rises from 3 m/s to 6 m/s, what happens to that force?",
+      "options": [
+        "It falls from 60 N to 30 N.",
+        "It rises from 30 N to 60 N.",
+        "It stays at 60 N.",
+        "It falls from 60 N to 15 N."
+      ],
+      "answer": 0,
+      "miss": [
+        "",
+        "At constant power, force decreases as speed rises. Recheck the order of the two speeds.",
+        "A constant force at double the speed would require twice the stated power.",
+        "Power is proportional to force times speed. No squared speed appears in this relation."
+      ],
+      "steps": [
+        "At each instant P = Fv, since the force points along the motion.",
+        "At 3 m/s, F = 180/3 = 60 N. At 6 m/s, F = 180/6 = 30 N."
+      ],
+      "transfer": "If power stays fixed, each doubling of speed halves the available driving force.",
+      "reference": "NCERT Class XI Physics · Work, Energy and Power",
+      "url": "https://ncert.nic.in/textbook/pdf/keph105.pdf"
+    },
+    {
+      "id": "apma.b.rev.equal-energy-input",
+      "clue": "phy.kinetic-square",
+      "stem": "Two identical carts have initial speeds u and 2u. The net work done on each cart is the same positive amount. The slower cart finishes at speed 2u. What is the final speed of the other cart?",
+      "options": [
+        "3u",
+        "√5 u",
+        "4u",
+        "√7 u"
+      ],
+      "answer": 3,
+      "miss": [
+        "Equal work adds the same kinetic energy. It generally gives different changes of speed.",
+        "The work must account for the rise from u to 2u, a change of 3u² in squared speed.",
+        "Doubling the slower cart’s speed does not mean the same work doubles the faster cart’s speed.",
+        ""
+      ],
+      "steps": [
+        "For fixed mass, equal work gives equal changes in v².",
+        "The first cart gains (2u)² − u² = 3u² in squared speed.",
+        "Add this to the second cart’s initial 4u². Its speed becomes √7 u."
+      ],
+      "transfer": "Write final v² minus initial v² before translating a given work into a speed.",
+      "reference": "NCERT Class XI Physics · Work, Energy and Power",
+      "url": "https://ncert.nic.in/textbook/pdf/keph105.pdf"
+    },
+    {
+      "id": "apma.b.rev.energy-fraction",
+      "clue": "phy.kinetic-square",
+      "stem": "A puck crosses a rough patch. Its speed on leaving is 75% of its speed on entering. What fraction of its initial kinetic energy was lost?",
+      "options": [
+        "1/4",
+        "7/16",
+        "9/16",
+        "1/16"
+      ],
+      "answer": 1,
+      "miss": [
+        "One quarter is the fraction of speed lost. Kinetic energy depends on the square of speed.",
+        "",
+        "This is the fraction of kinetic energy that remains. Read the final word “lost”.",
+        "Squaring the speed loss does not give the energy loss. Square the remaining speed fraction first."
+      ],
+      "steps": [
+        "The final-to-initial speed ratio is 3/4.",
+        "The remaining energy fraction is (3/4)² = 9/16.",
+        "The lost fraction is 1 − 9/16 = 7/16."
+      ],
+      "transfer": "Use the final-to-initial ratio first. Subtract it from one only if a loss is requested.",
+      "reference": "NCERT Class XI Physics · Work, Energy and Power",
+      "url": "https://ncert.nic.in/textbook/pdf/keph105.pdf"
+    },
+    {
+      "id": "apma.b.rev.rising-platform",
+      "clue": "apma.a.breaking-area",
+      "stem": "A single light vertical wire of area 2.0 mm² has a breaking stress of 1.2 × 10⁸ Pa. It pulls a load upward with acceleration 2.0 m/s². Taking g = 10 m/s², what is the limiting mass at which the wire reaches its breaking stress?",
+      "options": [
+        "24 kg",
+        "30 kg",
+        "120 kg",
+        "20 kg"
+      ],
+      "answer": 3,
+      "miss": [
+        "This uses tension equal to weight. The wire also has to accelerate the load upward.",
+        "Using g − a would apply to a downward acceleration. Here the tension exceeds the weight.",
+        "Dividing 240 N by the acceleration alone uses tension as the net force. Weight acts downward too.",
+        ""
+      ],
+      "steps": [
+        "The largest tension is breaking stress times area, or (1.2 × 10⁸)(2.0 × 10⁻⁶) = 240 N.",
+        "For an upward acceleration a, the forces obey T − mg = ma, giving T = m(g + a).",
+        "The limiting mass is 240/(10 + 2) = 20 kg."
+      ],
+      "transfer": "Determine the limiting force from the material and its area, then apply that force to the stated motion.",
+      "reference": "NCERT Class XI Physics · Mechanical Properties of Solids",
+      "url": "https://ncert.nic.in/textbook/pdf/keph201.pdf"
+    },
+    {
+      "id": "apma.b.rev.suspended-wire",
+      "clue": "apma.a.breaking-area",
+      "stem": "A long uniform wire hangs vertically with a free lower end. It just supports its own weight at length L. A second wire of the same material has twice the diameter. What length can it just support under its own weight? Take uniform gravity and neglect stretching.",
+      "options": [
+        "L",
+        "4L",
+        "2L",
+        "L/4"
+      ],
+      "answer": 0,
+      "miss": [
+        "",
+        "The breaking pull does increase fourfold, but the weight of each metre also increases fourfold.",
+        "Diameter changes both mass per metre and the load-bearing area. Compare the stress at the support.",
+        "A thicker wire has greater weight per metre, but it also has more cross-section to carry that weight."
+      ],
+      "steps": [
+        "The tension at the top equals the weight ρALg of the wire below it. Here ρ is density and A is area.",
+        "The stress at the top is tension divided by A, giving ρLg. Area cancels.",
+        "For the same material and gravity the same length reaches the same breaking stress, so the limiting length is L."
+      ],
+      "transfer": "When a hanging wire supports itself, use its own weight as the load in stress = force/area.",
+      "reference": "NCERT Class XI Physics · Mechanical Properties of Solids",
+      "url": "https://ncert.nic.in/textbook/pdf/keph201.pdf"
+    },
+    {
+      "id": "apma.b.rev.tapered-conduction",
+      "clue": "phy.thermal-resistance",
+      "stem": "Two uniform rods of the same material and length are joined end to end with insulated sides and perfect thermal contact. Their areas are A and 3A. At steady state the temperature drop along the wider rod is 6 K. What is the drop along the narrow rod?",
+      "options": [
+        "2 K",
+        "6 K",
+        "18 K",
+        "24 K"
+      ],
+      "answer": 2,
+      "miss": [
+        "The narrow rod offers greater thermal resistance. It needs a larger drop to transmit the same heat per second.",
+        "Equal lengths and material alone do not ensure equal resistances. The areas differ.",
+        "",
+        "24 K is the total end-to-end drop. Only the drop across the narrow rod was requested."
+      ],
+      "steps": [
+        "Both rods carry the same heat current in steady state.",
+        "For a fixed length and conductivity, thermal resistance is inversely proportional to area. The narrow rod has three times the resistance.",
+        "Its temperature drop is therefore 3 × 6 = 18 K."
+      ],
+      "transfer": "For series pieces, compare L/(kA) before comparing their temperature drops.",
+      "reference": "NCERT Class XI Physics · Thermal Properties of Matter",
+      "url": "https://ncert.nic.in/textbook/pdf/keph203.pdf"
+    },
+    {
+      "id": "apma.b.rev.insulated-wall-rate",
+      "clue": "phy.thermal-resistance",
+      "stem": "A uniform insulating slab separates two fixed temperatures. A second slab of the same area is added in series with perfect contact. It is twice as thick as the first and its conductivity is four times as large. What fraction of the original steady heat current now flows? Neglect side losses.",
+      "options": [
+        "1/2",
+        "2/3",
+        "3/2",
+        "2"
+      ],
+      "answer": 1,
+      "miss": [
+        "Equal areas do not guarantee equal thermal resistances. Include thickness and conductivity.",
+        "",
+        "This is the factor by which total resistance increases. At a fixed temperature difference heat current decreases.",
+        "The new slab conducts well, but it still adds a positive series resistance. Heat current cannot rise here."
+      ],
+      "steps": [
+        "Call the first slab’s resistance R = L/(kA).",
+        "The added resistance is 2L/(4kA) = R/2. The total is 3R/2.",
+        "With the same temperature difference, the current ratio is R/(3R/2) = 2/3."
+      ],
+      "transfer": "At fixed outer temperatures compute the old and new series resistances before comparing rates.",
+      "reference": "NCERT Class XI Physics · Thermal Properties of Matter",
+      "url": "https://ncert.nic.in/textbook/pdf/keph203.pdf"
+    },
+    {
+      "id": "apma.b.rev.cooling-budget",
+      "clue": "phy.phase-energy",
+      "stem": "A heater delivers 42 kJ to 100 g of water initially at 20°C, at normal pressure. Ignore losses. Take c = 4.2 J/(g·°C) and the latent heat of vaporisation as 2100 J/g. How much water turns to steam?",
+      "options": [
+        "20 g",
+        "16 g",
+        "4 g",
+        "0 g"
+      ],
+      "answer": 2,
+      "miss": [
+        "This uses all 42 kJ for boiling. The water must first rise through 80°C.",
+        "This assigns the energy spent reaching 100°C to vaporisation. Use only what remains after warming.",
+        "",
+        "The heat needed to reach 100°C is 33.6 kJ. Compare this with the 42 kJ delivered."
+      ],
+      "steps": [
+        "To reach boiling, the water needs 100 × 4.2 × 80 = 33,600 J.",
+        "Of the 42,000 J supplied, 8400 J remains for the phase change.",
+        "The mass vaporised is 8400/2100 = 4 g."
+      ],
+      "transfer": "Reserve the heat needed to reach the transition temperature before spending the balance on latent heat.",
+      "reference": "NCERT Class XI Physics · Thermal Properties of Matter",
+      "url": "https://ncert.nic.in/textbook/pdf/keph203.pdf"
+    },
+    {
+      "id": "apma.b.rev.water-freezes",
+      "clue": "phy.phase-energy",
+      "stem": "A freezer removes 21 kJ from 100 g of liquid water initially at 10°C. Take c = 4.2 J/(g·°C) and latent heat of fusion 336 J/g at normal pressure. Ignore the container and supercooling. What is left at equilibrium?",
+      "options": [
+        "50 g of ice and 50 g of water at 0°C",
+        "62.5 g of ice and 37.5 g of water at 0°C",
+        "All 100 g frozen at 0°C",
+        "100 g of liquid water at −40°C"
+      ],
+      "answer": 0,
+      "miss": [
+        "",
+        "This assigns the full 21 kJ to freezing. Cooling the original water to 0°C uses part of that energy removal.",
+        "Freezing all the water would require 33.6 kJ after it reaches 0°C. Less energy was removed.",
+        "Extending the liquid-temperature calculation below freezing skips the phase change. Supercooling is excluded."
+      ],
+      "steps": [
+        "Cooling the water to 0°C releases 100 × 4.2 × 10 = 4200 J.",
+        "A further 21,000 − 4200 = 16,800 J can leave as latent heat.",
+        "16,800/336 = 50 g freezes. Ice and liquid coexist at 0°C."
+      ],
+      "transfer": "If the energy budget runs out during a phase change, report the amounts of each phase at the transition temperature.",
+      "reference": "NCERT Class XI Physics · Thermal Properties of Matter",
+      "url": "https://ncert.nic.in/textbook/pdf/keph203.pdf"
+    },
+    {
+      "id": "apma.b.rev.reverse-coordinate",
+      "clue": "apma.b.gradient-length",
+      "stem": "Along a uniform rod the steady temperature increases by 12 K for each 0.30 m travelled to the right. A student now uses a coordinate x measured in centimetres increasing to the left. What is dT/dx?",
+      "options": [
+        "+0.40 K/cm",
+        "−40 K/cm",
+        "−2.5 K/cm",
+        "−0.40 K/cm"
+      ],
+      "answer": 3,
+      "miss": [
+        "The magnitude is right, but moving left goes towards lower temperature.",
+        "The change is 40 K per metre. Convert the metre in the denominator into centimetres.",
+        "30/12 is distance per kelvin. A temperature gradient is temperature change divided by distance.",
+        ""
+      ],
+      "steps": [
+        "The distance is 30 cm. The magnitude of the gradient is 12/30 = 0.40 K/cm.",
+        "A positive step in x is leftwards, opposite the direction of warming.",
+        "The signed gradient is −0.40 K/cm."
+      ],
+      "transfer": "Write the direction of increasing x beside the two temperature readings before taking their difference.",
+      "reference": "NCERT Class XI Physics · Thermal Properties of Matter",
+      "url": "https://ncert.nic.in/textbook/pdf/keph203.pdf"
+    },
+    {
+      "id": "apma.b.rev.interior-reading",
+      "clue": "apma.b.gradient-length",
+      "stem": "A uniform rod with insulated sides has a linear steady temperature profile. At x = 10 cm it reads 90°C and at x = 35 cm it reads 40°C. What is the temperature at x = 25 cm?",
+      "options": [
+        "65°C",
+        "60°C",
+        "40°C",
+        "120°C"
+      ],
+      "answer": 1,
+      "miss": [
+        "65°C is the average of the two readings. It would occur halfway between 10 cm and 35 cm, at 22.5 cm.",
+        "",
+        "This subtracts 2°C for every centimetre measured from zero. The 90°C reading belongs to x = 10 cm.",
+        "The point at 35 cm is cooler, so temperature decreases as x increases."
+      ],
+      "steps": [
+        "Across 35 − 10 = 25 cm, the temperature changes by 40 − 90 = −50°C. The slope is −2°C/cm.",
+        "The requested point is 25 − 10 = 15 cm from the 90°C reading.",
+        "Its temperature is 90 − 2 × 15 = 60°C."
+      ],
+      "transfer": "Use separations between the labelled readings. The coordinate origin need not coincide with a thermometer.",
+      "reference": "NCERT Class XI Physics · Thermal Properties of Matter",
+      "url": "https://ncert.nic.in/textbook/pdf/keph203.pdf"
+    },
+    {
+      "id": "apma.b.rev.frequency-detective",
+      "clue": "physics.reactance-resonance",
+      "stem": "At frequency f, the magnitudes of the inductive and capacitive reactances in a series LCR circuit add up to 50 Ω. With the same components the circuit resonates at 2f. What is the capacitive reactance at the original frequency f?",
+      "options": [
+        "10 Ω",
+        "25 Ω",
+        "20 Ω",
+        "40 Ω"
+      ],
+      "answer": 3,
+      "miss": [
+        "This is the original coil reactance. At a frequency below resonance, the capacitor has the larger reactance.",
+        "Equal reactances occur at 2f. The given sum of 50 Ω applies at f.",
+        "This is the common reactance after doubling frequency. The original capacitor reactance was twice that value.",
+        ""
+      ],
+      "steps": [
+        "Call the reactances at f Xₗ and X꜀. At 2f they become 2Xₗ and X꜀/2.",
+        "Resonance at 2f means 2Xₗ = X꜀/2, so X꜀ = 4Xₗ at the original frequency.",
+        "The sum 50 Ω consists of five parts. The capacitor supplies four of them, or 40 Ω."
+      ],
+      "transfer": "State which frequency each measurement belongs to before using the resonance condition.",
+      "reference": "NCERT Class XII Physics · Alternating Current, series LCR circuits",
+      "url": "https://ncert.nic.in/textbook/pdf/leph107.pdf"
+    },
+    {
+      "id": "apma.b.rev.paired-frequencies",
+      "clue": "physics.reactance-resonance",
+      "stem": "A series LCR circuit resonates at 120 Hz. At a first operating frequency of 80 Hz, the coil reactance is smaller than the capacitor reactance. At what second frequency will the two reactances exchange their 80 Hz values?",
+      "options": [
+        "180 Hz",
+        "160 Hz",
+        "120 Hz",
+        "240 Hz"
+      ],
+      "answer": 0,
+      "miss": [
+        "",
+        "The two frequencies need not be equally far below and above resonance. Their ratios to resonance must be reciprocals.",
+        "At resonance both reactances would be equal rather than exchanged.",
+        "To exchange the two values, use the reciprocal of 80/120 as the new frequency factor."
+      ],
+      "steps": [
+        "Call the common resonant reactance X. At 80 Hz, f/f₀ = 2/3, giving Xₗ = 2X/3 and X꜀ = 3X/2.",
+        "To exchange these, set f/f₀ = 3/2.",
+        "The second frequency is 120 × 3/2 = 180 Hz."
+      ],
+      "transfer": "For fixed L and C, multiplying frequency by a factor multiplies Xₗ and divides X꜀ by that factor.",
+      "reference": "NCERT Class XII Physics · Alternating Current, series LCR circuits",
+      "url": "https://ncert.nic.in/textbook/pdf/leph107.pdf"
+    },
+    {
+      "id": "apma.b.rev.composite-alpha",
+      "clue": "apma.b.expansion-length",
+      "stem": "Two rods are joined end to end and can expand freely. One third of the original total length has coefficient of linear expansion 4α and the rest has coefficient α. Both warm by the same small amount. What is the effective coefficient for the whole rod?",
+      "options": [
+        "2.5α",
+        "3α",
+        "2α",
+        "5α"
+      ],
+      "answer": 2,
+      "miss": [
+        "The unweighted average assumes equal lengths. The 4α segment occupies only one third of the rod.",
+        "This gives the larger coefficient to two thirds of the rod. Check which segment is shorter.",
+        "",
+        "Adding coefficients alone omits the length of metal to which each applies."
+      ],
+      "steps": [
+        "For a total length L, the extensions are 4α(L/3)ΔT and α(2L/3)ΔT.",
+        "Their sum is 2αLΔT.",
+        "Dividing by LΔT gives an effective coefficient of 2α."
+      ],
+      "transfer": "Write each piece’s extension as its own original length times its own coefficient times its temperature change.",
+      "reference": "NCERT Class XI Physics · Thermal Properties of Matter",
+      "url": "https://ncert.nic.in/textbook/pdf/keph203.pdf"
+    },
+    {
+      "id": "apma.b.rev.unequal-warming",
+      "clue": "apma.b.expansion-length",
+      "stem": "A free rod is made from two equal-length pieces P and Q. The coefficient for P is twice that for Q. P warms by 10 K and Q warms by 30 K. What fraction of the total extension comes from P?",
+      "options": [
+        "2/3",
+        "2/5",
+        "1/4",
+        "3/5"
+      ],
+      "answer": 1,
+      "miss": [
+        "This would apply if the pieces warmed equally. Their temperature increases are different.",
+        "",
+        "This uses the temperature changes alone. P expands twice as much per unit length per kelvin.",
+        "Three out of five parts is Q’s contribution. The question asks for P’s share."
+      ],
+      "steps": [
+        "Use α for Q and 2α for P. Their original lengths are equal.",
+        "The extensions are in the ratio (2 × 10):(1 × 30) = 2:3.",
+        "P contributes 2 out of 2 + 3 parts, or 2/5 of the total."
+      ],
+      "transfer": "When asked for a share of the total, add the separate contributions before choosing the denominator.",
+      "reference": "NCERT Class XI Physics · Thermal Properties of Matter",
+      "url": "https://ncert.nic.in/textbook/pdf/keph203.pdf"
+    },
+    {
+      "id": "apma.b.rev.combined-compression",
+      "clue": "apma.a.bulk-fraction",
+      "stem": "Two samples initially have volumes V and 3V. Their bulk moduli are B and 3B respectively. Both experience the same small increase in pressure. What is the ratio of their absolute volume decreases, first to second?",
+      "options": [
+        "3 : 1",
+        "1 : 3",
+        "1 : 1",
+        "1 : 9"
+      ],
+      "answer": 2,
+      "miss": [
+        "The less stiff sample has three times the fractional contraction. The question asks for absolute volume decreases.",
+        "This accounts for their original volumes only. The larger sample has a greater bulk modulus.",
+        "",
+        "Multiplying the larger volume by its larger modulus reverses the effect of stiffness. Divide by the modulus."
+      ],
+      "steps": [
+        "A small absolute volume change has magnitude VΔp/B.",
+        "For the first sample this is VΔp/B. For the second it is 3VΔp/(3B).",
+        "These amounts are equal, even though the fractional changes differ."
+      ],
+      "transfer": "Check whether the question asks for change in volume or change divided by original volume.",
+      "reference": "NCERT Class XI Physics · Mechanical Properties of Solids",
+      "url": "https://ncert.nic.in/textbook/pdf/keph201.pdf"
+    },
+    {
+      "id": "apma.b.rev.compressibility",
+      "clue": "apma.a.bulk-fraction",
+      "stem": "A liquid’s compressibility is 5.0 × 10⁻¹⁰ Pa⁻¹. It experiences a small pressure rise of 4.0 × 10⁶ Pa. By what percentage does its volume decrease?",
+      "options": [
+        "0.20%",
+        "0.0020%",
+        "2.0%",
+        "0.050%"
+      ],
+      "answer": 0,
+      "miss": [
+        "",
+        "0.0020 is the fractional decrease. Multiply by 100 to express it as a percentage.",
+        "The product (5 × 4) × 10⁻⁴ equals 0.002. Check its decimal position before converting to percent.",
+        "The units Pa⁻¹ identify compressibility as the reciprocal of the bulk modulus. Multiply compressibility by the pressure increase."
+      ],
+      "steps": [
+        "Compressibility is 1/B. For a small change the fractional decrease is Δp/B.",
+        "Multiply the given values to get 5.0 × 10⁻¹⁰ × 4.0 × 10⁶ = 0.0020.",
+        "As a percentage the decrease is 0.0020 × 100 = 0.20%."
+      ],
+      "transfer": "Look at the unit. A value in Pa⁻¹ multiplies the pressure change to give a dimensionless volume fraction.",
+      "reference": "NCERT Class XI Physics · Mechanical Properties of Solids",
+      "url": "https://ncert.nic.in/textbook/pdf/keph201.pdf"
+    },
+    {
+      "id": "apma.b.rev.inverse-axes",
+      "clue": "apma.a.stress-strain",
+      "stem": "A straight elastic graph for a wire plots strain on the vertical axis and stress in pascals on the horizontal axis. Its slope is 4.0 × 10⁻¹² Pa⁻¹. What is Young’s modulus?",
+      "options": [
+        "4.0 × 10¹¹ Pa",
+        "4.0 × 10⁻¹² Pa",
+        "2.5 × 10¹² Pa",
+        "2.5 × 10¹¹ Pa"
+      ],
+      "answer": 3,
+      "miss": [
+        "Taking a reciprocal inverts the coefficient as well as changing the sign of the exponent.",
+        "The plotted slope is strain per stress, with units Pa⁻¹. Young’s modulus has the reciprocal units.",
+        "1/(4 × 10⁻¹²) equals 0.25 × 10¹². Rewrite the coefficient and exponent together.",
+        ""
+      ],
+      "steps": [
+        "Young’s modulus is stress change divided by strain change.",
+        "The axes give the inverse of that ratio. Take 1/(4.0 × 10⁻¹² Pa⁻¹).",
+        "The result is 0.25 × 10¹² Pa = 2.5 × 10¹¹ Pa."
+      ],
+      "transfer": "Read both axis labels before interpreting a slope as a modulus.",
+      "reference": "NCERT Class XI Physics · Mechanical Properties of Solids",
+      "url": "https://ncert.nic.in/textbook/pdf/keph201.pdf"
+    },
+    {
+      "id": "apma.b.rev.force-extension",
+      "clue": "apma.a.stress-strain",
+      "stem": "For a wire of length 0.50 m and area 1.0 mm², a straight graph plots tensile force in newtons against extension in millimetres. Its slope is 100 N/mm. What is Young’s modulus?",
+      "options": [
+        "1.0 × 10⁵ Pa",
+        "5.0 × 10¹⁰ Pa",
+        "5.0 × 10⁷ Pa",
+        "2.0 × 10¹¹ Pa"
+      ],
+      "answer": 1,
+      "miss": [
+        "1.0 × 10⁵ N/m is the force-extension slope in SI units. A material modulus also accounts for the length and area.",
+        "",
+        "This value uses 100 N/mm as though it were 100 N/m. One metre contains 1000 millimetres.",
+        "Young’s modulus equals the force-extension slope multiplied by L/A. Dividing by length reverses the length dependence."
+      ],
+      "steps": [
+        "In SI units the graph slope is 100 N/mm = 1.0 × 10⁵ N/m. The area is 1.0 × 10⁻⁶ m².",
+        "Since stress = F/A and strain = extension/L, Y = (L/A) × (F/extension).",
+        "So Y = 0.50 × 1.0 × 10⁵/(1.0 × 10⁻⁶) = 5.0 × 10¹⁰ Pa."
+      ],
+      "transfer": "A force-extension graph gives stiffness. Convert its axis changes into stress and strain to obtain Young’s modulus.",
+      "reference": "NCERT Class XI Physics · Mechanical Properties of Solids",
+      "url": "https://ncert.nic.in/textbook/pdf/keph201.pdf"
+    },
+    {
+      "id": "apma.b.rev.descending-scale",
+      "clue": "phy.temperature-interval",
+      "stem": "A linear temperature scale reads 150 at the ice point and 50 at the steam point under standard pressure. At what Celsius temperature do the two scales display the same number?",
+      "options": [
+        "50°C",
+        "100°C",
+        "150°C",
+        "75°C"
+      ],
+      "answer": 3,
+      "miss": [
+        "At 50°C the new scale reads 100. Its steam-point reading of 50 occurs at 100°C.",
+        "At 100°C the two readings are 100 and 50. Make the readings equal, rather than choosing a calibration point.",
+        "150 is the new scale’s ice-point reading. Include its downward slope as the sample warms.",
+        ""
+      ],
+      "steps": [
+        "Across a rise of 100°C the new reading falls by 100. Thus for Celsius reading C, its reading is 150 − C.",
+        "Equality requires 150 − C = C.",
+        "Twice the Celsius reading is 150, giving C = 75°C."
+      ],
+      "transfer": "Determine both the direction of the new scale and its value at 0°C before equating readings.",
+      "reference": "NCERT Class XI Physics · Thermal Properties of Matter",
+      "url": "https://ncert.nic.in/textbook/pdf/keph203.pdf"
+    },
+    {
+      "id": "apma.b.rev.two-linear-scales",
+      "clue": "phy.temperature-interval",
+      "stem": "For the same 10 K warming, a linear thermometer P rises by 8 divisions and a linear thermometer Q rises by 12 divisions. Initially they read 22 and 31 respectively. If P subsequently reads 34, what does Q read?",
+      "options": [
+        "49",
+        "43",
+        "51",
+        "39"
+      ],
+      "answer": 0,
+      "miss": [
+        "",
+        "This adds P’s change of 12 directly to Q. A division has a different size on each scale.",
+        "Multiplying the absolute P reading by 12/8 ignores the thermometers’ different starting readings.",
+        "This uses 8/12 to convert a P interval into a Q interval. Q has more divisions for the same physical change."
+      ],
+      "steps": [
+        "P rises by 34 − 22 = 12 divisions.",
+        "For an equal warming Q traverses 12/8 as many divisions, so it gains 18.",
+        "Add 18 divisions to Q’s initial reading of 31 to obtain 49."
+      ],
+      "transfer": "Convert the change from a known reading, then add that change to the other instrument’s known reading.",
+      "reference": "NCERT Class XI Physics · Thermal Properties of Matter",
+      "url": "https://ncert.nic.in/textbook/pdf/keph203.pdf"
+    },
+    {
+      "id": "apma.b.rev.unequal-resistors",
+      "clue": "physics.diode-path",
+      "stem": "An ideal DC source is connected across two parallel branches with opposite-facing ideal diodes, each in series with a resistor. Under one polarity only the 300 Ω branch conducts and the current is 20 mA. The source is reversed without changing its magnitude, so only the 750 Ω branch conducts. What is the new current magnitude?",
+      "options": [
+        "20 mA",
+        "50 mA",
+        "8 mA",
+        "0 mA"
+      ],
+      "answer": 2,
+      "miss": [
+        "An ideal diode drops zero voltage, but the resistance of the conducting branch changes.",
+        "At the same voltage a larger resistance draws less current. The ratio 750/300 was used in the wrong direction.",
+        "",
+        "Reversing the source opens the first branch and forward-biases the opposite-facing diode in the other branch."
+      ],
+      "steps": [
+        "The first reading gives a source voltage of 0.020 × 300 = 6 V.",
+        "After reversal, the 750 Ω branch alone is connected through its conducting diode.",
+        "Its current magnitude is 6/750 = 0.008 A = 8 mA."
+      ],
+      "transfer": "Redraw the conducting path for each polarity before reusing a resistance from the earlier circuit.",
+      "reference": "NCERT Class XII Physics · Semiconductor Electronics, junction diodes",
+      "url": "https://ncert.nic.in/textbook/pdf/leph206.pdf"
+    },
+    {
+      "id": "apma.b.rev.wall-clamp",
+      "clue": "physics.diode-path",
+      "stem": "A 2.0 kΩ resistor connects +10 V to a junction. The anode of a silicon diode is at that junction and its cathode is held at +3.0 V. The diode drops 0.70 V when conducting. There is no other path from the junction. What current flows through the resistor?",
+      "options": [
+        "4.65 mA",
+        "3.15 mA",
+        "3.50 mA",
+        "0 mA"
+      ],
+      "answer": 1,
+      "miss": [
+        "This leaves only 0.70 V at the junction. The cathode is already at +3.0 V relative to ground.",
+        "",
+        "This uses a zero-drop ideal diode. Add the stated forward drop to the cathode potential.",
+        "With no current the junction would rise to +10 V. It would be 7 V above the cathode, so a blocked diode is inconsistent."
+      ],
+      "steps": [
+        "If the diode were off, its anode would sit at +10 V. That would forward-bias it.",
+        "In conduction the anode sits at 3.0 + 0.70 = 3.70 V. The resistor has 10 − 3.70 = 6.30 V across it.",
+        "Current is 6.30/2000 = 0.00315 A = 3.15 mA."
+      ],
+      "transfer": "Start from the labelled cathode potential to place the anode, then find the voltage across the resistor.",
+      "reference": "NCERT Class XII Physics · Semiconductor Electronics, junction diodes",
+      "url": "https://ncert.nic.in/textbook/pdf/leph206.pdf"
+    }
+  ],
+  "diagnostics": {
+    "apma.16.paper": [
+      null,
+      "physics.gate-output",
+      "physics.gate-output",
+      "physics.gate-output"
+    ],
+    "apma.16.0": [
+      "physics.gate-output",
+      "physics.gate-output",
+      null
+    ],
+    "apma.16.1": [
+      null,
+      "physics.gate-output",
+      "physics.gate-output"
+    ],
+    "apma.16.twist": [
+      "physics.gate-output",
+      "physics.gate-output",
+      null,
+      "physics.gate-output"
+    ],
+    "apma.17.paper": [
+      null,
+      "apma.b.current-bound",
+      "apma.b.current-bound",
+      null
+    ],
+    "apma.17.0": [
+      "physics.reactance-resonance",
+      null,
+      "physics.series-phasors"
+    ],
+    "apma.17.1": [
+      "apma.b.current-bound",
+      "physics.reactance-resonance",
+      null
+    ],
+    "apma.17.twist": [
+      null,
+      "physics.series-phasors",
+      "physics.series-phasors",
+      "physics.series-phasors"
+    ],
+    "apma.18.paper": [
+      "apma.b.phase-ratio",
+      "apma.b.phase-ratio",
+      "apma.b.phase-ratio",
+      null
+    ],
+    "apma.18.0": [
+      "apma.b.phase-ratio",
+      null,
+      "apma.b.phase-ratio"
+    ],
+    "apma.18.1": [
+      null,
+      "apma.b.phase-ratio",
+      "apma.b.phase-ratio"
+    ],
+    "apma.18.twist": [
+      "apma.b.phase-ratio",
+      "apma.b.phase-ratio",
+      "apma.b.phase-ratio",
+      null
+    ],
+    "apma.19.paper": [
+      "phy.power-rate",
+      "phy.power-rate",
+      null,
+      "phy.power-rate"
+    ],
+    "apma.19.0": [
+      "phy.power-rate",
+      "phy.power-rate",
+      null
+    ],
+    "apma.19.1": [
+      null,
+      "phy.power-rate",
+      "phy.power-rate"
+    ],
+    "apma.19.twist": [
+      "phy.kinetic-square",
+      null,
+      "phy.kinetic-square",
+      "phy.kinetic-square"
+    ],
+    "apma.20.paper": [
+      "apma.a.breaking-area",
+      "apma.a.breaking-area",
+      null,
+      "apma.a.breaking-area"
+    ],
+    "apma.20.0": [
+      null,
+      "apma.a.breaking-area",
+      "apma.a.breaking-area"
+    ],
+    "apma.20.1": [
+      "apma.a.breaking-area",
+      "apma.a.breaking-area",
+      null
+    ],
+    "apma.20.twist": [
+      null,
+      "apma.a.breaking-area",
+      "apma.a.breaking-area",
+      "apma.a.breaking-area"
+    ],
+    "apma.21.paper": [
+      "phy.thermal-resistance",
+      "phy.thermal-resistance",
+      "phy.thermal-resistance",
+      null
+    ],
+    "apma.21.0": [
+      "phy.thermal-resistance",
+      null,
+      "phy.thermal-resistance"
+    ],
+    "apma.21.1": [
+      "phy.thermal-resistance",
+      "phy.thermal-resistance",
+      null
+    ],
+    "apma.21.twist": [
+      "phy.thermal-resistance",
+      "phy.thermal-resistance",
+      null,
+      "phy.thermal-resistance"
+    ],
+    "apma.22.paper": [
+      "phy.phase-energy",
+      "phy.phase-energy",
+      null,
+      null
+    ],
+    "apma.22.0": [
+      "phy.phase-energy",
+      null,
+      "phy.phase-energy"
+    ],
+    "apma.22.1": [
+      null,
+      "phy.phase-energy",
+      "phy.phase-energy"
+    ],
+    "apma.22.twist": [
+      "phy.phase-energy",
+      "phy.phase-energy",
+      "phy.phase-energy",
+      null
+    ],
+    "apma.23.paper": [
+      null,
+      "apma.b.gradient-length",
+      "apma.b.gradient-length",
+      "apma.b.gradient-length"
+    ],
+    "apma.23.0": [
+      "apma.b.gradient-length",
+      "apma.b.gradient-length",
+      null
+    ],
+    "apma.23.1": [
+      null,
+      "apma.b.gradient-length",
+      "apma.b.gradient-length"
+    ],
+    "apma.23.twist": [
+      "apma.b.gradient-length",
+      null,
+      "apma.b.gradient-length",
+      "apma.b.gradient-length"
+    ],
+    "apma.24.paper": [
+      "physics.reactance-resonance",
+      "physics.reactance-resonance",
+      null,
+      "physics.reactance-resonance"
+    ],
+    "apma.24.0": [
+      "physics.reactance-resonance",
+      null,
+      "physics.reactance-resonance"
+    ],
+    "apma.24.1": [
+      "physics.reactance-resonance",
+      "physics.reactance-resonance",
+      null
+    ],
+    "apma.24.twist": [
+      null,
+      "apma.b.phase-ratio",
+      "physics.reactance-resonance",
+      "physics.reactance-resonance"
+    ],
+    "apma.25.paper": [
+      "apma.b.expansion-length",
+      null,
+      "apma.b.expansion-length",
+      "apma.b.expansion-length"
+    ],
+    "apma.25.0": [
+      "apma.b.expansion-length",
+      null,
+      "apma.b.expansion-length"
+    ],
+    "apma.25.1": [
+      "apma.b.expansion-length",
+      "apma.b.expansion-length",
+      null
+    ],
+    "apma.25.twist": [
+      "apma.b.expansion-length",
+      "apma.b.expansion-length",
+      "apma.b.expansion-length",
+      null
+    ],
+    "apma.26.paper": [
+      "apma.a.bulk-fraction",
+      "apma.a.bulk-fraction",
+      null,
+      "apma.a.bulk-fraction"
+    ],
+    "apma.26.0": [
+      null,
+      "apma.a.bulk-fraction",
+      "apma.a.bulk-fraction"
+    ],
+    "apma.26.1": [
+      "apma.a.bulk-fraction",
+      null,
+      "apma.a.bulk-fraction"
+    ],
+    "apma.26.twist": [
+      "apma.a.bulk-fraction",
+      null,
+      "apma.a.bulk-fraction",
+      "apma.a.bulk-fraction"
+    ],
+    "apma.27.paper": [
+      "physics.gate-output",
+      null,
+      "physics.gate-output",
+      "physics.gate-output"
+    ],
+    "apma.27.0": [
+      "physics.gate-output",
+      "physics.gate-output",
+      null
+    ],
+    "apma.27.1": [
+      null,
+      "physics.gate-output",
+      "physics.gate-output"
+    ],
+    "apma.27.twist": [
+      "physics.gate-output",
+      "physics.gate-output",
+      null,
+      "physics.gate-output"
+    ],
+    "apma.28.paper": [
+      "apma.a.stress-strain",
+      "apma.a.stress-strain",
+      "apma.a.stress-strain",
+      null
+    ],
+    "apma.28.0": [
+      null,
+      "apma.a.stress-strain",
+      "apma.a.stress-strain"
+    ],
+    "apma.28.1": [
+      "apma.a.stress-strain",
+      null,
+      "apma.a.stress-strain"
+    ],
+    "apma.28.twist": [
+      "apma.a.stress-strain",
+      "apma.a.stress-strain",
+      "apma.a.stress-strain",
+      null
+    ],
+    "apma.29.paper": [
+      "phy.temperature-interval",
+      null,
+      "phy.temperature-interval",
+      "phy.temperature-interval"
+    ],
+    "apma.29.0": [
+      "phy.temperature-interval",
+      null,
+      "phy.temperature-interval"
+    ],
+    "apma.29.1": [
+      "phy.temperature-interval",
+      "phy.temperature-interval",
+      null
+    ],
+    "apma.29.twist": [
+      null,
+      "phy.temperature-interval",
+      "phy.temperature-interval",
+      "phy.temperature-interval"
+    ],
+    "apma.30.paper": [
+      "physics.diode-path",
+      "physics.diode-path",
+      null,
+      "physics.diode-path"
+    ],
+    "apma.30.0": [
+      "physics.diode-path",
+      null,
+      "physics.diode-path"
+    ],
+    "apma.30.1": [
+      null,
+      "physics.diode-path",
+      "physics.diode-path"
+    ],
+    "apma.30.twist": [
+      "physics.diode-path",
+      null,
+      "physics.diode-path",
+      "physics.diode-path"
+    ]
+  }
+}

@@ -30,6 +30,8 @@ An interactive web app to help **Sai** prepare for the NEET physics exam. Each t
 
 The last four chapters include 60 NEET and JEE Main questions. Each of the 14 interactive diagrams lets Sai change one condition, test a prediction and answer a follow-up question. A diagnostic miss links to the shared Physics clue revision panel for a round of up to three fresh NEET questions. Open [Sai Physics](https://neetphysicsprep.netlify.app/) to practise.
 
+The [APMA Physics paper](https://neetphysicsprep.netlify.app/apma) includes the original 45 questions from 6 December 2026. Every question has a prediction experiment and a one-twist follow-up. Missed clues from all three activities contribute to the same revision rounds as the chapters.
+
 ## Tech stack
 
 - React 18 + Vite

@@ -103,7 +103,7 @@
     function panel() {
       if (!host?.isConnected) return
       const rows=history(), active=pending(), available=active?memory.round:select(rows)
-      const message=active?'Your unfinished round is saved.':available.length?'Try up to three unseen NEET questions on clues from your earlier choices. See the solutions after the round.':rows.length?'You have tried the available fresh questions for these clues. Copy your record for another set.':'Start with chapter practice. When a choice reveals a missed clue, fresh NEET questions will appear here.'
+      const message=active?'Your unfinished round is saved.':available.length?'Try up to three unseen NEET questions on clues from your earlier choices. See the solutions after the round.':rows.length?'You have tried the available fresh questions for these clues. Copy your record for another set.':'Try a chapter question or the APMA paper. When a choice reveals a missed clue, fresh NEET questions will appear here.'
       host.innerHTML=`<section class="sai-cr" aria-label="Clue revision"><h2>Clue revision</h2><p>${message}</p>
         ${canSave?'':'<p data-warning>Progress is available for this visit only. Copy your revision record to keep it.</p>'}
         <div class="sai-cr-actions">${button('start',active?'Resume revision':'Start fresh revision',!available.length)}
@@ -197,7 +197,15 @@
     function reset() {
       memory=initial();save();if(dialog?.open)dialog.close();panel()
     }
-    return {mount,record,reset}
+    function hasMiss(item, selected) {
+      read()
+      return memory.practice.some(e => e.item === item && e.clue && e.selected === selected)
+    }
+    function hasActivity() {
+      read()
+      return memory.practice.length > 0 || memory.seen.length > 0
+    }
+    return {mount,record,reset,hasMiss,hasActivity}
   }
   window.SaiClueRevision={create}
 })()

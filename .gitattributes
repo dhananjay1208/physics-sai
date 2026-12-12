@@ -1,0 +1,5 @@
+# These four sources are embedded verbatim in the APMA document.
+src/data/apma/notebook.html text eol=lf
+src/data/apma/paper.js text eol=lf
+src/data/apma/questions.json text eol=lf
+src/data/apma/followups.json text eol=lf

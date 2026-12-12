@@ -1,0 +1,1178 @@
+{
+  "clues": [
+    {
+      "id": "apma.a.stress-strain",
+      "title": "Read axial stress and strain before comparing Young’s moduli"
+    },
+    {
+      "id": "apma.a.axial-extension",
+      "title": "Compare force × original length divided by area × Young’s modulus"
+    },
+    {
+      "id": "apma.a.parallel-current",
+      "title": "Combine opposing coil and capacitor currents at the supply junction"
+    },
+    {
+      "id": "apma.a.junction-bias",
+      "title": "Use the p-to-n voltage difference to predict depletion width"
+    },
+    {
+      "id": "apma.a.equilibrium-response",
+      "title": "Displace slightly to either side and see where the force points"
+    },
+    {
+      "id": "apma.a.breaking-area",
+      "title": "Multiply the breaking stress by the cross-sectional area carrying the load"
+    },
+    {
+      "id": "apma.a.bulk-fraction",
+      "title": "Compare pressure change with fractional volume change"
+    },
+    {
+      "id": "apma.a.hanging-weight",
+      "title": "Include the weight of everything supported below the section"
+    },
+    {
+      "id": "apma.a.ice-budget",
+      "title": "Compare available heat with the amount needed to melt all the ice"
+    },
+    {
+      "id": "apma.a.heat-rate",
+      "title": "Use kAΔT/L for heat supplied each second and match it to the required energy"
+    }
+  ],
+  "questions": [
+    {
+      "id": "apma.a.revision.ss.1",
+      "clue": "apma.a.stress-strain",
+      "stem": "On the straight portion of a wire’s tensile graph, increasing the strain from 0.05% to 0.15% increases the stress from 100 MPa to 300 MPa. What is its Young’s modulus?",
+      "options": [
+        "2 GPa",
+        "200 GPa",
+        "300 GPa",
+        "0.20 GPa"
+      ],
+      "answer": 1,
+      "miss": [
+        "This uses 0.10 directly for the strain interval. Divide the percentage by 100 first.",
+        "",
+        "The stress at the second reading is 300 MPa. For a slope, pair the change in stress with the change in strain.",
+        "The stress change itself is 0.20 GPa. It still has to be divided by the fractional strain change."
+      ],
+      "steps": [
+        "The stress rises by 200 MPa. A rise of 0.10 percentage points in strain is a fractional rise of 0.001.",
+        "Divide 200 MPa by 0.001. The result is 200,000 MPa, or 200 GPa."
+      ],
+      "transfer": "On a graph with percent strain, convert each horizontal interval into a fraction before calculating the slope.",
+      "reference": "NCERT XI Physics, Mechanical Properties of Solids, Young’s modulus",
+      "url": "https://ncert.nic.in/textbook/pdf/keph201.pdf"
+    },
+    {
+      "id": "apma.a.revision.ss.2",
+      "clue": "apma.a.stress-strain",
+      "stem": "Two rods P and Q have cross-sectional areas A and 2A and Young’s moduli 3Y and Y respectively. They are given the same small fractional increase in length. What is the ratio of the tensile forces P : Q?",
+      "options": [
+        "3 : 1",
+        "1 : 2",
+        "2 : 3",
+        "3 : 2"
+      ],
+      "answer": 3,
+      "miss": [
+        "That is the stress ratio. Converting each stress into a force also uses its rod’s area.",
+        "Equal strain need not give equal stress in two different materials. Include Young’s modulus.",
+        "This reverses the requested P-to-Q ratio. P has the larger product of stiffness and area.",
+        ""
+      ],
+      "steps": [
+        "Equal strain makes the stress ratio equal to the modulus ratio, 3 : 1.",
+        "Force is stress × area. Multiply the stress factors by A and 2A to get 3A : 2A."
+      ],
+      "transfer": "Separate the two conversions: strain gives stress through Y, and stress gives force through area.",
+      "reference": "NCERT XI Physics, Mechanical Properties of Solids, Young’s modulus",
+      "url": "https://ncert.nic.in/textbook/pdf/keph201.pdf"
+    },
+    {
+      "id": "apma.a.revision.ph.1",
+      "clue": "phy.phase-energy",
+      "stem": "At atmospheric pressure a heater warms a mass of water from 10°C to 70°C in 2 minutes. At the same power, how long does it take to turn that entire mass of liquid, already at 100°C, into steam at 100°C? Ignore losses. Use c = 4.2 J/(g·K) and L = 2268 J/g.",
+      "options": [
+        "18 minutes",
+        "2 minutes",
+        "9 minutes",
+        "0 minutes"
+      ],
+      "answer": 0,
+      "miss": [
+        "",
+        "The mass and power stay fixed, but each gram needs a different amount of energy for boiling.",
+        "Nine is the ratio of the two energies. Apply it to the measured two-minute interval.",
+        "The water can absorb latent heat while its temperature stays at 100°C."
+      ],
+      "steps": [
+        "The first change needs 4.2 × 60 = 252 J per gram.",
+        "Boiling requires 2268 J per gram, which is 9 times as much. Equal power makes the time 9 × 2 = 18 minutes."
+      ],
+      "transfer": "Compare energy per gram for the two processes. At constant power, the same ratio compares their times.",
+      "reference": "NCERT XI Physics, Thermal Properties of Matter, change of state and latent heat",
+      "url": "https://ncert.nic.in/textbook/pdf/keph203.pdf"
+    },
+    {
+      "id": "apma.a.revision.ph.2",
+      "clue": "phy.phase-energy",
+      "stem": "Two insulated heaters deliver equal constant powers to different pure liquids, each already at its normal boiling point. Heater A completely evaporates a 20 g sample in 4 minutes. Heater B evaporates a 30 g sample in 3 minutes. What is the ratio of latent heats per unit mass, Lₐ : Lᵦ?",
+      "options": [
+        "4 : 3",
+        "2 : 3",
+        "2 : 1",
+        "1 : 2"
+      ],
+      "answer": 2,
+      "miss": [
+        "This compares the total heating times. Each heater evaporates a different mass, so compare the energy for one gram.",
+        "This is just the mass ratio. The heat supplied also depends on time.",
+        "",
+        "This is the ratio of mass evaporated per minute. More mass evaporated per minute means less energy needed per gram."
+      ],
+      "steps": [
+        "At boiling, the heat input is mL. Since the heater powers are equal, the heat delivered is proportional to time.",
+        "Compare time per gram: (4/20)/(3/30) = 2. A needs twice as much energy per gram as B."
+      ],
+      "transfer": "When the temperature stays at the boiling point, use energy per gram of liquid evaporated.",
+      "reference": "NCERT XI Physics, Thermal Properties of Matter, change of state and latent heat",
+      "url": "https://ncert.nic.in/textbook/pdf/keph203.pdf"
+    },
+    {
+      "id": "apma.a.revision.ax.1",
+      "clue": "apma.a.axial-extension",
+      "stem": "Two wires of the same material are joined end to end between a ceiling and a light load. The upper wire has length 2L and area 3A. The lower wire has length L and area A. Ignore wire weights and stay in the elastic range. The load moves down 5.0 mm when applied. How far does the junction move down?",
+      "options": [
+        "3.0 mm",
+        "2.5 mm",
+        "5.0 mm",
+        "2.0 mm"
+      ],
+      "answer": 3,
+      "miss": [
+        "That is the extension of the lower wire. Only the upper wire moves the junction away from the fixed ceiling.",
+        "Equal tension does not guarantee equal extension. Compare L/A for each piece.",
+        "The load moves through the sum of both extensions. The junction moves through only one.",
+        ""
+      ],
+      "steps": [
+        "The tension and Young’s modulus are common, so extensions are in the ratio (2L/3A) : (L/A) = 2 : 3.",
+        "The upper wire accounts for two fifths of the total 5.0 mm. Its 2.0 mm extension is the junction displacement."
+      ],
+      "transfer": "Draw the positions from the fixed support. A point moves through the extensions of the pieces between it and that support.",
+      "reference": "NCERT XI Physics, Mechanical Properties of Solids, tensile stress and longitudinal strain",
+      "url": "https://ncert.nic.in/textbook/pdf/keph201.pdf"
+    },
+    {
+      "id": "apma.a.revision.ax.2",
+      "clue": "apma.a.axial-extension",
+      "stem": "A wire of length L and area A extends by x under a small load F. A second wire has length 3L, area 2A and twice the Young’s modulus. What force would make the second wire extend by the same x?",
+      "options": [
+        "3F/4",
+        "4F/3",
+        "4F",
+        "2F/3"
+      ],
+      "answer": 1,
+      "miss": [
+        "This is the ratio of extensions under equal forces. To make the extensions equal you need the inverse force factor.",
+        "",
+        "The double area and double modulus raise the force needed, but the second wire’s extra length also helps it stretch.",
+        "This includes the area and length factors but misses the doubled Young’s modulus."
+      ],
+      "steps": [
+        "Rearrange extension = FL/(AY) to F = xAY/L.",
+        "For fixed x, the new force factor is 2 × 2 ÷ 3 = 4/3."
+      ],
+      "transfer": "Check which quantity is held fixed. Solving for the force puts the length in the denominator.",
+      "reference": "NCERT XI Physics, Mechanical Properties of Solids, tensile stress and longitudinal strain",
+      "url": "https://ncert.nic.in/textbook/pdf/keph201.pdf"
+    },
+    {
+      "id": "apma.a.revision.pc.1",
+      "clue": "apma.a.parallel-current",
+      "stem": "An ideal inductor and capacitor in parallel each carry 0.60 A rms at a particular frequency. At the same frequency and voltage, a second capacitor identical to the first is connected in parallel. What rms current does the source now supply?",
+      "options": [
+        "1.80 A, leading the voltage",
+        "0 A",
+        "0.60 A, leading the voltage",
+        "0.60 A, lagging the voltage"
+      ],
+      "answer": 2,
+      "miss": [
+        "This adds all three magnitudes. The coil and capacitor currents have opposite phases.",
+        "Adding a second capacitor changes the balance of the reactive currents.",
+        "",
+        "The magnitude is right, but the two capacitors together carry the larger reactive current."
+      ],
+      "steps": [
+        "The two capacitor currents are in phase with each other, giving 1.20 A leading.",
+        "The coil contributes 0.60 A in the opposite phasor direction. Subtraction leaves 0.60 A leading."
+      ],
+      "transfer": "Group all capacitive branches together before comparing their current with the inductive total.",
+      "reference": "NCERT XII Physics, Alternating Current, phase of current in ideal inductors and capacitors",
+      "url": "https://ncert.nic.in/textbook/pdf/leph107.pdf"
+    },
+    {
+      "id": "apma.a.revision.pc.2",
+      "clue": "apma.a.parallel-current",
+      "stem": "A resistor takes 8 A rms from an AC supply. An ideal inductive branch takes 8 A rms and an ideal capacitive branch takes 2 A rms in parallel with it. All three share the same sinusoidal voltage. What does the supply ammeter read?",
+      "options": [
+        "10 A rms",
+        "18 A rms",
+        "6 A rms",
+        "14 A rms"
+      ],
+      "answer": 0,
+      "miss": [
+        "",
+        "This treats all three currents as in phase. The coil and capacitor oppose one another.",
+        "This is the net reactive current. The resistor also draws current in phase with the voltage.",
+        "The 8 A resistive current and the 6 A net reactive current are at right angles on a phasor diagram."
+      ],
+      "steps": [
+        "First subtract the opposing reactive contributions: 8 − 2 = 6 A inductive.",
+        "Combine that with the 8 A resistive branch at right angles: √(6² + 8²) = 10 A."
+      ],
+      "transfer": "For parallel RLC branches, subtract the two reactive currents first, then combine their difference with the resistive current.",
+      "reference": "NCERT XII Physics, Alternating Current, phase of current in ideal inductors and capacitors",
+      "url": "https://ncert.nic.in/textbook/pdf/leph107.pdf"
+    },
+    {
+      "id": "apma.a.revision.jn.1",
+      "clue": "apma.a.junction-bias",
+      "stem": "The p-side and n-side of a junction are initially at −0.20 V and +0.10 V. Which change gives the junction zero applied bias?",
+      "options": [
+        "Raise both sides by 0.30 V",
+        "Raise only the p-side by 0.30 V",
+        "Lower only the p-side by 0.30 V",
+        "Raise only the n-side by 0.30 V"
+      ],
+      "answer": 1,
+      "miss": [
+        "An equal shift preserves the original −0.30 V junction voltage.",
+        "",
+        "This takes the p-side farther below the n-side and increases the reverse bias.",
+        "Raising the already higher side increases the voltage difference."
+      ],
+      "steps": [
+        "Zero applied bias means equal external potentials on the two sides.",
+        "Raising the p-side from −0.20 V to +0.10 V makes it equal to the unchanged n-side. The built-in junction barrier still exists."
+      ],
+      "transfer": "Write the two final terminal potentials side by side before naming the bias.",
+      "reference": "NCERT XII Physics, Semiconductor Electronics, p–n junction under forward and reverse bias",
+      "url": "https://ncert.nic.in/textbook/pdf/leph206.pdf"
+    },
+    {
+      "id": "apma.a.revision.jn.2",
+      "clue": "apma.a.junction-bias",
+      "stem": "Identical p–n junctions are at the same temperature and below breakdown. Their (p-side, n-side) terminal potentials are P: (−1.1 V, −1.3 V), Q: (+2.0 V, +2.0 V), R: (+0.2 V, +0.5 V). Which lists the depletion widths from narrowest to widest?",
+      "options": [
+        "R, Q, P",
+        "Q, P, R",
+        "P, R, Q",
+        "P, Q, R"
+      ],
+      "answer": 3,
+      "miss": [
+        "This reverses the effect of the applied bias. Forward bias narrows the depletion region.",
+        "At zero bias there is already a depletion region. Forward bias makes it narrower than its zero-bias width.",
+        "The reverse-biased junction has a wider depletion region than the unbiased junction.",
+        ""
+      ],
+      "steps": [
+        "Compute p minus n: P is +0.2 V, Q is zero, and R is −0.3 V.",
+        "P is forward-biased, Q unbiased and R reverse-biased. Forward bias narrows the region and reverse bias widens it."
+      ],
+      "transfer": "A negative absolute potential can still be higher than the potential on the other side. Subtract before ranking widths.",
+      "reference": "NCERT XII Physics, Semiconductor Electronics, p–n junction under forward and reverse bias",
+      "url": "https://ncert.nic.in/textbook/pdf/leph206.pdf"
+    },
+    {
+      "id": "apma.a.revision.eq.1",
+      "clue": "apma.a.equilibrium-response",
+      "stem": "A bead moves on a straight track. At x = 2 cm its net force is zero. For nearby points to the left and right of 2 cm, the net force points right on both sides. After a tiny displacement from rest, what happens?",
+      "options": [
+        "It accelerates towards 2 cm from the left and away from 2 cm from the right",
+        "It accelerates towards 2 cm from either side",
+        "It accelerates away from 2 cm from either side",
+        "It stays at rest at either displaced point"
+      ],
+      "answer": 0,
+      "miss": [
+        "",
+        "A rightward push on a bead to the right of 2 cm takes it farther away.",
+        "On the left side, moving right initially reduces the distance to 2 cm.",
+        "The force vanishes at 2 cm itself. The force is given as rightward at the nearby points."
+      ],
+      "steps": [
+        "Mark both trial points on a line and draw a rightward force arrow at each one.",
+        "The left arrow points toward 2 cm, while the right arrow points away. The equilibrium does not restore the bead from both sides."
+      ],
+      "transfer": "Check the force after a displacement on each side. A single test on one side can give the wrong stability conclusion.",
+      "reference": "NCERT XI Physics, Work, Energy and Power, potential energy and conservative force",
+      "url": "https://ncert.nic.in/textbook/pdf/keph105.pdf"
+    },
+    {
+      "id": "apma.a.revision.eq.2",
+      "clue": "apma.a.equilibrium-response",
+      "stem": "Near x = a the potential energy of a particle is U = U₀ + b(x − a)⁴, with b positive. Which description applies to a particle displaced a little from rest at x = a?",
+      "options": [
+        "It is free of force throughout the region",
+        "It is pushed away from a on both sides",
+        "It is pushed towards a, with force magnitude proportional to |x − a|³",
+        "It undergoes an exactly linear restoring force"
+      ],
+      "answer": 2,
+      "miss": [
+        "A horizontal tangent at x = a establishes zero force there only. The potential changes on either side.",
+        "The potential rises away from its minimum. Force points downhill toward the minimum.",
+        "",
+        "A stable equilibrium can have a nonlinear restoring force. Differentiate the fourth power."
+      ],
+      "steps": [
+        "The energy has a minimum at a: displacing in either direction increases U.",
+        "The force is −dU/dx = −4b(x − a)³. This has the opposite sign to the displacement and a cubic magnitude."
+      ],
+      "transfer": "Stability asks whether the force restores. Simple harmonic motion additionally needs a force proportional to the first power of displacement.",
+      "reference": "NCERT XI Physics, Work, Energy and Power, potential energy and conservative force",
+      "url": "https://ncert.nic.in/textbook/pdf/keph105.pdf"
+    },
+    {
+      "id": "apma.a.revision.br.1",
+      "clue": "apma.a.breaking-area",
+      "stem": "Six straight strands of the same length and material share a load equally. Each strand has half the radius of a single wire that breaks at load F. What total breaking load does the ideal six-strand bundle support?",
+      "options": [
+        "3F",
+        "F/4",
+        "6F",
+        "3F/2"
+      ],
+      "answer": 3,
+      "miss": [
+        "Halving radius quarters each strand’s area. It does not halve the area.",
+        "This is the limit for one thin strand. All six carry the load together.",
+        "Each strand is thinner than the original wire, so its individual load limit is lower.",
+        ""
+      ],
+      "steps": [
+        "The breaking stress is the same for all the wires. Each thin strand has one quarter the original area and breaks at F/4.",
+        "Six equally loaded strands therefore support 6 × F/4 = 3F/2."
+      ],
+      "transfer": "For equal parallel strands, add the cross-sectional areas that actually carry load.",
+      "reference": "NCERT XI Physics, Mechanical Properties of Solids, stress–strain curves and breaking stress",
+      "url": "https://ncert.nic.in/textbook/pdf/keph201.pdf"
+    },
+    {
+      "id": "apma.a.revision.br.2",
+      "clue": "apma.a.breaking-area",
+      "stem": "Wire P of diameter 2.0 mm breaks at 90 N. Wire Q of a different material has diameter 3.0 mm and breaks at 135 N. What is the breaking stress ratio P : Q?",
+      "options": [
+        "2 : 3",
+        "3 : 2",
+        "1 : 1",
+        "4 : 9"
+      ],
+      "answer": 1,
+      "miss": [
+        "This compares the breaking forces alone. The two cross sections differ.",
+        "",
+        "The diameter ratio matches the load ratio, but area varies as diameter squared.",
+        "This is the area ratio. Compare force per unit area to obtain the breaking stress."
+      ],
+      "steps": [
+        "Breaking stress is load divided by cross-sectional area. Use area proportional to diameter squared.",
+        "The ratio P/Q is (90/135) × (3²/2²) = (2/3) × (9/4) = 3/2."
+      ],
+      "transfer": "A larger breaking load can come from a thicker sample. Divide by its area before comparing the materials.",
+      "reference": "NCERT XI Physics, Mechanical Properties of Solids, stress–strain curves and breaking stress",
+      "url": "https://ncert.nic.in/textbook/pdf/keph201.pdf"
+    },
+    {
+      "id": "apma.a.revision.bk.1",
+      "clue": "apma.a.bulk-fraction",
+      "stem": "Under an additional uniform pressure of 4.0 MPa, a solid’s volume falls from 600.0 cm³ to 599.4 cm³. What is its bulk modulus for this small change?",
+      "options": [
+        "4.0 MPa",
+        "40 MPa",
+        "4.0 GPa",
+        "2.4 MPa"
+      ],
+      "answer": 2,
+      "miss": [
+        "This is the applied pressure change. Divide by the fractional loss of volume.",
+        "The loss is 0.1%, which is 0.001 as a fraction, rather than 0.1.",
+        "",
+        "Multiplying by the loss in cubic centimetres does not produce a modulus. Use loss divided by original volume."
+      ],
+      "steps": [
+        "The lost volume is 0.6 cm³ out of 600.0 cm³, giving a fractional compression of 0.001.",
+        "The bulk modulus is 4.0 MPa ÷ 0.001 = 4000 MPa = 4.0 GPa."
+      ],
+      "transfer": "Use the change in volume divided by the original volume, then divide the pressure increase by that fraction.",
+      "reference": "NCERT XI Physics, Mechanical Properties of Solids, bulk modulus",
+      "url": "https://ncert.nic.in/textbook/pdf/keph201.pdf"
+    },
+    {
+      "id": "apma.a.revision.bk.2",
+      "clue": "apma.a.bulk-fraction",
+      "stem": "A uniform sphere made of an isotropic solid shrinks very slightly under a uniform pressure increase. Its diameter falls by 0.020%. Its bulk modulus is 1.5 × 10¹⁰ Pa. What is the approximate pressure increase?",
+      "options": [
+        "9.0 MPa",
+        "3.0 MPa",
+        "6.0 MPa",
+        "900 MPa"
+      ],
+      "answer": 0,
+      "miss": [
+        "",
+        "The measured change is a fractional change in diameter. The bulk modulus uses the fractional change in volume.",
+        "Twice the fractional diameter change is the approximate fractional area change. The whole sphere has three spatial dimensions.",
+        "The small diameter change is 0.00020 as a fraction. Convert the percent before using the modulus."
+      ],
+      "steps": [
+        "Volume is proportional to diameter cubed. For a small change, the fractional loss of volume is about three times the fractional loss of diameter.",
+        "The fractional volume decrease is 3 × 0.00020 = 0.00060. Multiply by the bulk modulus to get 9.0 × 10⁶ Pa = 9.0 MPa."
+      ],
+      "transfer": "Read what the instrument measures. A linear dimension, an area and a volume have different fractional changes.",
+      "reference": "NCERT XI Physics, Mechanical Properties of Solids, bulk modulus",
+      "url": "https://ncert.nic.in/textbook/pdf/keph201.pdf"
+    },
+    {
+      "id": "apma.a.revision.ve.1",
+      "clue": "physics.series-phasors",
+      "stem": "In a series RLC circuit, the rms voltages across the individual ideal elements are 5 V (R), 19 V (L) and 7 V (C). An ideal AC voltmeter spans only the inductor and capacitor together. What does it read?",
+      "options": [
+        "26 V",
+        "12 V",
+        "13 V",
+        "7 V"
+      ],
+      "answer": 1,
+      "miss": [
+        "The inductor and capacitor voltage phasors are opposite in a series circuit. Their magnitudes cannot simply be added.",
+        "",
+        "That is the rms voltage across the whole circuit. The meter connections exclude the 5 V resistive drop.",
+        "That is the voltage across the capacitor alone. Both reactive elements are between the test leads."
+      ],
+      "steps": [
+        "Trace the meter leads: the measured span includes only L and C.",
+        "These voltage phasors oppose one another, leaving |19 − 7| = 12 V rms across that span."
+      ],
+      "transfer": "Identify which elements fall between the meter leads before combining any voltages.",
+      "reference": "NCERT XII Physics, Alternating Current, phasors in a series LCR circuit",
+      "url": "https://ncert.nic.in/textbook/pdf/leph107.pdf"
+    },
+    {
+      "id": "apma.a.revision.ve.2",
+      "clue": "physics.series-phasors",
+      "stem": "Two equal resistors R₁ and R₂ and an ideal coil form a series circuit. One AC voltmeter reads 6 V rms across R₁ alone. A second reads 10 V rms across R₂ and the coil together. What is the rms voltage across the entire circuit?",
+      "options": [
+        "16 V",
+        "20 V",
+        "8 V",
+        "4√13 V"
+      ],
+      "answer": 3,
+      "miss": [
+        "The 10 V reading already combines a resistive and a quadrature voltage. It cannot be added directly to the first meter reading.",
+        "Doubling the 10 V reading would count two coil drops. Only the resistive parts are equal.",
+        "This is the coil voltage inferred from the second reading. The supply also spans both resistors.",
+        ""
+      ],
+      "steps": [
+        "The current is common, so R₂ also drops 6 V. Its voltage is perpendicular to the coil voltage on the phasor diagram. The latter is √(10² − 6²) = 8 V.",
+        "The two resistor drops add in phase to 12 V. The whole-circuit reading is √(12² + 8²) = √208 = 4√13 V."
+      ],
+      "transfer": "When voltmeter spans overlap different kinds of element, separate a mixed reading into resistive and reactive parts first.",
+      "reference": "NCERT XII Physics, Alternating Current, phasors in a series LCR circuit",
+      "url": "https://ncert.nic.in/textbook/pdf/leph107.pdf"
+    },
+    {
+      "id": "apma.a.revision.ow.1",
+      "clue": "apma.a.hanging-weight",
+      "stem": "A uniform vertical wire is 10 m long and weighs 2 N per metre. A 6 N object hangs at the bottom. What tensile force acts at a cross section 3 m below the top when the system is at rest?",
+      "options": [
+        "20 N",
+        "26 N",
+        "12 N",
+        "14 N"
+      ],
+      "answer": 0,
+      "miss": [
+        "",
+        "This is the force at the top of the entire wire. There are only 7 m of wire below the specified section.",
+        "This counts the 3 m above the section together with the object. Count the wire below it.",
+        "This accounts for the 7 m of wire below but leaves out the 6 N object."
+      ],
+      "steps": [
+        "A cut 3 m below the top leaves 10 − 3 = 7 m of wire underneath it.",
+        "That portion weighs 14 N. Add the object at its lower end to find the supporting force, 14 + 6 = 20 N."
+      ],
+      "transfer": "Imagine cutting the wire at the stated position. The tension must support everything that would fall below the cut.",
+      "reference": "NCERT XI Physics, Mechanical Properties of Solids, tensile stress and applications of elasticity",
+      "url": "https://ncert.nic.in/textbook/pdf/keph201.pdf"
+    },
+    {
+      "id": "apma.a.revision.ow.2",
+      "clue": "apma.a.hanging-weight",
+      "stem": "Long, uniform vertical wires P and Q hang under their own weight on the same planet. The material of Q has twice the breaking stress and three times the density of P. Q also has twice P’s diameter. What is the greatest self-supporting length ratio Q : P?",
+      "options": [
+        "8 : 3",
+        "3 : 2",
+        "2 : 3",
+        "2 : 1"
+      ],
+      "answer": 2,
+      "miss": [
+        "The larger area increases both breaking force and weight per metre by the same factor. It cancels.",
+        "Raising density adds weight per metre and reduces the allowable length. The strength-to-density ratio is wanted.",
+        "",
+        "This includes the higher breaking stress but misses the extra weight from the higher density."
+      ],
+      "steps": [
+        "At the top, the wire supports weight ρALg. Dividing by area gives a stress of ρLg.",
+        "The limiting length is breaking stress divided by ρg. Q gains a factor 2 in strength and loses a factor 3 in density, giving 2 : 3."
+      ],
+      "transfer": "Check whether a force term and the supported weight both contain area before making a diameter correction.",
+      "reference": "NCERT XI Physics, Mechanical Properties of Solids, tensile stress and applications of elasticity",
+      "url": "https://ncert.nic.in/textbook/pdf/keph201.pdf"
+    },
+    {
+      "id": "apma.a.revision.tm.1",
+      "clue": "phy.temperature-interval",
+      "stem": "A thermometer with uniform divisions reads 5 in melting ice. An independent standard shows that a second bath is at 25°C when this thermometer reads 35. What reading should it give in steam at 100°C under standard pressure?",
+      "options": [
+        "120",
+        "140",
+        "105",
+        "125"
+      ],
+      "answer": 3,
+      "miss": [
+        "The scale rises by 120 divisions between ice and steam. Its reading already starts at 5.",
+        "Multiplying the absolute reading of 35 by four also multiplies its initial offset. Scale the rise from the ice reading.",
+        "This assumes one division per degree. The calibration data give 30 divisions per 25°C.",
+        ""
+      ],
+      "steps": [
+        "The thermometer rises by 35 − 5 = 30 divisions for 25°C, or 1.2 divisions per degree.",
+        "At 100°C its reading is the initial 5 plus 100 × 1.2 = 125."
+      ],
+      "transfer": "When calibrating a scale, find the size of a division from differences. Add the starting reading only once.",
+      "reference": "NCERT XI Physics, Thermal Properties of Matter, measurement of temperature",
+      "url": "https://ncert.nic.in/textbook/pdf/keph203.pdf"
+    },
+    {
+      "id": "apma.a.revision.tm.2",
+      "clue": "phy.temperature-interval",
+      "stem": "At standard pressure, scale A reads 5 at freezing water and 45 at boiling water. Scale B reads −30 and +30 at the same two temperatures. Both are linear. When A reads 35, what does B read?",
+      "options": [
+        "+45",
+        "+15",
+        "+22.5",
+        "0"
+      ],
+      "answer": 1,
+      "miss": [
+        "This is the rise above B’s freezing reading. Add that rise to −30.",
+        "",
+        "This takes three quarters of the upper reading. Use the full interval from −30 to +30.",
+        "A reading of 35 on scale A is three quarters of the way from 5 to 45, beyond the midpoint."
+      ],
+      "steps": [
+        "A has climbed (35 − 5)/(45 − 5) = 3/4 of its calibrated interval.",
+        "Move the same fraction across B: −30 + (3/4) × 60 = +15."
+      ],
+      "transfer": "For two linear scales, match fractions of the interval between fixed points.",
+      "reference": "NCERT XI Physics, Thermal Properties of Matter, measurement of temperature",
+      "url": "https://ncert.nic.in/textbook/pdf/keph203.pdf"
+    },
+    {
+      "id": "apma.a.revision.ib.1",
+      "clue": "apma.a.ice-budget",
+      "stem": "In an insulated vessel, 120 g of water at 40°C is poured over 40 g of ice at 0°C. Take c for water as 1 cal/(g·°C) and latent heat of fusion as 80 cal/g. Which final state is reached?",
+      "options": [
+        "160 g of liquid water at 0°C",
+        "160 g of liquid water at 13.3°C",
+        "160 g of liquid water at 10°C",
+        "120 g of water and 40 g of ice at 0°C"
+      ],
+      "answer": 2,
+      "miss": [
+        "There is still heat available after all the ice melts. Use it to find the temperature above 0°C.",
+        "This uses only the original 120 g of water for the final warming step. Melted ice joins the liquid.",
+        "",
+        "The warm water can provide more than the 3200 cal needed to melt the ice."
+      ],
+      "steps": [
+        "Cooling the warm water to 0°C would supply 120 × 40 = 4800 cal. Melting the ice needs 40 × 80 = 3200 cal.",
+        "All the ice melts, leaving 1600 cal. Shared by 160 g of liquid, that gives a 10°C final temperature."
+      ],
+      "transfer": "If all the ice can melt, spend any heat left on the whole final mass of water.",
+      "reference": "NCERT XI Physics, Thermal Properties of Matter, calorimetry and latent heat",
+      "url": "https://ncert.nic.in/textbook/pdf/keph203.pdf"
+    },
+    {
+      "id": "apma.a.revision.ib.2",
+      "clue": "apma.a.ice-budget",
+      "stem": "A 20 g piece of ice is at −10°C. What is the minimum mass of water at 25°C that can just turn it into liquid at 0°C in an insulated cup? Use 0.50 cal/(g·°C) for ice, 1.0 cal/(g·°C) for water, and 80 cal/g for melting.",
+      "options": [
+        "68 g",
+        "64 g",
+        "4 g",
+        "85 g"
+      ],
+      "answer": 0,
+      "miss": [
+        "",
+        "This pays for fusion only. The ice must also reach 0°C before melting.",
+        "This pays only for warming the ice to 0°C. It would leave the ice solid.",
+        "85 cal is the required heat per gram of ice. To get a mass of warm water, compare total heat with 25 cal released per gram."
+      ],
+      "steps": [
+        "Warming the ice requires 20 × 0.5 × 10 = 100 cal. Melting it requires another 20 × 80 = 1600 cal.",
+        "Each gram of warm water supplies 25 cal by cooling to 0°C. The threshold mass is (100 + 1600)/25 = 68 g."
+      ],
+      "transfer": "The words “just melts” set the final temperature to 0°C and make heat supplied equal the complete warming-plus-melting cost.",
+      "reference": "NCERT XI Physics, Thermal Properties of Matter, calorimetry and latent heat",
+      "url": "https://ncert.nic.in/textbook/pdf/keph203.pdf"
+    },
+    {
+      "id": "apma.a.revision.cr.1",
+      "clue": "apma.a.heat-rate",
+      "stem": "A uniform cylindrical rod delivers enough heat to melt a small ice sample in time t. An identical sample is melted through a second rod of the same material with half the radius and half the length. Both rod ends are kept at the same respective temperatures as before. Assume steady conduction without heat loss. How long is the second melting time?",
+      "options": [
+        "t/2",
+        "2t",
+        "t",
+        "4t"
+      ],
+      "answer": 1,
+      "miss": [
+        "The shorter rod helps conduction, but halving its radius reduces its area fourfold. The combined heat rate falls.",
+        "",
+        "Radius and length have been reduced by the same factor, but area depends on radius squared.",
+        "This counts only the smaller area. The shorter conduction path partly compensates."
+      ],
+      "steps": [
+        "The second rod has one quarter the cross-sectional area and half the length. Since rate ∝ A/L, its rate is (1/4)/(1/2) = 1/2 of the first.",
+        "The same ice mass needs the same heat. At half the rate it takes twice the time."
+      ],
+      "transfer": "Take the reciprocal of the rate factor when the same heat must be delivered.",
+      "reference": "NCERT XI Physics, Thermal Properties of Matter, conduction and latent heat",
+      "url": "https://ncert.nic.in/textbook/pdf/keph203.pdf"
+    },
+    {
+      "id": "apma.a.revision.cr.2",
+      "clue": "apma.a.heat-rate",
+      "stem": "A rod of area 2.0 cm² and length 0.20 m conducts heat with its ends held 50 K apart. Its thermal conductivity is 100 W/(m·K). If all the conducted heat melts ice at 0°C, how long will 3.0 g take to melt? Use latent heat 330 J/g.",
+      "options": [
+        "19.8 s",
+        "66 s",
+        "990 s",
+        "198 s"
+      ],
+      "answer": 3,
+      "miss": [
+        "Check the conversion of square centimetres to square metres. Two square centimetres is 0.00020 m².",
+        "At 5 W, 66 s supplies 330 J. That melts one gram, while the question gives three.",
+        "990 is the required energy in joules. Time is that energy divided by the heat rate in watts.",
+        ""
+      ],
+      "steps": [
+        "Convert area to 2.0 × 10⁻⁴ m². The heat rate kAΔT/L is 100 × 0.00020 × 50 / 0.20 = 5 W.",
+        "Melting 3.0 g requires 990 J. A rate of 5 J/s delivers it in 990/5 = 198 s."
+      ],
+      "transfer": "Keep the two units visible. kAΔT/L gives joules per second and mL gives joules.",
+      "reference": "NCERT XI Physics, Thermal Properties of Matter, conduction and latent heat",
+      "url": "https://ncert.nic.in/textbook/pdf/keph203.pdf"
+    },
+    {
+      "id": "apma.a.revision.th.1",
+      "clue": "phy.thermal-resistance",
+      "stem": "Heat flows from a hot block through a 2 K/W stem to a junction. From the junction two rods of 3 K/W and 6 K/W lead to the same cold block. If the hot and cold blocks differ by 24 K, what is the temperature drop across the 6 K/W rod in steady state?",
+      "options": [
+        "12 K",
+        "8 K",
+        "16 K",
+        "24 K"
+      ],
+      "answer": 0,
+      "miss": [
+        "",
+        "This divides the total drop among three rods. Both outgoing rods connect the same two temperatures.",
+        "The larger parallel resistance carries less heat; it does not have a larger end-to-end drop.",
+        "The hot block and junction differ in temperature because heat also passes through the stem."
+      ],
+      "steps": [
+        "The 3 and 6 K/W paths in parallel have equivalent resistance (3 × 6)/(3 + 6) = 2 K/W.",
+        "This parallel group is in series with the 2 K/W stem, so they share the 24 K drop equally. Either branch of the group has the same 12 K drop."
+      ],
+      "transfer": "Mark the junctions shared by two paths. Parallel rods share their temperature drop, while the common stem carries their total heat rate.",
+      "reference": "NCERT XI Physics, Thermal Properties of Matter, conduction and thermal resistance",
+      "url": "https://ncert.nic.in/textbook/pdf/keph203.pdf"
+    },
+    {
+      "id": "apma.a.revision.th.2",
+      "clue": "phy.thermal-resistance",
+      "stem": "Two paths lead from the same hot block to the same cold block. Path P is a single rod with resistance R. Path Q is made of two rods, each of resistance R, joined end to end. With fixed end temperatures in steady state, what fraction of the total heat rate goes through P?",
+      "options": [
+        "1/3",
+        "1/2",
+        "2/3",
+        "3/4"
+      ],
+      "answer": 2,
+      "miss": [
+        "This is the fraction through the two-rod path. P has the smaller resistance.",
+        "Equal end temperatures give an equal drop for the paths, but different heat rates.",
+        "",
+        "There is only one rod in path P. The two rods on Q are in series and contribute a total resistance 2R."
+      ],
+      "steps": [
+        "For a common temperature difference ΔT, the rates are ΔT/R through P and ΔT/(2R) through Q.",
+        "Their ratio is 2 : 1. Of the three equal shares in the total heat rate, two go through P."
+      ],
+      "transfer": "First find the resistance of each complete route. Only then split the incoming heat rate.",
+      "reference": "NCERT XI Physics, Thermal Properties of Matter, conduction and thermal resistance",
+      "url": "https://ncert.nic.in/textbook/pdf/keph203.pdf"
+    },
+    {
+      "id": "apma.a.revision.sp.1",
+      "clue": "physics.transition-gap",
+      "stem": "An atom can fall from level P to Q by emitting a 600 nm photon, then from Q to S by emitting a 400 nm photon. If an allowed direct P → S transition occurs instead, what is its photon wavelength?",
+      "options": [
+        "1000 nm",
+        "200 nm",
+        "500 nm",
+        "240 nm"
+      ],
+      "answer": 3,
+      "miss": [
+        "Photon energies add across successive drops. Wavelengths themselves are inversely proportional to energy.",
+        "Subtracting the wavelengths does not give the energy difference between P and S.",
+        "The direct photon carries the sum of the two energies, so its wavelength must be shorter than both original wavelengths.",
+        ""
+      ],
+      "steps": [
+        "The full energy gap is hc/600 nm + hc/400 nm. Cancel hc to get 1/λ = 1/600 + 1/400 in inverse nanometres.",
+        "The sum is 5/1200, so λ = 240 nm."
+      ],
+      "transfer": "For a cascade with fixed initial and final states, add the photon energies or frequencies.",
+      "reference": "NCERT XII Physics, Atoms, hydrogen energy levels and line spectra",
+      "url": "https://ncert.nic.in/textbook/pdf/leph204.pdf"
+    },
+    {
+      "id": "apma.a.revision.sp.2",
+      "clue": "physics.transition-gap",
+      "stem": "Two hydrogen transitions start at n = 4. One ends at n = 2 and the other at n = 1. Given Eₙ = −13.6/n² eV, what is the ratio λ₄→₂ : λ₄→₁?",
+      "options": [
+        "1 : 5",
+        "5 : 1",
+        "2 : 1",
+        "4 : 1"
+      ],
+      "answer": 1,
+      "miss": [
+        "This is the energy-gap ratio. Wavelength varies inversely with the emitted photon energy.",
+        "",
+        "A photon wavelength is determined by the difference of two energy levels. It does not scale directly with the ending level number.",
+        "This compares the two ending-state binding energies and leaves out the common initial energy."
+      ],
+      "steps": [
+        "In units of 13.6 eV the gaps are 1/4 − 1/16 = 3/16 and 1 − 1/16 = 15/16.",
+        "The first photon has one fifth the energy of the second. Its wavelength is therefore five times as large."
+      ],
+      "transfer": "Write both starting and ending terms even when the starting state is the same for both transitions.",
+      "reference": "NCERT XII Physics, Atoms, hydrogen energy levels and line spectra",
+      "url": "https://ncert.nic.in/textbook/pdf/leph204.pdf"
+    },
+    {
+      "id": "apma.a.revision.fr.1",
+      "clue": "physics.reactance-resonance",
+      "stem": "In an ideal parallel LC pair the coil and capacitor currents initially cancel at frequency f. The inductance is changed to 4L and capacitance to C/4, while supply frequency and rms voltage stay fixed. What happens?",
+      "options": [
+        "Both currents remain at their old sizes",
+        "The coil current falls to one quarter while the capacitor current quadruples",
+        "Both branch currents fall to one quarter and still cancel",
+        "Both branch currents quadruple and still cancel"
+      ],
+      "answer": 2,
+      "miss": [
+        "The unchanged LC product preserves resonance, but each branch has a different reactance than before.",
+        "At fixed voltage and frequency, capacitor current is proportional to capacitance, which is now smaller.",
+        "",
+        "At the original frequency both reactances are four times their old size, so each branch draws less current."
+      ],
+      "steps": [
+        "At fixed f, Xₗ = 2πfL quadruples. With C/4, X꜀ = 1/(2πfC) also quadruples.",
+        "The branch voltages stay fixed, so each current falls to one quarter. The two still have equal sizes and opposite phases."
+      ],
+      "transfer": "Resonance can stay at the same frequency even when the individual currents change. Check each reactance.",
+      "reference": "NCERT XII Physics, Alternating Current, inductive reactance and capacitive reactance",
+      "url": "https://ncert.nic.in/textbook/pdf/leph107.pdf"
+    },
+    {
+      "id": "apma.a.revision.fr.2",
+      "clue": "physics.reactance-resonance",
+      "stem": "At a fixed rms voltage, a coil branch carries 4.0 A and a parallel capacitor carries 1.0 A at 60 Hz. The branches are ideal. At what frequency will their rms currents be equal?",
+      "options": [
+        "120 Hz",
+        "240 Hz",
+        "30 Hz",
+        "60 Hz"
+      ],
+      "answer": 0,
+      "miss": [
+        "",
+        "At four times the frequency the coil current falls fourfold and the capacitor current rises fourfold. They have already crossed.",
+        "Lowering frequency increases the already larger coil current and decreases the capacitor current.",
+        "The given readings differ at 60 Hz. Equality requires changing the frequency."
+      ],
+      "steps": [
+        "If frequency grows by a factor r, the coil current becomes 4/r and the capacitor current becomes r amperes.",
+        "Equality gives 4/r = r, so r = 2. Double 60 Hz to get 120 Hz."
+      ],
+      "transfer": "When the frequency doubles, the capacitor current doubles and the coil current halves. Compare both changes before setting the currents equal.",
+      "reference": "NCERT XII Physics, Alternating Current, inductive reactance and capacitive reactance",
+      "url": "https://ncert.nic.in/textbook/pdf/leph107.pdf"
+    }
+  ],
+  "diagnostics": {
+    "apma.1.paper": [
+      "apma.a.stress-strain",
+      "apma.a.stress-strain",
+      null,
+      "apma.a.stress-strain"
+    ],
+    "apma.1.0": [
+      "apma.a.stress-strain",
+      "apma.a.stress-strain",
+      null
+    ],
+    "apma.1.1": [
+      null,
+      "apma.a.stress-strain",
+      "apma.a.stress-strain"
+    ],
+    "apma.1.twist": [
+      "apma.a.stress-strain",
+      "apma.a.stress-strain",
+      null,
+      "apma.a.stress-strain"
+    ],
+    "apma.2.paper": [
+      "phy.phase-energy",
+      null,
+      "phy.phase-energy",
+      "phy.phase-energy"
+    ],
+    "apma.2.0": [
+      "phy.phase-energy",
+      null,
+      "phy.phase-energy"
+    ],
+    "apma.2.1": [
+      null,
+      "phy.phase-energy",
+      "phy.phase-energy"
+    ],
+    "apma.2.twist": [
+      "phy.phase-energy",
+      null,
+      "phy.phase-energy",
+      "phy.phase-energy"
+    ],
+    "apma.3.paper": [
+      null,
+      "apma.a.axial-extension",
+      "apma.a.axial-extension",
+      "apma.a.axial-extension"
+    ],
+    "apma.3.0": [
+      "apma.a.axial-extension",
+      "apma.a.axial-extension",
+      null
+    ],
+    "apma.3.1": [
+      "apma.a.axial-extension",
+      null,
+      "apma.a.axial-extension"
+    ],
+    "apma.3.twist": [
+      "apma.a.axial-extension",
+      "apma.a.axial-extension",
+      "apma.a.axial-extension",
+      null
+    ],
+    "apma.4.paper": [
+      "apma.a.parallel-current",
+      "apma.a.parallel-current",
+      null,
+      "apma.a.parallel-current"
+    ],
+    "apma.4.0": [
+      null,
+      "physics.reactance-resonance",
+      "apma.a.parallel-current"
+    ],
+    "apma.4.1": [
+      "apma.a.parallel-current",
+      "physics.reactance-resonance",
+      null
+    ],
+    "apma.4.twist": [
+      null,
+      "apma.a.parallel-current",
+      "apma.a.parallel-current",
+      "apma.a.parallel-current"
+    ],
+    "apma.5.paper": [
+      "apma.a.junction-bias",
+      "apma.a.junction-bias",
+      "apma.a.junction-bias",
+      null
+    ],
+    "apma.5.0": [
+      "apma.a.junction-bias",
+      null,
+      "apma.a.junction-bias"
+    ],
+    "apma.5.1": [
+      "apma.a.junction-bias",
+      "apma.a.junction-bias",
+      null
+    ],
+    "apma.5.twist": [
+      "apma.a.junction-bias",
+      "apma.a.junction-bias",
+      null,
+      "apma.a.junction-bias"
+    ],
+    "apma.6.paper": [
+      null,
+      "apma.a.equilibrium-response",
+      "apma.a.equilibrium-response",
+      "apma.a.equilibrium-response"
+    ],
+    "apma.6.0": [
+      "apma.a.equilibrium-response",
+      "apma.a.equilibrium-response",
+      null
+    ],
+    "apma.6.1": [
+      null,
+      "apma.a.equilibrium-response",
+      "apma.a.equilibrium-response"
+    ],
+    "apma.6.twist": [
+      "apma.a.equilibrium-response",
+      null,
+      "apma.a.equilibrium-response",
+      "apma.a.equilibrium-response"
+    ],
+    "apma.7.paper": [
+      "apma.a.breaking-area",
+      null,
+      "apma.a.breaking-area",
+      "apma.a.breaking-area"
+    ],
+    "apma.7.0": [
+      "apma.a.breaking-area",
+      null,
+      "apma.a.breaking-area"
+    ],
+    "apma.7.1": [
+      null,
+      "apma.a.breaking-area",
+      "apma.a.breaking-area"
+    ],
+    "apma.7.twist": [
+      "apma.a.breaking-area",
+      "apma.a.breaking-area",
+      "apma.a.breaking-area",
+      null
+    ],
+    "apma.8.paper": [
+      null,
+      "apma.a.bulk-fraction",
+      "apma.a.bulk-fraction",
+      "apma.a.bulk-fraction"
+    ],
+    "apma.8.0": [
+      null,
+      "apma.a.bulk-fraction",
+      "apma.a.bulk-fraction"
+    ],
+    "apma.8.1": [
+      "apma.a.bulk-fraction",
+      null,
+      "apma.a.bulk-fraction"
+    ],
+    "apma.8.twist": [
+      null,
+      "apma.a.bulk-fraction",
+      "apma.a.bulk-fraction",
+      "apma.a.bulk-fraction"
+    ],
+    "apma.9.paper": [
+      "physics.series-phasors",
+      "physics.series-phasors",
+      "physics.series-phasors",
+      null
+    ],
+    "apma.9.0": [
+      "physics.series-phasors",
+      "physics.series-phasors",
+      null
+    ],
+    "apma.9.1": [
+      null,
+      "physics.series-phasors",
+      "physics.series-phasors"
+    ],
+    "apma.9.twist": [
+      "physics.series-phasors",
+      "physics.series-phasors",
+      null,
+      "physics.series-phasors"
+    ],
+    "apma.10.paper": [
+      null,
+      "apma.a.hanging-weight",
+      "apma.a.hanging-weight",
+      "apma.a.hanging-weight"
+    ],
+    "apma.10.0": [
+      "apma.a.hanging-weight",
+      null,
+      "apma.a.hanging-weight"
+    ],
+    "apma.10.1": [
+      "apma.a.hanging-weight",
+      "apma.a.hanging-weight",
+      null
+    ],
+    "apma.10.twist": [
+      "apma.a.hanging-weight",
+      null,
+      "apma.a.hanging-weight",
+      "apma.a.hanging-weight"
+    ],
+    "apma.11.paper": [
+      null,
+      "phy.temperature-interval",
+      "phy.temperature-interval",
+      "phy.temperature-interval"
+    ],
+    "apma.11.0": [
+      "phy.temperature-interval",
+      null,
+      "phy.temperature-interval"
+    ],
+    "apma.11.1": [
+      null,
+      "phy.temperature-interval",
+      "phy.temperature-interval"
+    ],
+    "apma.11.twist": [
+      "phy.temperature-interval",
+      "phy.temperature-interval",
+      "phy.temperature-interval",
+      null
+    ],
+    "apma.12.paper": [
+      "apma.a.ice-budget",
+      null,
+      "apma.a.ice-budget",
+      "apma.a.ice-budget"
+    ],
+    "apma.12.0": [
+      "apma.a.ice-budget",
+      "apma.a.ice-budget",
+      null
+    ],
+    "apma.12.1": [
+      null,
+      "apma.a.ice-budget",
+      "apma.a.ice-budget"
+    ],
+    "apma.12.twist": [
+      null,
+      "apma.a.ice-budget",
+      "apma.a.ice-budget",
+      "apma.a.ice-budget"
+    ],
+    "apma.13.paper": [
+      "apma.a.heat-rate",
+      "apma.a.heat-rate",
+      null,
+      "apma.a.heat-rate"
+    ],
+    "apma.13.0": [
+      "apma.a.heat-rate",
+      null,
+      "apma.a.heat-rate"
+    ],
+    "apma.13.1": [
+      "apma.a.heat-rate",
+      "apma.a.heat-rate",
+      null
+    ],
+    "apma.13.twist": [
+      "apma.a.heat-rate",
+      null,
+      "apma.a.heat-rate",
+      "apma.a.heat-rate"
+    ],
+    "apma.14.paper": [
+      "phy.thermal-resistance",
+      "phy.thermal-resistance",
+      "phy.thermal-resistance",
+      null
+    ],
+    "apma.14.0": [
+      null,
+      "phy.thermal-resistance",
+      "phy.thermal-resistance"
+    ],
+    "apma.14.1": [
+      "phy.thermal-resistance",
+      null,
+      "phy.thermal-resistance"
+    ],
+    "apma.14.twist": [
+      "phy.thermal-resistance",
+      "phy.thermal-resistance",
+      "phy.thermal-resistance",
+      null
+    ],
+    "apma.15.paper": [
+      "physics.transition-gap",
+      null,
+      "physics.transition-gap",
+      "physics.transition-gap"
+    ],
+    "apma.15.0": [
+      "physics.transition-gap",
+      null,
+      "physics.transition-gap"
+    ],
+    "apma.15.1": [
+      "physics.transition-gap",
+      null,
+      "physics.transition-gap"
+    ],
+    "apma.15.twist": [
+      "physics.transition-gap",
+      "physics.transition-gap",
+      null,
+      "physics.transition-gap"
+    ]
+  }
+}

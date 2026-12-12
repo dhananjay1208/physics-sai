@@ -1,0 +1,1258 @@
+{
+  "clues": [
+    {
+      "id": "apma.c.reactive-sign",
+      "title": "Use current lead or lag to choose the sign of the reactance difference"
+    },
+    {
+      "id": "apma.c.deformation",
+      "title": "Identify the deformation before choosing an elastic modulus"
+    },
+    {
+      "id": "apma.c.meter-span",
+      "title": "Mark the two meter terminals before combining AC voltages"
+    },
+    {
+      "id": "apma.c.carrier-count",
+      "title": "Multiply carrier density by the sample volume to count carriers"
+    },
+    {
+      "id": "apma.c.junction-heat",
+      "title": "Balance the signed heat rates into a steady junction"
+    },
+    {
+      "id": "apma.c.rectified-mean",
+      "title": "Average the signed rectifier output over the entire cycle"
+    },
+    {
+      "id": "apma.c.strain-baseline",
+      "title": "Use the specified reference length when converting strain to extension"
+    },
+    {
+      "id": "apma.c.wave-clock",
+      "title": "Find the phase still to travel before translating it into time"
+    },
+    {
+      "id": "apma.c.conduction-units",
+      "title": "Distinguish total heat rate from heat flux per unit area"
+    }
+  ],
+  "questions": [
+    {
+      "id": "apma.c.rev.two-coils",
+      "clue": "apma.c.reactive-sign",
+      "stem": "An AC supply of fixed frequency drives a series RLC circuit. With its original coil the current leads. Swapping in a coil with twice the inductance makes the current exactly in phase. The capacitor has reactance 48 Ω throughout. What was the original net reactance Xₗ − X꜀?",
+      "options": [
+        "+24 Ω",
+        "−48 Ω",
+        "−24 Ω",
+        "0 Ω"
+      ],
+      "answer": 2,
+      "miss": [
+        "This is the size of the difference. A leading current requires the capacitive term to be larger.",
+        "The capacitor contributed −48 Ω, but the first coil already contributed +24 Ω.",
+        "",
+        "Cancellation describes the circuit after the coil swap. The question asks about the original circuit."
+      ],
+      "steps": [
+        "At the new in-phase setting, the coil and capacitor each have 48 Ω of reactance.",
+        "At fixed frequency, doubling inductance doubles Xₗ. The original coil therefore had Xₗ = 24 Ω.",
+        "The original signed difference was 24 − 48 = −24 Ω. Its negative sign agrees with the observed lead."
+      ],
+      "transfer": "Underline “leads” or “lags”. In series, current leads when X꜀ is larger and lags when Xₗ is larger.",
+      "reference": "NCERT Class XII Physics, Alternating Current, series LCR circuit and phasor representation",
+      "url": "https://ncert.nic.in/textbook/pdf/leph107.pdf#page=10"
+    },
+    {
+      "id": "apma.c.rev.two-identical-meters",
+      "clue": "apma.c.reactive-sign",
+      "stem": "Two series RLC circuits on the same sinusoidal supply each have resistance 12 Ω and impedance magnitude 13 Ω. In A the current leads. In B it lags. Both inductors have reactance 9 Ω. Which pair gives the capacitive reactances in A and B, respectively?",
+      "options": [
+        "14 Ω and 4 Ω",
+        "4 Ω and 14 Ω",
+        "5 Ω and 5 Ω",
+        "14 Ω and 14 Ω"
+      ],
+      "answer": 0,
+      "miss": [
+        "",
+        "Those assignments make A inductive and B capacitive, reversing the stated lead and lag.",
+        "5 Ω is the difference between the two reactances. The question asks for each capacitor’s reactance.",
+        "Equal impedance magnitudes allow opposite signs of the reactance difference. Use B’s lag as well as its meter reading."
+      ],
+      "steps": [
+        "Both circuits have a reactance difference of √(13² − 12²) = 5 Ω.",
+        "In A, the capacitor wins by 5 Ω, giving 9 + 5 = 14 Ω.",
+        "In B, the coil wins by 5 Ω, giving 9 − 5 = 4 Ω."
+      ],
+      "transfer": "Underline “leads” or “lags”. In series, current leads when X꜀ is larger and lags when Xₗ is larger.",
+      "reference": "NCERT Class XII Physics, Alternating Current, series LCR circuit and phasor representation",
+      "url": "https://ncert.nic.in/textbook/pdf/leph107.pdf#page=10"
+    },
+    {
+      "id": "apma.c.rev.safety-lamp",
+      "clue": "physics.gate-output",
+      "stem": "A logic network sends A and B to an AND gate. Its output and C enter an OR gate whose output lights a lamp at logic 1. If A is held at 0, in how many of the four possible (B, C) rows does the lamp light?",
+      "options": [
+        "No rows",
+        "One row",
+        "Four rows",
+        "Two rows"
+      ],
+      "answer": 3,
+      "miss": [
+        "A low first-gate output does not force an OR gate low if its other input is high.",
+        "B is free in this case. Count the C = 1 row for each value of B.",
+        "The OR still needs a high input. Both its inputs are low whenever C = 0.",
+        ""
+      ],
+      "steps": [
+        "With A held at 0, the first AND always sends 0, for either B.",
+        "The final OR then outputs the value of C.",
+        "C is 1 in (0,1) and (1,1). Both rows light the lamp."
+      ],
+      "transfer": "Label the output of the first gate before using it as an input to the second gate.",
+      "reference": "NIOS Senior Secondary Physics, Applications of Semiconductor Devices, digital logic gates",
+      "url": "https://nios.ac.in/media/documents/SrSec312NEW/312_Physics_Eng/312_Physics_Eng_Lesson29.pdf#page=16"
+    },
+    {
+      "id": "apma.c.rev.backward-enable",
+      "clue": "physics.gate-output",
+      "stem": "A and B enter a NOR gate. Its output Y and a separate input C enter a final AND gate. A tester observes a high final output. Which statement must be true?",
+      "options": [
+        "A and B are high and C is high.",
+        "Both A and B are low and C is high.",
+        "Exactly one of A and B is high and C is high.",
+        "Both A and B are low and C is low."
+      ],
+      "answer": 1,
+      "miss": [
+        "With both upper inputs high, NOR sends 0 and the final AND stays low.",
+        "",
+        "Even one high input switches a NOR output low.",
+        "This makes Y high, but the last AND also needs C high."
+      ],
+      "steps": [
+        "A high AND output requires both Y and C to be high.",
+        "A NOR produces a high Y only when both its inputs are low.",
+        "The observation fixes all three input values."
+      ],
+      "transfer": "Label the output of the first gate before using it as an input to the second gate.",
+      "reference": "NIOS Senior Secondary Physics, Applications of Semiconductor Devices, digital logic gates",
+      "url": "https://nios.ac.in/media/documents/SrSec312NEW/312_Physics_Eng/312_Physics_Eng_Lesson29.pdf#page=16"
+    },
+    {
+      "id": "apma.c.rev.pulse-duty",
+      "clue": "physics.rms-heating",
+      "stem": "A 4 Ω resistor carries a 3 A current for the first third of every cycle and zero for the rest. How much energy does it dissipate in 6 s containing a whole number of cycles?",
+      "options": [
+        "24 J",
+        "72 J",
+        "216 J",
+        "12 J"
+      ],
+      "answer": 1,
+      "miss": [
+        "The mean current is 1 A, but squaring the mean current gives the wrong heat. Square the instantaneous current first.",
+        "",
+        "This keeps the resistor at its on-state power for all 6 s, including the zero-current intervals.",
+        "12 W is the mean heating rate. Multiply by the elapsed 6 s for energy."
+      ],
+      "steps": [
+        "Over 6 s, current flows for 2 s and is zero for 4 s.",
+        "While on, its heating rate is 3² × 4 = 36 W.",
+        "The energy released is 36 × 2 = 72 J."
+      ],
+      "transfer": "For a resistor, write heat as mean-square current × resistance × time. Check whether the quoted current is a peak or an RMS value.",
+      "reference": "NCERT Class XII Physics, Alternating Current, mean power and RMS current in a resistor",
+      "url": "https://ncert.nic.in/textbook/pdf/leph107.pdf#page=3"
+    },
+    {
+      "id": "apma.c.rev.heater-efficiency",
+      "clue": "physics.rms-heating",
+      "stem": "A 24 Ω heater runs on 12 V RMS sinusoidal voltage for 10 s. An identical heater is connected to a DC supply of 6 V. How long must the DC heater run to release the same energy?",
+      "options": [
+        "20 s",
+        "10 s",
+        "2.5 s",
+        "40 s"
+      ],
+      "answer": 3,
+      "miss": [
+        "Halving effective voltage quarters the power at fixed resistance. Doubling the time is insufficient.",
+        "Equal resistances alone do not give equal power. Compare the two effective voltages.",
+        "The lower-voltage heater has one quarter of the power. It must run longer to deliver the same energy.",
+        ""
+      ],
+      "steps": [
+        "The AC voltage is already an effective value, so the first power is 12²/24 = 6 W.",
+        "The required energy is 6 × 10 = 60 J. The DC power is 6²/24 = 1.5 W.",
+        "The DC heater needs 60/1.5 = 40 s."
+      ],
+      "transfer": "For a resistor, write heat as mean-square current × resistance × time. Check whether the quoted current is a peak or an RMS value.",
+      "reference": "NCERT Class XII Physics, Alternating Current, mean power and RMS current in a resistor",
+      "url": "https://ncert.nic.in/textbook/pdf/leph107.pdf#page=3"
+    },
+    {
+      "id": "apma.c.rev.tensile-series",
+      "clue": "apma.a.breaking-area",
+      "stem": "Two straight rods of the same material are joined end to end and pulled slowly. Their cross-sectional areas are 2.0 mm² and 5.0 mm². The material breaks at 150 MPa. Ignoring stress concentration at the joint, at what pull does the first rod fail?",
+      "options": [
+        "300 N",
+        "750 N",
+        "1050 N",
+        "150 N"
+      ],
+      "answer": 0,
+      "miss": [
+        "",
+        "This is the capacity of the thicker rod. The thinner rod reaches its limit earlier.",
+        "Adding the two areas assumes they carry the pull side by side. Here the full pull passes through both rods.",
+        "150 MPa gives force per square millimetre. The critical section has two square millimetres."
+      ],
+      "steps": [
+        "In series, the same pull passes through both rods.",
+        "The narrower rod has greater stress and fails first. 150 MPa equals 150 N/mm².",
+        "Its limiting force is 150 × 2.0 = 300 N."
+      ],
+      "transfer": "Find the force carried by each load-bearing area. Convert breaking stress to force using that area.",
+      "reference": "NCERT Class XI Physics, Mechanical Properties of Solids, stress, strain and elastic moduli",
+      "url": "https://ncert.nic.in/textbook/pdf/keph201.pdf#page=3"
+    },
+    {
+      "id": "apma.c.rev.safe-bundle",
+      "clue": "apma.a.breaking-area",
+      "stem": "Each of four identical equally taut wires in a parallel bundle has cross-sectional area 1.5 mm². The design allows a tensile stress of 80 MPa per wire. One wire is removed while the load is supported elsewhere. What total load can the remaining bundle support within that stress limit?",
+      "options": [
+        "120 N",
+        "480 N",
+        "360 N",
+        "40 N"
+      ],
+      "answer": 2,
+      "miss": [
+        "120 N is the permitted force in one wire. Three wires share the total load.",
+        "This includes the wire removed before reloading the bundle.",
+        "",
+        "Dividing a single wire’s capacity by three gives less than one wire could carry. Add the capacities of the load-bearing wires."
+      ],
+      "steps": [
+        "Three wires remain. Each may carry 80 N/mm² × 1.5 mm² = 120 N.",
+        "The wires share the load equally, so simultaneous limiting loads add.",
+        "Three times 120 N gives 360 N."
+      ],
+      "transfer": "Find the force carried by each load-bearing area. Convert breaking stress to force using that area.",
+      "reference": "NCERT Class XI Physics, Mechanical Properties of Solids, stress, strain and elastic moduli",
+      "url": "https://ncert.nic.in/textbook/pdf/keph201.pdf#page=3"
+    },
+    {
+      "id": "apma.c.rev.two-block-tests",
+      "clue": "apma.c.deformation",
+      "stem": "A cube of side 20 mm is tested twice, within its elastic range. In test P, uniform pressure reduces its volume by 0.20%. In test Q, a sideways force shifts its top face 0.10 mm while the bottom stays fixed. Which strains should be used for P and Q, in magnitude?",
+      "options": [
+        "Volume strain 0.20 and shear strain 0.005",
+        "Volume strain 0.002 and longitudinal strain 0.005",
+        "Longitudinal strain 0.002 and shear strain 0.10",
+        "Volume strain 0.002 and shear strain 0.005"
+      ],
+      "answer": 3,
+      "miss": [
+        "The shear ratio is right. Convert 0.20 percent to a fraction by dividing by 100.",
+        "The load in Q is parallel to the face. Its sideways displacement defines shear strain.",
+        "P measures a volume change. Q gives a displacement in millimetres, which still needs to be divided by the height.",
+        ""
+      ],
+      "steps": [
+        "Uniform pressure changes the whole volume, so the relevant fractional change is 0.20/100 = 0.002.",
+        "Sliding one face changes the shape. Small shear strain equals lateral shift divided by separation of the faces.",
+        "The shift is 0.10/20 = 0.005."
+      ],
+      "transfer": "Mark which faces move and in which direction. Use length change for Young’s modulus, volume change for bulk modulus and angular distortion for shear modulus.",
+      "reference": "NCERT Class XI Physics, Mechanical Properties of Solids, stress, strain and elastic moduli",
+      "url": "https://ncert.nic.in/textbook/pdf/keph201.pdf#page=3"
+    },
+    {
+      "id": "apma.c.rev.shear-balance",
+      "clue": "apma.c.deformation",
+      "stem": "Two blocks have equal shear modulus. Their bottom faces are held still. The same small shear stress is applied to each upper face. The heights are h and 3h. If the shorter block’s top shifts by d, how far does the taller block’s top shift?",
+      "options": [
+        "d",
+        "3d",
+        "d/3",
+        "9d"
+      ],
+      "answer": 1,
+      "miss": [
+        "Equal shear strain means equal shift per unit height. The actual heights differ.",
+        "",
+        "This would make the taller block’s shear strain nine times smaller than the shorter block’s.",
+        "Only one length enters the shear-strain ratio. No area or squared height is needed."
+      ],
+      "steps": [
+        "At equal shear stress and equal shear modulus, both blocks have the same shear strain.",
+        "For a small deformation, this strain is top displacement divided by height.",
+        "To keep that ratio fixed at three times the height, the shift must triple."
+      ],
+      "transfer": "Mark which faces move and in which direction. Use length change for Young’s modulus, volume change for bulk modulus and angular distortion for shear modulus.",
+      "reference": "NCERT Class XI Physics, Mechanical Properties of Solids, stress, strain and elastic moduli",
+      "url": "https://ncert.nic.in/textbook/pdf/keph201.pdf#page=3"
+    },
+    {
+      "id": "apma.c.rev.meter-which-span",
+      "clue": "apma.c.meter-span",
+      "stem": "A series circuit of an ideal coil, a capacitor and a resistor is at resonance. Separate ideal AC voltmeters read 18 V across the resistor and 24 V across the coil. One new meter spans the capacitor and resistor together. What is its RMS reading?",
+      "options": [
+        "0 V",
+        "42 V",
+        "30 V",
+        "18 V"
+      ],
+      "answer": 2,
+      "miss": [
+        "Cancellation occurs across L and C together. The meter has the resistor at one of its ends.",
+        "Adding 18 and 24 assumes that the two voltages peak together. Capacitor voltage is a quarter-cycle behind resistor voltage.",
+        "",
+        "18 V is the end-to-end supply voltage here. The new leads exclude the coil."
+      ],
+      "steps": [
+        "At resonance the capacitor voltage has the same magnitude as the coil voltage, 24 V.",
+        "The new meter spans R and C. Their voltages differ in phase by 90°.",
+        "The meter reads √(18² + 24²) = 30 V."
+      ],
+      "transfer": "Trace the path between the meter leads. Mark the phase of each voltage drop on that path.",
+      "reference": "NCERT Class XII Physics, Alternating Current, series LCR circuit and phasor representation",
+      "url": "https://ncert.nic.in/textbook/pdf/leph107.pdf#page=10"
+    },
+    {
+      "id": "apma.c.rev.move-a-lead",
+      "clue": "apma.c.meter-span",
+      "stem": "An ideal AC voltmeter reads 30 V across an ideal coil and a resistor in series. The RMS voltage across the resistor alone is 18 V. A technician moves the leads to the coil alone without changing the circuit. What will the meter read?",
+      "options": [
+        "24 V",
+        "12 V",
+        "48 V",
+        "30 V"
+      ],
+      "answer": 0,
+      "miss": [
+        "",
+        "Arithmetic subtraction assumes the resistor and coil voltages are in phase.",
+        "30 V already includes the resistor contribution. It cannot be added to the resistor reading to isolate the coil.",
+        "The original reading was across two components. Mark which component remains between the new leads."
+      ],
+      "steps": [
+        "The original reading combines two voltages 90° apart.",
+        "The two side lengths of the voltage triangle are the resistor and coil readings. The 30 V value is its hypotenuse.",
+        "The coil reading is √(30² − 18²) = 24 V."
+      ],
+      "transfer": "Trace the path between the meter leads. Mark the phase of each voltage drop on that path.",
+      "reference": "NCERT Class XII Physics, Alternating Current, series LCR circuit and phasor representation",
+      "url": "https://ncert.nic.in/textbook/pdf/leph107.pdf#page=10"
+    },
+    {
+      "id": "apma.c.rev.component-triangle",
+      "clue": "physics.series-phasors",
+      "stem": "A 50 V RMS source drives a series RLC circuit. A voltmeter across the resistor reads 40 V. Current lags the source, and the RMS drop across the capacitor is 18 V. What is the RMS drop across the coil?",
+      "options": [
+        "12 V",
+        "48 V",
+        "30 V",
+        "28 V"
+      ],
+      "answer": 1,
+      "miss": [
+        "A 12 V coil and an 18 V capacitor would give a 6 V net capacitive drop, inconsistent with the measured triangle and lag.",
+        "",
+        "This is the net reactive drop. Add the capacitor drop to obtain the individual coil drop.",
+        "Taking the reactive drop as 50 − 40 = 10 V adds perpendicular voltage components in a straight line."
+      ],
+      "steps": [
+        "The net reactive drop is perpendicular to the 40 V resistive drop, so its size is √(50² − 40²) = 30 V.",
+        "A lagging current makes this circuit inductive. Vₗ exceeds V꜀ by 30 V.",
+        "The coil drop is 18 + 30 = 48 V."
+      ],
+      "transfer": "First subtract the opposing inductive and capacitive drops. Combine that result at right angles to the resistive drop.",
+      "reference": "NCERT Class XII Physics, Alternating Current, series LCR circuit and phasor representation",
+      "url": "https://ncert.nic.in/textbook/pdf/leph107.pdf#page=10"
+    },
+    {
+      "id": "apma.c.rev.twin-series",
+      "clue": "physics.series-phasors",
+      "stem": "Two series RLC circuits use the same AC voltage. In A, R = 8 Ω and Xₗ − X꜀ = +6 Ω. In B, R = 6 Ω and Xₗ − X꜀ = −8 Ω. Which statement about their RMS currents is correct?",
+      "options": [
+        "Their magnitudes are equal with A lagging and B leading its supply.",
+        "A has smaller current because its resistance is larger.",
+        "Their magnitudes are equal with A leading and B lagging its supply.",
+        "Both currents must be in phase with their supplies."
+      ],
+      "answer": 0,
+      "miss": [
+        "",
+        "The meter responds to the full impedance. B’s larger reactive magnitude exactly offsets its smaller resistance.",
+        "The triangle gives the magnitudes correctly. Check the signs of Xₗ − X꜀ for the phase direction.",
+        "Equal impedance magnitudes do not imply resonance. Neither reactive difference is zero."
+      ],
+      "steps": [
+        "For A, Z = √(8² + 6²) = 10 Ω. Exchanging 8 and 6 in B gives the same magnitude.",
+        "The same RMS voltage across equal impedance magnitudes produces equal RMS currents.",
+        "The positive reactive term makes A inductive. The negative term makes B capacitive."
+      ],
+      "transfer": "First subtract the opposing inductive and capacitive drops. Combine that result at right angles to the resistive drop.",
+      "reference": "NCERT Class XII Physics, Alternating Current, series LCR circuit and phasor representation",
+      "url": "https://ncert.nic.in/textbook/pdf/leph107.pdf#page=10"
+    },
+    {
+      "id": "apma.c.rev.carriers-cut",
+      "clue": "apma.c.carrier-count",
+      "stem": "A uniform pure silicon sample at fixed temperature has volume 0.40 cm³. Its electron density is 2.5 × 10¹⁰ cm⁻³. It is cut into pieces of volume 0.10 cm³ and 0.30 cm³ without changing carrier density. How many holes are in the larger piece?",
+      "options": [
+        "1.0 × 10¹⁰",
+        "2.5 × 10⁹",
+        "2.5 × 10¹⁰",
+        "7.5 × 10⁹"
+      ],
+      "answer": 3,
+      "miss": [
+        "This is the hole count in the whole sample before the cut. Use the specified piece.",
+        "This is the count in the 0.10 cm³ piece.",
+        "The density retains this numerical value per cm³. A 0.30 cm³ piece contains a smaller number.",
+        ""
+      ],
+      "steps": [
+        "In an intrinsic sample the electron and hole densities are equal.",
+        "The density is already per cm³, so multiply directly by the larger volume, 0.30 cm³.",
+        "The count is 2.5 × 10¹⁰ × 0.30 = 7.5 × 10⁹ holes."
+      ],
+      "transfer": "Circle the units on the density. Express the occupied volume in the same cubic unit before multiplying.",
+      "reference": "NIOS Senior Secondary Physics, Semiconductors and Semiconducting Devices, intrinsic semiconductors",
+      "url": "https://nios.ac.in/media/documents/SrSec312NEW/312_Physics_Eng/312_Physics_Eng_Lesson28.pdf#page=4"
+    },
+    {
+      "id": "apma.c.rev.carrier-density-from-count",
+      "clue": "apma.c.carrier-count",
+      "stem": "A pure semiconductor cube of edge 2.0 mm contains 4.0 × 10¹⁰ mobile charge carriers in total, counting both electrons and holes. What is its hole density?",
+      "options": [
+        "5.0 × 10¹⁸ m⁻³",
+        "2.5 × 10⁹ m⁻³",
+        "2.5 × 10¹⁸ m⁻³",
+        "2.0 × 10¹⁰ m⁻³"
+      ],
+      "answer": 2,
+      "miss": [
+        "That is the density of both species together. Only half the carriers are holes.",
+        "This uses the number of holes per mm³ but labels it per m³. A cubic metre contains 10⁹ cubic millimetres.",
+        "",
+        "That is the count of holes inside the whole cube. A density also requires its volume."
+      ],
+      "steps": [
+        "Half of the mobile carriers are holes because the material is intrinsic, giving 2.0 × 10¹⁰ holes.",
+        "The volume is (2.0 × 10⁻³ m)³ = 8.0 × 10⁻⁹ m³.",
+        "Divide the hole count by that volume to get 2.5 × 10¹⁸ m⁻³."
+      ],
+      "transfer": "Circle the units on the density. Express the occupied volume in the same cubic unit before multiplying.",
+      "reference": "NIOS Senior Secondary Physics, Semiconductors and Semiconducting Devices, intrinsic semiconductors",
+      "url": "https://nios.ac.in/media/documents/SrSec312NEW/312_Physics_Eng/312_Physics_Eng_Lesson28.pdf#page=4"
+    },
+    {
+      "id": "apma.c.rev.pair-recombination",
+      "clue": "physics.carriers",
+      "stem": "An electrically neutral, isolated intrinsic silicon sample contains 8 × 10⁹ mobile electrons. Later, 3 × 10⁹ electron–hole pairs recombine, with no other changes. How many mobile carriers of both kinds remain, and what is the sample’s net charge?",
+      "options": [
+        "5 × 10⁹ mobile carriers with zero net charge",
+        "1.3 × 10¹⁰ mobile carriers with zero net charge",
+        "1.0 × 10¹⁰ mobile carriers with zero net charge",
+        "1.0 × 10¹⁰ mobile carriers with positive net charge"
+      ],
+      "answer": 2,
+      "miss": [
+        "This counts the remaining electrons alone. Include the same number of holes.",
+        "Each recombined pair removes two mobile carriers from the original total.",
+        "",
+        "An electron fills a hole in each event. No isolated negative charge leaves the sample."
+      ],
+      "steps": [
+        "Initially there are 8 × 10⁹ holes as well as 8 × 10⁹ mobile electrons.",
+        "Recombination removes 3 × 10⁹ of each, leaving 5 × 10⁹ of each kind.",
+        "Their combined count is 1.0 × 10¹⁰. Recombining pairs does not add or remove net charge."
+      ],
+      "transfer": "In pure material, thermal or optical generation creates one mobile electron and one hole together. Identify which species the question asks you to count.",
+      "reference": "NIOS Senior Secondary Physics, Semiconductors and Semiconducting Devices, intrinsic semiconductors",
+      "url": "https://nios.ac.in/media/documents/SrSec312NEW/312_Physics_Eng/312_Physics_Eng_Lesson28.pdf#page=4"
+    },
+    {
+      "id": "apma.c.rev.donors-stay",
+      "clue": "physics.carriers",
+      "stem": "A neutral crystal initially contains only intrinsic silicon. Donor atoms are then incorporated. At the temperature of the question each donor supplies one extra mobile electron. Which pair describes the charges associated with one ionised donor?",
+      "options": [
+        "One mobile electron and one mobile hole",
+        "One fixed electron and one mobile positive donor ion",
+        "One mobile electron only, giving the crystal net negative charge",
+        "One mobile negative electron and one fixed positive donor ion"
+      ],
+      "answer": 3,
+      "miss": [
+        "Donor ionisation leaves a fixed positively charged impurity. Creating a mobile hole is a different process.",
+        "The donor stays at its lattice site. Its released electron is mobile.",
+        "The positive donor ion remains after the electron is released. Include both charges.",
+        ""
+      ],
+      "steps": [
+        "A donor releases an extra electron into the conduction band.",
+        "The donor site is left positively charged in the lattice.",
+        "The two charges cancel overall even though the electron can move through the crystal."
+      ],
+      "transfer": "In pure material, thermal or optical generation creates one mobile electron and one hole together. Identify which species the question asks you to count.",
+      "reference": "NIOS Senior Secondary Physics, Semiconductors and Semiconducting Devices, intrinsic semiconductors",
+      "url": "https://nios.ac.in/media/documents/SrSec312NEW/312_Physics_Eng/312_Physics_Eng_Lesson28.pdf#page=4"
+    },
+    {
+      "id": "apma.c.rev.unknown-cold-end",
+      "clue": "apma.c.junction-heat",
+      "stem": "An insulated steady junction joins three arms. Two have conductance G and end at 20°C and 80°C. The third has conductance 2G. The junction is measured at 40°C. At what temperature is the far end of the third arm held?",
+      "options": [
+        "30°C",
+        "20°C",
+        "50°C",
+        "40°C"
+      ],
+      "answer": 0,
+      "miss": [
+        "",
+        "This assumes the third arm has conductance G. With 2G it needs only half the temperature drop for the same rate.",
+        "A 50°C end would supply more heat to a junction that already has excess inflow.",
+        "At 40°C the third arm carries no heat, leaving an unbalanced heat inflow."
+      ],
+      "steps": [
+        "Into the junction, the hot arm supplies G(80 − 40) = 40G. The first cold arm removes G(40 − 20) = 20G.",
+        "The third arm must carry the remaining 20G away.",
+        "Its conductance is 2G, so it needs a 10°C drop from the 40°C junction. Its far end is at 30°C."
+      ],
+      "transfer": "Sketch an arrow from each end at higher temperature and towards each end at lower temperature. At a steady junction the incoming and outgoing rates balance.",
+      "reference": "NCERT Class XI Physics, Thermal Properties of Matter, steady heat conduction",
+      "url": "https://ncert.nic.in/textbook/pdf/keph203.pdf#page=13"
+    },
+    {
+      "id": "apma.c.rev.junction-power",
+      "clue": "apma.c.junction-heat",
+      "stem": "Two identical insulated rods connect a small junction to reservoirs at 10°C and 50°C. Each rod has thermal conductance 2 W/K. A heater at the junction supplies 20 W steadily. What is the junction temperature once it settles?",
+      "options": [
+        "30°C",
+        "35°C",
+        "40°C",
+        "25°C"
+      ],
+      "answer": 1,
+      "miss": [
+        "That temperature balances the rods only when the heater supplies zero power.",
+        "",
+        "A 10 K rise assigns the entire extra power to one rod. Both rod heat rates change as the junction warms.",
+        "Adding heat moves the temperature above the original 30°C balance point."
+      ],
+      "steps": [
+        "Without the heater, the identical rods balance at 30°C.",
+        "Raising the junction by 1 K increases the total rate it loses to its surroundings by 2 + 2 = 4 W (including reduced inflow from the hot end).",
+        "An extra 20 W requires a 5 K rise. At 35°C the two rods together carry away the heater’s 20 W net."
+      ],
+      "transfer": "Sketch an arrow from each end at higher temperature and towards each end at lower temperature. At a steady junction the incoming and outgoing rates balance.",
+      "reference": "NCERT Class XI Physics, Thermal Properties of Matter, steady heat conduction",
+      "url": "https://ncert.nic.in/textbook/pdf/keph203.pdf#page=13"
+    },
+    {
+      "id": "apma.c.rev.two-rectifiers",
+      "clue": "apma.c.rectified-mean",
+      "stem": "A positive half-wave rectifier supplied with a sinusoid of peak 12 V is replaced by a positive full-wave rectifier supplied with a sinusoid of peak 6 V. Both rectifiers are ideal and unfiltered. How does the mean output voltage over complete cycles change?",
+      "options": [
+        "It stays the same.",
+        "It doubles.",
+        "It halves.",
+        "It becomes zero."
+      ],
+      "answer": 0,
+      "miss": [
+        "",
+        "Full-wave rectification doubles the number of positive lobes. The new peak is also half as high.",
+        "This tracks the peak alone and misses the second positive lobe.",
+        "Both full-wave lobes have positive output polarity. Their signed areas add."
+      ],
+      "steps": [
+        "With a half wave, only one positive lobe contributes per input cycle. Its mean is 12/π V.",
+        "The full wave gives two positive lobes, each with half the former peak. Its mean is 2 × 6/π V.",
+        "The doubled number of lobes exactly offsets the halved height."
+      ],
+      "transfer": "Trace what reaches the load in each half-cycle. Include the blocked time when dividing the signed area by the full period.",
+      "reference": "NIOS Senior Secondary Physics, Applications of Semiconductor Devices, half-wave and full-wave rectification",
+      "url": "https://nios.ac.in/media/documents/SrSec312NEW/312_Physics_Eng/312_Physics_Eng_Lesson29.pdf#page=3"
+    },
+    {
+      "id": "apma.c.rev.rectified-interval",
+      "clue": "apma.c.rectified-mean",
+      "stem": "An ideal unfiltered diode keeps only the positive half of each input sine wave. A logger gives an average of +8 V over just the conducting half-cycle. What will a DC-averaging meter show if it uses the entire cycle with the same lead polarity?",
+      "options": [
+        "+8 V",
+        "0 V",
+        "+4 V",
+        "+8/π V"
+      ],
+      "answer": 2,
+      "miss": [
+        "That omits the blocked half of the averaging interval.",
+        "The diode blocks the negative lobe. There is no negative area to cancel the positive one.",
+        "",
+        "The stated 8 V is a mean over a half-cycle. Applying a peak-to-mean formula to it would average twice."
+      ],
+      "steps": [
+        "During the conducting half, the mean is already given as +8 V.",
+        "During the equal-length blocked half, the load voltage is zero.",
+        "The mean over the full period is (8 + 0)/2 = +4 V."
+      ],
+      "transfer": "Trace what reaches the load in each half-cycle. Include the blocked time when dividing the signed area by the full period.",
+      "reference": "NIOS Senior Secondary Physics, Applications of Semiconductor Devices, half-wave and full-wave rectification",
+      "url": "https://nios.ac.in/media/documents/SrSec312NEW/312_Physics_Eng/312_Physics_Eng_Lesson29.pdf#page=3"
+    },
+    {
+      "id": "apma.c.rev.zener-load-change",
+      "clue": "physics.branch-current",
+      "stem": "An ideal Zener keeps a load at 6 V. Its source and series resistor are fixed and supply 18 mA to the parallel branches. The load changes from 1.0 kΩ to 500 Ω and regulation continues. How does the Zener current change?",
+      "options": [
+        "It increases from 6 mA to 12 mA.",
+        "It decreases from 12 mA to 6 mA.",
+        "It remains 18 mA.",
+        "It falls from 12 mA to zero."
+      ],
+      "answer": 1,
+      "miss": [
+        "Those are the load currents. As the load takes more, the Zener takes the remainder.",
+        "",
+        "18 mA enters the two branches together. It does not flow entirely through the Zener.",
+        "The load doubles its current to 12 mA, which is still below the 18 mA available."
+      ],
+      "steps": [
+        "Originally the load used 6 V/1.0 kΩ = 6 mA, leaving 12 mA for the Zener.",
+        "The new load uses 6 V/500 Ω = 12 mA.",
+        "The unchanged 18 mA supply then leaves 6 mA for the Zener."
+      ],
+      "transfer": "Assume regulation, calculate the series current and subtract the load current. Check whether the remainder is an allowed Zener current.",
+      "reference": "NIOS Senior Secondary Physics, Applications of Semiconductor Devices, Zener voltage regulator",
+      "url": "https://nios.ac.in/media/documents/SrSec312NEW/312_Physics_Eng/312_Physics_Eng_Lesson29.pdf#page=7"
+    },
+    {
+      "id": "apma.c.rev.zener-window",
+      "clue": "physics.branch-current",
+      "stem": "A 4.0 V Zener regulates only when its own current is between 2.0 mA and 10 mA inclusive. A 2.0 kΩ load is connected across it, and the supply reaches them through 500 Ω. Which range of supply voltages allows regulation?",
+      "options": [
+        "5.0 V to 9.0 V",
+        "2.0 V to 6.0 V",
+        "4.0 V to 8.0 V",
+        "6.0 V to 10.0 V"
+      ],
+      "answer": 3,
+      "miss": [
+        "This uses the Zener current alone in the series resistor. The load current passes through it as well.",
+        "These are the drops across the series resistor, before adding the voltage across the regulated load.",
+        "At a 4 V supply there is no voltage left across the series resistor to feed either branch.",
+        ""
+      ],
+      "steps": [
+        "At 4.0 V the load always takes 2.0 mA.",
+        "The series current must be load plus Zener current, from 4.0 mA to 12 mA. This drops 2.0 V to 6.0 V across 500 Ω.",
+        "Add the 4.0 V regulated voltage to each drop to obtain supply limits of 6.0 V and 10.0 V."
+      ],
+      "transfer": "Assume regulation, calculate the series current and subtract the load current. Check whether the remainder is an allowed Zener current.",
+      "reference": "NIOS Senior Secondary Physics, Applications of Semiconductor Devices, Zener voltage regulator",
+      "url": "https://nios.ac.in/media/documents/SrSec312NEW/312_Physics_Eng/312_Physics_Eng_Lesson29.pdf#page=7"
+    },
+    {
+      "id": "apma.c.rev.find-resonance-at-a-new-frequency",
+      "clue": "physics.reactance-resonance",
+      "stem": "At frequency f, a series RLC circuit has Xₗ = X꜀ = 30 Ω. The source frequency is doubled. The coil and resistor stay fixed. What change to capacitance would restore resonance at 2f?",
+      "options": [
+        "Replace C by C/2.",
+        "Replace C by 4C.",
+        "Keep C unchanged.",
+        "Replace C by C/4."
+      ],
+      "answer": 3,
+      "miss": [
+        "This gives a 30 Ω capacitor at 2f, while the unchanged coil now has 60 Ω of reactance.",
+        "Increasing capacitance would lower X꜀ further when it needs to rise.",
+        "At the new frequency Xₗ and X꜀ change in opposite directions, so the previous cancellation is lost.",
+        ""
+      ],
+      "steps": [
+        "Doubling f makes the coil reactance 60 Ω. With the original capacitor, its reactance falls to 15 Ω.",
+        "To match the 60 Ω coil at this new frequency, the capacitor reactance must quadruple.",
+        "At fixed frequency X꜀ varies as 1/C, so use one quarter of the original capacitance."
+      ],
+      "transfer": "At series resonance Xₗ = X꜀. Check whether the source frequency is held fixed or retuned after a component changes.",
+      "reference": "NCERT Class XII Physics, Alternating Current, resonance in a series LCR circuit",
+      "url": "https://ncert.nic.in/textbook/pdf/leph107.pdf#page=12"
+    },
+    {
+      "id": "apma.c.rev.resonance-component-voltage",
+      "clue": "physics.reactance-resonance",
+      "stem": "An ideal series RLC circuit at resonance draws 0.50 A RMS from a 10 V RMS source. Its coil reactance at that frequency is 60 Ω. Which pair gives the resistance and RMS capacitor voltage?",
+      "options": [
+        "20 Ω and 30 V",
+        "20 Ω and 0 V",
+        "60 Ω and 10 V",
+        "20 Ω and 10 V"
+      ],
+      "answer": 0,
+      "miss": [
+        "",
+        "The combined coil and capacitor drops cancel. Either component on its own has a nonzero voltage.",
+        "The coil reactance is not the resistance presented to the source. The supply sets the resistor drop at resonance.",
+        "The source voltage equals the resistor drop here. The capacitor’s individual drop depends on its own reactance."
+      ],
+      "steps": [
+        "At series resonance the supply sees the resistance alone, so R = 10/0.50 = 20 Ω.",
+        "The capacitor has the same reactance magnitude as the coil, 60 Ω.",
+        "The capacitor’s own voltage is 0.50 × 60 = 30 V. Its contribution cancels the coil voltage in the total."
+      ],
+      "transfer": "At series resonance Xₗ = X꜀. Check whether the source frequency is held fixed or retuned after a component changes.",
+      "reference": "NCERT Class XII Physics, Alternating Current, resonance in a series LCR circuit",
+      "url": "https://ncert.nic.in/textbook/pdf/leph107.pdf#page=12"
+    },
+    {
+      "id": "apma.c.rev.recover-original-length",
+      "clue": "apma.c.strain-baseline",
+      "stem": "A sample wire is 1.005 m long under a small tensile load. Its longitudinal strain under that load is 0.50%, measured from its unloaded length. What was the unloaded length?",
+      "options": [
+        "0.005 m",
+        "1.000 m",
+        "1.010 m",
+        "0.670 m"
+      ],
+      "answer": 1,
+      "miss": [
+        "This is the extension, whereas the question asks for the whole unloaded length.",
+        "",
+        "Stretching increased the length to 1.005 m. The unloaded length must be smaller than that.",
+        "This uses 0.50 as a fraction. Convert 0.50% to 0.005 first."
+      ],
+      "steps": [
+        "Let the unloaded length be L. The extension is 0.005L.",
+        "The loaded length is therefore 1.005L = 1.005 m.",
+        "Dividing by 1.005 gives L = 1.000 m."
+      ],
+      "transfer": "Write strain = change in length / reference length. Mark the reference length for each stage and convert percentages to fractions.",
+      "reference": "NCERT Class XI Physics, Mechanical Properties of Solids, stress, strain and elastic moduli",
+      "url": "https://ncert.nic.in/textbook/pdf/keph201.pdf#page=3"
+    },
+    {
+      "id": "apma.c.rev.composite-gauge",
+      "clue": "apma.c.strain-baseline",
+      "stem": "Two thin strips fixed end to end are initially 20 cm and 80 cm long. Under one small pull they extend by 2.0% and 0.50% of their respective original lengths. What is the strain of the entire 100 cm strip?",
+      "options": [
+        "1.25%",
+        "2.50%",
+        "0.80%",
+        "0.0080%"
+      ],
+      "answer": 2,
+      "miss": [
+        "This is the unweighted average of the percentages. The two original lengths are unequal.",
+        "Adding the two percentages treats them as fractions of the same reference length.",
+        "",
+        "0.0080 is the fractional strain. Multiply by 100 before appending a percent sign."
+      ],
+      "steps": [
+        "The 20 cm piece gains 0.02 × 20 = 0.40 cm. The 80 cm piece gains 0.005 × 80 = 0.40 cm.",
+        "Together they gain 0.80 cm.",
+        "Use the original total length as the reference. This gives 0.80/100 = 0.0080, or 0.80%."
+      ],
+      "transfer": "Write strain = change in length / reference length. Mark the reference length for each stage and convert percentages to fractions.",
+      "reference": "NCERT Class XI Physics, Mechanical Properties of Solids, stress, strain and elastic moduli",
+      "url": "https://ncert.nic.in/textbook/pdf/keph201.pdf#page=3"
+    },
+    {
+      "id": "apma.c.rev.delayed-trigger",
+      "clue": "apma.c.wave-clock",
+      "stem": "A logger shows consecutive negative peaks of sinusoidal current at 2.0 ms and 12.0 ms. Its timer starts at 15.0 ms. How long after the timer starts will the current next cross zero while increasing?",
+      "options": [
+        "0.5 ms",
+        "2.0 ms",
+        "9.5 ms",
+        "12.5 ms"
+      ],
+      "answer": 2,
+      "miss": [
+        "This measures back to the rising zero at 14.5 ms. The timer asks for the next future crossing.",
+        "At 17.0 ms the current reaches its positive peak. The target is a rising zero.",
+        "",
+        "That interval starts at the negative peak at 12.0 ms. The timer starts 3.0 ms later."
+      ],
+      "steps": [
+        "The negative peaks are 10.0 ms apart, so one quarter of the period is 2.5 ms.",
+        "Starting at the 12.0 ms trough, the next rising zero occurs at 14.5 ms. That crossing has already passed when the timer starts.",
+        "The next rising zero is one whole period later, at 24.5 ms. Subtract the timer start to get 24.5 − 15.0 = 9.5 ms."
+      ],
+      "transfer": "Locate the current point and the target on one cycle including the direction of motion. Time is the needed phase advance divided by angular frequency.",
+      "reference": "NCERT Class XII Physics, Alternating Current, sinusoidal current and angular frequency",
+      "url": "https://ncert.nic.in/textbook/pdf/leph107.pdf#page=2"
+    },
+    {
+      "id": "apma.c.rev.two-half-height-points",
+      "clue": "apma.c.wave-clock",
+      "stem": "A sinusoidal voltage has period 18 ms. At t = 0 it equals half the positive peak and is increasing. After what shortest time does it again equal half the positive peak, this time while decreasing?",
+      "options": [
+        "3 ms",
+        "6 ms",
+        "9 ms",
+        "12 ms"
+      ],
+      "answer": 1,
+      "miss": [
+        "This is the time from the starting point to the peak at 90°. The voltage must then fall back to half height.",
+        "",
+        "A half-cycle later the voltage would be negative half-height, with the opposite sign.",
+        "That is the remaining 240° of the cycle after the shorter 120° interval. The question asks for the next occurrence."
+      ],
+      "steps": [
+        "On the rising side, sin θ = 1/2 at θ = 30°. On the falling side of the same positive lobe it occurs at 150°.",
+        "From 30° to 150° is an advance of 120°, one third of a cycle.",
+        "One third of 18 ms is 6 ms."
+      ],
+      "transfer": "Locate the current point and the target on one cycle including the direction of motion. Time is the needed phase advance divided by angular frequency.",
+      "reference": "NCERT Class XII Physics, Alternating Current, sinusoidal current and angular frequency",
+      "url": "https://ncert.nic.in/textbook/pdf/leph107.pdf#page=2"
+    },
+    {
+      "id": "apma.c.rev.bypass-heat",
+      "clue": "phy.thermal-resistance",
+      "stem": "An insulated slab has two layers in series, each of thermal resistance 4 K/W. A metal strip of resistance 8 K/W is added directly between the two outer faces, bypassing both layers. With the outer faces maintained 32 K apart, what is the new total steady heat rate?",
+      "options": [
+        "2 W",
+        "4 W",
+        "16 W",
+        "8 W"
+      ],
+      "answer": 3,
+      "miss": [
+        "Adding all three resistances puts the bypass in series. Its ends actually join the same outer faces as the layered path.",
+        "This is the rate through just one of the two complete paths.",
+        "The two 4 K/W layers are consecutive parts of one path. Each layer does not receive the entire 32 K difference.",
+        ""
+      ],
+      "steps": [
+        "The two layers still give a complete path of 4 + 4 = 8 K/W.",
+        "The strip is a second path with the same 32 K drop and the same 8 K/W resistance.",
+        "Each path carries 32/8 = 4 W. Their rates add to 8 W."
+      ],
+      "transfer": "For a series path, add L/(kA) for each layer. For parallel paths sharing the same ends, add the individual heat rates.",
+      "reference": "NCERT Class XI Physics, Thermal Properties of Matter, steady heat conduction",
+      "url": "https://ncert.nic.in/textbook/pdf/keph203.pdf#page=13"
+    },
+    {
+      "id": "apma.c.rev.path-reconnected",
+      "clue": "phy.thermal-resistance",
+      "stem": "A steady 24 K temperature difference drives 12 W through slab P. When slab Q is placed in series with P, the same 24 K drives 4 W. Both slabs are then mounted side by side between those same reservoirs. With perfect contacts and insulated sides, what is their total steady heat rate?",
+      "options": [
+        "18 W",
+        "16 W",
+        "8 W",
+        "6 W"
+      ],
+      "answer": 0,
+      "miss": [
+        "",
+        "The measured 4 W applies to P and Q combined in series. It is not the rate through Q alone across the full 24 K.",
+        "Doubling the measured series rate assumes both complete parallel paths behave like the original series pair. Find each slab’s resistance first.",
+        "This counts only slab Q. The original P path is also present and carries 12 W."
+      ],
+      "steps": [
+        "Slab P alone has thermal resistance 24/12 = 2 K/W. The two together in series have resistance 24/4 = 6 K/W.",
+        "Slab Q therefore has resistance 6 − 2 = 4 K/W.",
+        "In parallel, each slab spans 24 K. The rates are 12 W through P and 24/4 = 6 W through Q, giving 18 W altogether."
+      ],
+      "transfer": "For a series path, add L/(kA) for each layer. For parallel paths sharing the same ends, add the individual heat rates.",
+      "reference": "NCERT Class XI Physics, Thermal Properties of Matter, steady heat conduction",
+      "url": "https://ncert.nic.in/textbook/pdf/keph203.pdf#page=13"
+    },
+    {
+      "id": "apma.c.rev.reported-flux",
+      "clue": "apma.c.conduction-units",
+      "stem": "A heat sensor on a flat insulating panel reports a uniform steady flux of 500 W/m². The panel area is 40 cm². How much heat crosses it in 30 s?",
+      "options": [
+        "60 J",
+        "15,000 J",
+        "2.0 J",
+        "6,000 J"
+      ],
+      "answer": 0,
+      "miss": [
+        "",
+        "This treats 500 W/m² as 500 W for the entire panel. The panel covers only 0.0040 m².",
+        "2.0 W is the total heat per second. Include the 30-second interval to get energy.",
+        "This treats 40 cm² as 0.40 m². Square the length conversion when converting area."
+      ],
+      "steps": [
+        "A flux is already a rate per unit area. The area is 40 × 10⁻⁴ = 0.0040 m².",
+        "Multiplying by area gives the total rate, 500 × 0.0040 = 2.0 W.",
+        "Multiply by 30 s to get 60 J."
+      ],
+      "transfer": "Read the unit first. J measures energy, W measures energy per second, and W/m² measures energy per second per unit area.",
+      "reference": "NCERT Class XI Physics, Thermal Properties of Matter, steady heat conduction",
+      "url": "https://ncert.nic.in/textbook/pdf/keph203.pdf#page=13"
+    },
+    {
+      "id": "apma.c.rev.gradient-from-sensor",
+      "clue": "apma.c.conduction-units",
+      "stem": "A small sensor measures a heat flux of 240 W/m² along a uniform rod. The rod’s thermal conductivity is 12 W/(m·K). Over a length of 25 cm, what temperature difference maintains this steady flux? Assume one-dimensional conduction and no side loss.",
+      "options": [
+        "20 K",
+        "500 K",
+        "Cannot be found without the area",
+        "5 K"
+      ],
+      "answer": 3,
+      "miss": [
+        "20 is the drop per metre. The stated section is only one quarter of a metre long.",
+        "This uses 25 as a length in metres. Convert centimetres to metres before multiplying.",
+        "Area would be needed to convert a total rate in watts to flux. The sensor already reports watts per square metre.",
+        ""
+      ],
+      "steps": [
+        "Heat flux equals thermal conductivity times the magnitude of the temperature gradient.",
+        "The gradient is 240/12 = 20 K per metre.",
+        "Across 0.25 m the temperature falls by 20 × 0.25 = 5 K."
+      ],
+      "transfer": "Read the unit first. J measures energy, W measures energy per second, and W/m² measures energy per second per unit area.",
+      "reference": "NCERT Class XI Physics, Thermal Properties of Matter, steady heat conduction",
+      "url": "https://ncert.nic.in/textbook/pdf/keph203.pdf#page=13"
+    }
+  ],
+  "diagnostics": {
+    "apma.31.paper": [
+      "apma.c.reactive-sign",
+      "apma.c.reactive-sign",
+      null,
+      "physics.series-phasors"
+    ],
+    "apma.31.0": [
+      "apma.c.reactive-sign",
+      null,
+      "apma.c.reactive-sign"
+    ],
+    "apma.31.1": [
+      null,
+      "apma.c.reactive-sign",
+      "apma.c.reactive-sign"
+    ],
+    "apma.31.twist": [
+      "apma.c.reactive-sign",
+      "physics.series-phasors",
+      null,
+      "apma.c.reactive-sign"
+    ],
+    "apma.32.paper": [
+      "physics.gate-output",
+      "physics.gate-output",
+      "physics.gate-output",
+      null
+    ],
+    "apma.32.0": [
+      "physics.gate-output",
+      "physics.gate-output",
+      null
+    ],
+    "apma.32.1": [
+      null,
+      "physics.gate-output",
+      "physics.gate-output"
+    ],
+    "apma.32.twist": [
+      "physics.gate-output",
+      null,
+      "physics.gate-output",
+      "physics.gate-output"
+    ],
+    "apma.33.paper": [
+      "physics.rms-heating",
+      "physics.rms-heating",
+      null,
+      "physics.rms-heating"
+    ],
+    "apma.33.0": [
+      "physics.rms-heating",
+      null,
+      "physics.rms-heating"
+    ],
+    "apma.33.1": [
+      "physics.rms-heating",
+      "physics.rms-heating",
+      null
+    ],
+    "apma.33.twist": [
+      "physics.rms-heating",
+      "physics.rms-heating",
+      "physics.rms-heating",
+      null
+    ],
+    "apma.34.paper": [
+      "apma.a.breaking-area",
+      "apma.a.breaking-area",
+      "apma.a.breaking-area",
+      null
+    ],
+    "apma.34.0": [
+      null,
+      "apma.a.breaking-area",
+      "apma.a.breaking-area"
+    ],
+    "apma.34.1": [
+      "apma.a.breaking-area",
+      "apma.a.breaking-area",
+      null
+    ],
+    "apma.34.twist": [
+      null,
+      "apma.a.breaking-area",
+      "apma.a.breaking-area",
+      "apma.a.breaking-area"
+    ],
+    "apma.35.paper": [
+      "apma.c.deformation",
+      null,
+      null,
+      "apma.c.deformation"
+    ],
+    "apma.35.0": [
+      "apma.c.deformation",
+      null,
+      "apma.c.deformation"
+    ],
+    "apma.35.1": [
+      "apma.c.deformation",
+      "apma.c.deformation",
+      null
+    ],
+    "apma.35.twist": [
+      "apma.c.deformation",
+      "apma.c.deformation",
+      null,
+      "apma.c.deformation"
+    ],
+    "apma.36.paper": [
+      "apma.c.meter-span",
+      null,
+      "physics.series-phasors",
+      "apma.c.meter-span"
+    ],
+    "apma.36.0": [
+      "apma.c.meter-span",
+      null,
+      "apma.c.meter-span"
+    ],
+    "apma.36.1": [
+      null,
+      "apma.c.meter-span",
+      "apma.c.meter-span"
+    ],
+    "apma.36.twist": [
+      "apma.c.meter-span",
+      null,
+      "physics.series-phasors",
+      "physics.series-phasors"
+    ],
+    "apma.37.paper": [
+      "apma.c.carrier-count",
+      "apma.c.carrier-count",
+      null,
+      "apma.c.carrier-count"
+    ],
+    "apma.37.0": [
+      "apma.c.carrier-count",
+      "apma.c.carrier-count",
+      null
+    ],
+    "apma.37.1": [
+      null,
+      "apma.c.carrier-count",
+      "apma.c.carrier-count"
+    ],
+    "apma.37.twist": [
+      "physics.carriers",
+      "physics.carriers",
+      "physics.carriers",
+      null
+    ],
+    "apma.38.paper": [
+      null,
+      "apma.c.junction-heat",
+      "apma.c.junction-heat",
+      "apma.c.junction-heat"
+    ],
+    "apma.38.0": [
+      "apma.c.junction-heat",
+      null,
+      "apma.c.junction-heat"
+    ],
+    "apma.38.1": [
+      "apma.c.junction-heat",
+      "apma.c.junction-heat",
+      null
+    ],
+    "apma.38.twist": [
+      "apma.c.junction-heat",
+      "apma.c.junction-heat",
+      null,
+      "apma.c.junction-heat"
+    ],
+    "apma.39.paper": [
+      "apma.c.rectified-mean",
+      null,
+      "apma.c.rectified-mean",
+      "apma.c.rectified-mean"
+    ],
+    "apma.39.0": [
+      null,
+      "apma.c.rectified-mean",
+      "apma.c.rectified-mean"
+    ],
+    "apma.39.1": [
+      "apma.c.rectified-mean",
+      null,
+      "apma.c.rectified-mean"
+    ],
+    "apma.39.twist": [
+      null,
+      "apma.c.rectified-mean",
+      "apma.c.rectified-mean",
+      "apma.c.rectified-mean"
+    ],
+    "apma.40.paper": [
+      "physics.branch-current",
+      "physics.branch-current",
+      "physics.branch-current",
+      null
+    ],
+    "apma.40.0": [
+      "physics.branch-current",
+      "physics.branch-current",
+      null
+    ],
+    "apma.40.1": [
+      null,
+      "physics.branch-current",
+      "physics.branch-current"
+    ],
+    "apma.40.twist": [
+      "physics.branch-current",
+      "physics.branch-current",
+      "physics.branch-current",
+      null
+    ],
+    "apma.41.paper": [
+      "physics.reactance-resonance",
+      "physics.reactance-resonance",
+      "physics.reactance-resonance",
+      null
+    ],
+    "apma.41.0": [
+      "physics.reactance-resonance",
+      null,
+      "physics.rms-heating"
+    ],
+    "apma.41.1": [
+      null,
+      "physics.reactance-resonance",
+      "physics.reactance-resonance"
+    ],
+    "apma.41.twist": [
+      "physics.reactance-resonance",
+      null,
+      "physics.reactance-resonance",
+      "physics.reactance-resonance"
+    ],
+    "apma.42.paper": [
+      null,
+      "apma.c.strain-baseline",
+      "apma.c.strain-baseline",
+      "apma.c.strain-baseline"
+    ],
+    "apma.42.0": [
+      "apma.c.strain-baseline",
+      null,
+      "apma.c.strain-baseline"
+    ],
+    "apma.42.1": [
+      "apma.c.strain-baseline",
+      "apma.c.strain-baseline",
+      null
+    ],
+    "apma.42.twist": [
+      "apma.c.strain-baseline",
+      "apma.c.strain-baseline",
+      null,
+      "apma.c.strain-baseline"
+    ],
+    "apma.43.paper": [
+      null,
+      "apma.c.wave-clock",
+      "apma.c.wave-clock",
+      "apma.c.wave-clock"
+    ],
+    "apma.43.0": [
+      "apma.c.wave-clock",
+      null,
+      "apma.c.wave-clock"
+    ],
+    "apma.43.1": [
+      null,
+      "apma.c.wave-clock",
+      "apma.c.wave-clock"
+    ],
+    "apma.43.twist": [
+      null,
+      "apma.c.wave-clock",
+      "apma.c.wave-clock",
+      "apma.c.wave-clock"
+    ],
+    "apma.44.paper": [
+      null,
+      "phy.thermal-resistance",
+      "phy.thermal-resistance",
+      "phy.thermal-resistance"
+    ],
+    "apma.44.0": [
+      "phy.thermal-resistance",
+      null,
+      "phy.thermal-resistance"
+    ],
+    "apma.44.1": [
+      null,
+      "phy.thermal-resistance",
+      "phy.thermal-resistance"
+    ],
+    "apma.44.twist": [
+      "phy.thermal-resistance",
+      "phy.thermal-resistance",
+      "phy.thermal-resistance",
+      null
+    ],
+    "apma.45.paper": [
+      "apma.c.conduction-units",
+      "apma.c.conduction-units",
+      null,
+      "apma.c.conduction-units"
+    ],
+    "apma.45.0": [
+      "apma.c.conduction-units",
+      null,
+      "apma.c.conduction-units"
+    ],
+    "apma.45.1": [
+      "apma.c.conduction-units",
+      "apma.c.conduction-units",
+      null
+    ],
+    "apma.45.twist": [
+      "apma.c.conduction-units",
+      null,
+      "apma.c.conduction-units",
+      "apma.c.conduction-units"
+    ]
+  }
+}

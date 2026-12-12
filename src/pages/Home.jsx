@@ -1,6 +1,7 @@
 import { Link, useSearchParams } from 'react-router-dom'
 import { useEffect, useRef } from 'react'
 import { revision } from '../lib/practice-revision.js'
+import { hasPaperAnswers, resetPaperProgress } from '../lib/apma-progress.js'
 import { modernProgressKeys, clearModernProgress } from '../lib/modern-progress.js'
 import { modernChapters } from '../data/modern/chapters.js'
 import { motion } from 'framer-motion'
@@ -122,14 +123,22 @@ export default function Home() {
             <p className="text-xs uppercase tracking-wider text-brand-100">Your progress</p>
             <p className="text-3xl font-extrabold mt-1">{accuracy}%</p>
             <p className="text-xs text-brand-100">{totalCorrect} / {totalAttempted} correct</p>
-            {(totalAttempted > 0 || modernProgressKeys().length > 0) && (
-              <button onClick={() => { clearModernProgress(); revision.reset(); resetAll() }} className="text-[11px] underline text-brand-100 mt-2">Reset progress</button>
+            {(totalAttempted > 0 || modernProgressKeys().length > 0 || hasPaperAnswers() || revision.hasActivity()) && (
+              <button onClick={() => { clearModernProgress(); resetPaperProgress(); revision.reset(); resetAll() }} className="text-[11px] underline text-brand-100 mt-2">Reset progress</button>
             )}
           </div>
         </div>
       </motion.section>
 
       <div ref={revisionPanel} className="scroll-mt-20" />
+      <Link to="/apma" className="card my-5 flex items-center justify-between gap-4 border-brand-200 p-5 hover:shadow-lg">
+        <div>
+          <p className="text-sm text-slate-600">6 December 2026</p>
+          <h2 className="text-xl font-bold text-brand-800">APMA Physics paper</h2>
+          <p className="mt-1 text-sm text-slate-600">45 paper questions, each with a prediction experiment and a one-twist follow-up.</p>
+        </div>
+        <ArrowRight size={22} className="shrink-0 text-brand-700" aria-hidden="true" />
+      </Link>
       <h2 ref={chapterHeading} tabIndex={-1} className="text-xl font-bold mb-3 scroll-mt-20">Chapters</h2>
       <div className="grid sm:grid-cols-2 gap-4">
         {chapterCards.map((c, i) => {
